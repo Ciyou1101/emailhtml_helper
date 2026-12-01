@@ -1,0 +1,9 @@
+{
+  "workflow_step": 8,
+  "visual_status": "user_approved",
+  "code_status": "restored_from_saved_HTML; normal CTA outside conditional blocks",
+  "links": "placeholders_requested",
+  "actual_email_clients_tested": false,
+  "assets_in_github": false,
+  "send_requested": false
+}

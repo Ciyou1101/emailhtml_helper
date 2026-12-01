@@ -1,0 +1,14 @@
+{
+  "production_template_count": 1,
+  "templates": [
+    {
+      "id": "birthday-editorial",
+      "path": "templates/birthday-editorial/email.html",
+      "category": "birthday",
+      "visual_status": "user approved design in conversation",
+      "configuration_status": "placeholders explicitly requested",
+      "technical_status": "prior static checks; actual inbox not tested",
+      "offline_assets_status": "pending import; source package retained"
+    }
+  ]
+}

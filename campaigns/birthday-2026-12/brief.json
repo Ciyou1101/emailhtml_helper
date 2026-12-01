@@ -1,0 +1,27 @@
+{
+  "type": "birthday",
+  "market": [
+    "TW",
+    "HK"
+  ],
+  "language": "zh-Hant",
+  "goal": "gift claim and app return for readings/consultation",
+  "facts": {
+    "reading_coupon": {
+      "discount": "5 折",
+      "quantity": 1
+    },
+    "consult_coupon": {
+      "discount": "8.8 折",
+      "quantity": 1
+    },
+    "lucky_beans": 12,
+    "offering": {
+      "name": "高級貢品",
+      "quantity": 1
+    }
+  },
+  "validity": null,
+  "eligibility": null,
+  "user_requested": "生日祝福、回访理由、四项小图；缩小 IP，降低生成海报感；正式链接先占位"
+}
