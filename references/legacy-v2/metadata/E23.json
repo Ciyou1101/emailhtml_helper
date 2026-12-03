@@ -1,0 +1,117 @@
+{
+  "title": "🌀 Does this make my brain look big?",
+  "categories": [
+    {
+      "name": "Curated Content",
+      "slug": "curated"
+    },
+    {
+      "name": "News",
+      "slug": "news"
+    },
+    {
+      "name": "Newsletter",
+      "slug": "newsletter"
+    }
+  ],
+  "tags": [
+    {
+      "name": "typography",
+      "slug": "typography"
+    },
+    {
+      "name": "Editorial",
+      "slug": "editorial"
+    },
+    {
+      "name": "single column",
+      "slug": "single-column"
+    },
+    {
+      "name": "entertainment news",
+      "slug": "entertainment-news"
+    },
+    {
+      "name": "science news",
+      "slug": "science-news"
+    },
+    {
+      "name": "rounded cards",
+      "slug": "rounded-cards"
+    },
+    {
+      "name": "news digest",
+      "slug": "news-digest"
+    },
+    {
+      "name": "purple accent",
+      "slug": "purple-accent"
+    },
+    {
+      "name": "witty copy",
+      "slug": "witty-copy"
+    },
+    {
+      "name": "internet microdoses",
+      "slug": "internet-microdoses"
+    },
+    {
+      "name": "community question",
+      "slug": "community-question"
+    }
+  ],
+  "company": {
+    "slug": "cosmos",
+    "name": "Cosmos"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/cosmos-internet-microdoses-newsletter.png",
+    "width": 680,
+    "height": 4992
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/cosmos-internet-microdoses-newsletter.png",
+    "width": 375,
+    "height": 6381
+  },
+  "publishedAt": "2026-10-27T19:58:11.680Z",
+  "htmlSource": "published",
+  "id": "E23",
+  "brand": "Cosmos",
+  "slug": "cosmos-internet-microdoses-newsletter",
+  "source_url": "https://reallygoodemails.com/emails/cosmos-internet-microdoses-newsletter",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 106102,
+    "tables": 18,
+    "images": 6,
+    "anchors": 22,
+    "has_media_query": true,
+    "source_sha256": "0de032193621f431694e6dbbbcee9727b98d036de4ff3ba1f620a43554b7b37c"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    4992
+  ],
+  "desktop_image": "images/E23.jpg",
+  "mobile_original_dimensions": [
+    375,
+    6381
+  ],
+  "mobile_image": "images/E23-mobile.jpg",
+  "category": "內容編輯",
+  "visual_style": "策展式密度",
+  "section_flow": "刊物大標與小圖組 → 編輯導言 → 圖文選輯 → 列表／連結 → 收尾",
+  "learn": "以不同圖形裁切和圖組切換打破純文字長卷，密度與間距有節奏。",
+  "seerq_boundary": "適合命理內容專題；不能不加刪減搬成單一轉換目的的促銷信。",
+  "code_file": "html/E23.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 86863,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,0 +1,133 @@
+{
+  "title": "Ending soon: 40% off Headspace",
+  "categories": [
+    {
+      "name": "Discount",
+      "slug": "discount"
+    },
+    {
+      "name": "Health & Beauty",
+      "slug": "health-and-wellness-medical"
+    },
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "Curated Content",
+      "slug": "curated"
+    },
+    {
+      "name": "Seasonal",
+      "slug": "seasonal"
+    },
+    {
+      "name": "Personalized",
+      "slug": "personalized"
+    },
+    {
+      "name": "Healthcare",
+      "slug": "healthcare"
+    },
+    {
+      "name": "Subscription",
+      "slug": "subscription"
+    },
+    {
+      "name": "Promotion",
+      "slug": "promotion"
+    }
+  ],
+  "tags": [
+    {
+      "name": "hsa fsa eligible",
+      "slug": "hsa-fsa-eligible"
+    },
+    {
+      "name": "Wellness",
+      "slug": "wellness"
+    },
+    {
+      "name": "Mental Health",
+      "slug": "mental-health"
+    },
+    {
+      "name": "meditation",
+      "slug": "meditation"
+    },
+    {
+      "name": "mindfulness",
+      "slug": "mindfulness"
+    },
+    {
+      "name": "discount offer",
+      "slug": "discount-offer"
+    },
+    {
+      "name": "HSA/FSA Eligible",
+      "slug": "hsafsa-eligible"
+    },
+    {
+      "name": "40 percent off",
+      "slug": "40-percent-off"
+    },
+    {
+      "name": "personalized greeting",
+      "slug": "personalized-greeting"
+    }
+  ],
+  "company": {
+    "slug": "headspace",
+    "name": "Headspace"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/ending-soon-40-off-headspace.png",
+    "width": 680,
+    "height": 1657
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/ending-soon-40-off-headspace.png",
+    "width": 375,
+    "height": 1301
+  },
+  "publishedAt": "2026-01-26T16:24:10.833Z",
+  "htmlSource": "published",
+  "id": "E01",
+  "brand": "Headspace",
+  "slug": "ending-soon-40-off-headspace",
+  "source_url": "https://reallygoodemails.com/emails/ending-soon-40-off-headspace",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 67712,
+    "tables": 10,
+    "images": 6,
+    "anchors": 18,
+    "has_media_query": true,
+    "source_sha256": "58420080236a952d31628109c074735f705775c0c6f8782473f9531a4952df5a"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    1657
+  ],
+  "desktop_image": "images/E01.jpg",
+  "mobile_original_dimensions": [
+    375,
+    1301
+  ],
+  "mobile_image": "images/E01-mobile.jpg",
+  "category": "優惠促銷",
+  "visual_style": "插畫與優惠共構",
+  "section_flow": "品牌標頭 → 短主張與首個 CTA → 插畫優惠 → 說明與重複 CTA → 服務連結",
+  "learn": "讓優惠數字進入角色場景，首屏與正文的按鈕共同承接同一優惠。",
+  "seerq_boundary": "適合折扣或訂閱活動；不沿用健康宣稱、原角色或療癒口吻。",
+  "code_file": "html/E01.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 36837,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

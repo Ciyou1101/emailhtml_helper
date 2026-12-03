@@ -1,0 +1,129 @@
+{
+  "title": "🤘Ready to Rock Your Inbox?",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "Giveaway",
+      "slug": "giveaway"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    },
+    {
+      "name": "Event / Conference / Trade Show",
+      "slug": "event-conference-trade-show"
+    },
+    {
+      "name": "Webinar",
+      "slug": "webinar"
+    }
+  ],
+  "tags": [
+    {
+      "name": "dark mode",
+      "slug": "dark-mode"
+    },
+    {
+      "name": "email-marketing",
+      "slug": "email-marketing"
+    },
+    {
+      "name": "virtual conference",
+      "slug": "virtual-conference"
+    },
+    {
+      "name": "customer io",
+      "slug": "customer-io"
+    },
+    {
+      "name": "speaker lineup",
+      "slug": "speaker-lineup"
+    },
+    {
+      "name": "free registration",
+      "slug": "free-registration"
+    },
+    {
+      "name": "bucket hat giveaway",
+      "slug": "bucket-hat-giveaway"
+    },
+    {
+      "name": "monospace font",
+      "slug": "monospace-font"
+    },
+    {
+      "name": "marquee animation",
+      "slug": "marquee-animation"
+    },
+    {
+      "name": "bucket hat",
+      "slug": "bucket-hat"
+    },
+    {
+      "name": "marquee",
+      "slug": "marquee"
+    },
+    {
+      "name": "rock theme",
+      "slug": "rock-theme"
+    }
+  ],
+  "company": {
+    "slug": "customerio",
+    "name": "Customer.io"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/customerio-rock-inbox-webinar.png",
+    "width": 680,
+    "height": 2646
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/customerio-rock-inbox-webinar.png",
+    "width": 375,
+    "height": 3372
+  },
+  "publishedAt": "2026-08-19T01:50:47.590Z",
+  "htmlSource": "published",
+  "id": "E28",
+  "brand": "Customer.io",
+  "slug": "customerio-rock-inbox-webinar",
+  "source_url": "https://reallygoodemails.com/emails/customerio-rock-inbox-webinar",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 34917,
+    "tables": 0,
+    "images": 21,
+    "anchors": 13,
+    "has_media_query": true,
+    "source_sha256": "4bc47845d6353d7ee695f653900cb8641fc5fc5d388b2992c72a2632c73295ac"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2646
+  ],
+  "desktop_image": "images/E28.jpg",
+  "mobile_original_dimensions": [
+    375,
+    3372
+  ],
+  "mobile_image": "images/E28-mobile.jpg",
+  "category": "活動社群",
+  "visual_style": "音樂海報與人物陣容",
+  "section_flow": "強風格主視覺 → 短導言與 CTA → 講者陣容 → 亮色重點面板 → CTA 與頁尾",
+  "learn": "主題字體、燈光、人物卡與色帶持續同一視覺語言。",
+  "seerq_boundary": "可學風格如何延續到整封；不把搖滾媒材當成 SeerQ 固定風格。",
+  "code_file": "html/E28.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 21747,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

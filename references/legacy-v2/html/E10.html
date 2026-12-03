@@ -1,0 +1,382 @@
+<!doctype html>
+<html dir="ltr" lang="zh-Hant" style="background-color: #fefdfc;">
+  <head>
+    <meta charset="utf-8"><meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>E10 Todoist｜HTML 結構研究版</title>
+    <meta name="color-scheme" content="light">
+    <meta name="supported-color-schemes" content="light">
+    <meta name="doist-emails-preheader" content="✔️ Start with just one task - we’ll help with the rest.">
+    <meta name="doist-emails-sender" content="Todoist &lt;hello@SmilesDavis.yeah&gt;">
+    <meta name="doist-emails-sendgridCategories">
+    <style>
+      html {
+        background-color: #fefdfc
+      }
+      body {
+        line-height: 1;
+        color: #202020;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        height: 100% !important;
+        width: 100% !important;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%
+      }
+      body,
+      td,
+      input,
+      textarea,
+      select {
+        font-family: Helvetica, Arial, sans-serif
+      }
+      img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: 0;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+        max-width: 100%
+      }
+      #outlook a {
+        padding: 0
+      }
+      .ReadMsgBody {
+        width: 100%
+      }
+      .ios-links a {
+        color: #e44232 !important;
+        text-decoration: none !important
+      }
+      a:hover {
+        text-decoration: none !important
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p,
+      div {
+        padding: 0;
+        margin: 0
+      }
+    </style>
+    <style>
+      .underlineOnHover {
+        text-decoration: none !important
+      }
+      .underlineOnHover:hover {
+        text-decoration: underline !important
+      }
+    </style>
+    <style>
+      .container {
+        padding: 24px 24px;
+        background-color: #fff;
+        border-radius: 10px;
+        max-width: 600px !important
+      }
+      body {
+        background-color: #fefdfc;
+        font-family: Helvetica, Arial, sans-serif
+      }
+      @media(min-width:481px) {
+        body {
+          background-color: #fefdfc
+        }
+        .container {
+          border: 1px solid #e8e5e3
+        }
+        .content {
+          padding: 0 24px
+        }
+      }
+    </style>
+    <style>
+      @media(min-width:481px) {
+        .mobileOnly {
+          -msohide: all !important;
+          display: none !important
+        }
+      }
+      @media(max-width:480px) {
+        .desktopOnly {
+          -msohide: all !important;
+          display: none !important
+        }
+      }
+    </style>
+    <style>
+      .primary-todoist:hover {
+        background-color: #cf3520 !important
+      }
+      .secondary-todoist:hover {
+        background-color: #e8e5e3 !important
+      }
+      .tertiary-todoist:hover {
+        background-color: #e9f5f7 !important
+      }
+      .primary-todoist:focus,
+      .secondary-todoist:focus,
+      .tertiary-todoist:focus {
+        box-shadow: 0 0 0 4px #d9ebff, 0px 0 0 1px #0062c9 !important
+      }
+    </style>
+    <style>
+      @media(prefers-color-scheme:dark) {
+        .hasElevatedBoxShadow {
+          box-shadow: none !important
+        }
+      }
+      [data-ogsc] {
+        .hasElevatedBoxShadow {
+          box-shadow: none !important
+        }
+      }
+    </style>
+    <style>
+      .iconCardLink {
+        text-decoration: none !important
+      }
+      .iconCard {
+        border-radius: 10px;
+        border: 1px solid #dcd8d5;
+        background-color: #fff;
+        box-shadow: 0 1px 0 0 #eee;
+        padding: 16px
+      }
+      .iconCard:hover {
+        border: 1px solid #d0cec8;
+        background-color: #fff;
+        box-shadow: 0 1px 1px 0 #eee, 0 1px 4px -1px #e3e2e3
+      }
+      .iconCard:focus {
+        box-shadow: 0 1px 1px 0 #dceafd, 0px 1px 4px -1px #2960c2
+      }
+    </style>
+    <style>
+      .shareButtons a {
+        display: block !important
+      }
+    </style>
+    <style>
+      @media(max-width:480px) {
+        .responsiveColumn {
+          display: inline-block !important;
+          width: 100% !important
+        }
+      }
+    </style>
+    <style>
+      .renderMarkdownContainer>*:not(:last-child) {
+        margin-bottom: 14px !important
+      }
+      pre {
+        border: 1px solid #e8e5e3;
+        border-radius: 6px;
+        padding: 4px 12px
+      }
+      code {
+        border: 1px solid #e8e5e3;
+        border-radius: 3px;
+        padding: 2px;
+        white-space: pre-wrap
+      }
+      pre code {
+        border: 0;
+        border-radius: unset;
+        padding: 0
+      }
+    </style>
+  </head>
+  <body><div style="color:transparent;visibility:hidden;opacity:0;font-size:0px;border:0;max-height:1px;width:1px;margin:0px;padding:0px;border-width:0px!important;display:none!important;line-height:0px!important;"></div>
+  <div style="padding: 0; margin: 0; display: none; overflow: hidden; line-height: 1px; opacity: 0; max-height: 0; max-width: 0;" data-skip-in-text="true">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<div style="padding: 0; margin: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+  </div>
+  <span style="color:transparent;visibility:hidden;display:none;opacity:0;height:0;width:0;font-size:0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</span>
+    <table border="0" width="100%" cellpadding="0" cellspacing="0" role="presentation" align="center">
+      <tbody>
+        <tr>
+          <td style="font-family: Helvetica, Arial, sans-serif;">
+            <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+              <tbody style="width:100%">
+                <tr style="width:100%">
+                  <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; text-align: center; padding-top: 16px; padding-bottom: 16px; vertical-align: top;" align="center" valign="top"><a href="#reference-only" class="underlineOnHover" style="color: #726c65; text-decoration-line: none; font-family: Helvetica; font-size: 13px; font-style: normal; font-weight: 400; line-height: 17.29px; letter-spacing: 0.26px; text-decoration: none !important;">示例行動入口</a></td>
+                </tr>
+              </tbody>
+            </table>
+            <table align="center" width="100%" class="container" border="0" cellpadding="0" cellspacing="0" role="presentation" style="padding: 24px 24px; background-color: #ffffff; border-radius: 10px; max-width: 600px !important;" bgcolor="#ffffff">
+              <tbody>
+                <tr style="width:100%">
+                  <td style="font-family: Helvetica, Arial, sans-serif;">
+                    <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left;padding-bottom:32px">
+                      <tbody>
+                        <tr>
+                          <td style="font-family: Helvetica, Arial, sans-serif;"><img alt="參考圖片" height="32" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/b6f0464da1dce9bddf3ef0307ee63028a7650b4ff52f1d814d8a47ef3ecdb9e1-todoist-logo.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: inline-block; outline: none; border: none; text-decoration: none; margin: 0; text-align: left; padding-bottom: 0;" width="128"></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <div class="content" style="padding: 0; margin: 0;">
+                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:center;padding-bottom:0px">
+                        <tbody>
+                          <tr>
+                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:center">
+                                <tbody>
+                                  <tr>
+                                    <td style="font-family: Helvetica, Arial, sans-serif;">
+                                      <div style="padding: 0; margin: 0;"><img alt="參考圖片" height="186" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/6ae8d81c40cff546e2dd1263de9cbd3a8a247b1160ac924dc5ddea24279b0abf-welcome-solo.gif" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; display: block; outline: none; border: none; text-decoration: none; margin: 0 auto; text-align: center; max-width: 100%;" width="324"></div>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table><span style="display:block;width:100%;height:32px;line-height:32px"> </span>
+                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left">
+                        <tbody>
+                          <tr>
+                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tbody style="width:100%">
+                                  <tr style="width:100%">
+                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; text-align: left; vertical-align: top;" align="left" valign="top">
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">示例文字</p><span style="display:block;width:100%;height:12px;line-height:12px"> </span>
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p><span style="display:block;width:100%;height:12px;line-height:12px"> </span>
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<i>示例文字</i>示例文字<span style="display:inline-block;border-radius:6px;padding:0 4px;min-height:26px;background:#fde7d8">示例文字</span>示例文字</p><span style="display:block;width:100%;height:12px;line-height:12px"> </span>
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p><span style="display:block;width:100%;height:12px;line-height:12px"> </span>
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<strong>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</strong>示例文字</p><span style="display:block;width:100%;height:12px;line-height:12px"> </span>
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">示例文字</p>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table><span style="display:block;width:100%;height:32px;line-height:32px"> </span>
+                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left">
+                        <tbody>
+                          <tr>
+                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tbody style="width:100%">
+                                  <tr style="width:100%">
+                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; text-align: center; vertical-align: top;" align="center" valign="top"><a class="primary-todoist" clicktracking="off" href="#reference-only" style="line-height:22.4px;text-decoration:none;display:inline-block;max-width:100%;mso-padding-alt:0px;border-radius:10px;background-color:#e34432;padding:12px 18px;color:#fff;font-family:Helvetica;font-size:16px;font-style:normal;font-weight:700;letter-spacing:0.16px;padding-top:12px;padding-right:18px;padding-bottom:12px;padding-left:18px"><span>
+</span><span style="max-width:100%;display:inline-block;line-height:120%;mso-padding-alt:0px;mso-text-raise:9px">示例文字</span><span>
+</span></a></td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table><span style="display:block;width:100%;height:32px;line-height:32px"> </span>
+                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left">
+                        <tbody>
+                          <tr>
+                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tbody style="width:100%">
+                                  <tr style="width:100%">
+                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; text-align: left; vertical-align: top;" align="left" valign="top">
+                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<img src="https://res.cloudinary.com/doist-emails/image/fetch/f_png/c_scale,h_48,w_48/r_max/u_fetch:aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC81enlqb3dsN2hiYnovN011NkVEelpCckk5NjhwaXdxUFdKbi8xNmIyMDdlYjJlNjRlZmE5MDhkNjVlYmQ0ZWVhOGNjMC9DaGFyYWN0ZXJfUmFpbi5wbmc%3D/c_scale,h_48,w_48/r_max/fl_layer_apply,g_east,x_39/u_fetch:aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC81enlqb3dsN2hiYnovNjEzMzROeVk2cE10M0NaTUNYNVBhYy83ODIxYzUwNjc5OWVkOTJmMGU1Y2RmMWFhYzA3OWJkYy9QZWRyby5wbmc%3D/c_scale,h_48,w_48/r_max/fl_layer_apply,g_east,x_78/u_fetch:aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC81enlqb3dsN2hiYnovNmNIcWM0NWZNeGlGZ2ZxUTRJQ3VNYi83ZmFiMzU5YTU0NTc5ZDdjYTNmNDg0MTA2OWIyM2E3OC9zdW1tZXIuanBlZw%3D%3D/c_scale,h_48,w_48/r_max/fl_layer_apply,g_east,x_117/u_fetch:aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC81enlqb3dsN2hiYnovNmJNc0hnS2E3a29xVnZkdHJpY3JhL2M4Yjk5ZmY4MjQ5MTgwOGExMjFlNWUwMDE2NjVkNzViL19GcmFuY2VzY2EucG5n/c_scale,h_48,w_48/r_max/fl_layer_apply,g_east,x_156/u_fetch:aHR0cHM6Ly9pbWFnZXMuY3RmYXNzZXRzLm5ldC81enlqb3dsN2hiYnovMWM2enFuUHRMaG5yRlVialBLSU9nTC9lZjI3YjEyZTMzNzc0ZjZmNjYyZTRhYzk1YzU1ZWM2OC9DaGFyYWN0ZXJfTW9kYXNzZXIucG5n/c_scale,h_48,w_48/r_max/fl_layer_apply,g_east,x_195/https://images.ctfassets.net/5zyjowl7hbbz/3AUDbVbEfUgus7RflEm3Ry/742b3f4b8118e929529bd90961f579bd/Character_Panos.png?_a=DATAiZkSZAA0" width="119" height="24" style="border: 0; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; max-width: 100%; vertical-align: middle; margin-top: -3px; height: 24px;" alt="參考圖片">
+ </p>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table><span style="display:block;width:100%;height:32px;line-height:32px"> </span>
+                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:center;padding-top:16px;padding-bottom:0px">
+                        <tbody>
+                          <tr>
+                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                              <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-bottom: 12px; margin-top: 0; margin-left: 0; margin-right: 0;">示例文字</p><img alt="參考圖片" height="auto" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/69a52f7c07aed9fcf57b67d6c015cca096b487878c948c6745b1d0e49fade553-signature.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: block; outline: none; border: none; text-decoration: none; margin: 0 auto; text-align: center;" width="212">
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table><span style="display:block;width:100%;height:32px;line-height:32px"> </span>
+                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left;padding:16px;background-color:#fff9eb;border-radius:10px">
+                        <tbody>
+                          <tr>
+                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                <tbody style="width:100%">
+                                  <tr style="width:100%">
+                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; padding-right: 12px; width: 20px; vertical-align: text-top;" width="20" valign="text-top"><img height="20" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/57ff684d0b83aabe71c90ed33623d83586d9373afff82569ebb636cc6144d144-lightbulb-yellow.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: inline-block; outline: none; border: none; text-decoration: none;" width="20" alt="參考圖片"></td>
+                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; vertical-align: top;" valign="top">
+                                      <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left">
+                                        <tbody>
+                                          <tr>
+                                            <td style="font-family: Helvetica, Arial, sans-serif;">
+                                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                <tbody style="width:100%">
+                                                  <tr style="width:100%">
+                                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; vertical-align: top;" valign="top">
+                                                      <p style="padding: 0; font-size: 16px; line-height: 22.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 700; letter-spacing: 0.16px; color: #25221e; text-align: center; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p><span style="display:block;width:0px;height:12px;line-height:12px"> </span>
+                                                    </td>
+                                                  </tr>
+                                                </tbody>
+                                              </table>
+                                              <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                <tbody style="width:100%">
+                                                  <tr style="width:100%">
+                                                    <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; text-align: center; vertical-align: top;" align="center" valign="top">
+                                                      <p style="padding: 0; font-size: 16px; line-height: 26.4px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.16px; color: #25221e; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;"><a href="#reference-only" style="color:#0f66ae" rel="noreferrer"><span style="color:#0f66ae">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</span></a>示例文字</p>
+                                                    </td>
+                                                  </tr>
+                                                </tbody>
+                                              </table>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <table align="center" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="text-align:left;padding:24px 12px 32px">
+              <tbody>
+                <tr>
+                  <td style="font-family: Helvetica, Arial, sans-serif;">
+                    <table align="center" width="170" border="0" cellpadding="0" cellspacing="0" role="presentation" style="padding-bottom:16px">
+                      <tbody style="width:100%">
+                        <tr style="width:100%">
+                          <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; vertical-align: top;" valign="top"><a href="#reference-only"><img alt="參考圖片" height="24" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/0a017cd6a7c323a54cd8085e190773f894125c9689ef45015b5c3b0a097c25b0-youtube-grey.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: inline-block; outline: none; border: none; text-decoration: none;" width="24"></a></td>
+                          <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; vertical-align: top;" valign="top"><a href="#reference-only"><img alt="參考圖片" height="24" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/e30f8ddea041db5e0877b94c7b8619e2b5376192e1a2c13eb8905abbc3f3178a-linkedin-grey.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: inline-block; outline: none; border: none; text-decoration: none;" width="24"></a></td>
+                          <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; vertical-align: top;" valign="top"><a href="#reference-only"><img alt="參考圖片" height="24" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/db0929519cae5dcba9232b26f870ed96d0f51a6b137256d0ce97ba166b3104f4-instagram-grey.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: inline-block; outline: none; border: none; text-decoration: none;" width="24"></a></td>
+                          <td class data-id="__react-email-column" style="font-family: Helvetica, Arial, sans-serif; vertical-align: top;" valign="top"><a href="#reference-only"><img alt="參考圖片" height="24" src="https://res.cloudinary.com/doist-emails/image/upload/doist-emails/6ff38192e279bf0619a13a009009985daa73da137a4e204fdce5dc7e63598808-reddit-grey.png" style="height: auto; line-height: 100%; -ms-interpolation-mode: bicubic; max-width: 100%; display: inline-block; outline: none; border: none; text-decoration: none;" width="24"></a></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                    <p style="padding: 0; font-size: 13px; line-height: 17.29px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.26px; color: #726c65; text-align: center; margin-bottom: 16px; margin-top: 0; margin-left: 0; margin-right: 0;"><a class="underlineOnHover" href="#reference-only" style="color: #726c65; text-decoration-line: none; font-family: Helvetica; font-size: 13px; font-style: normal; font-weight: 400; line-height: 17.29px; letter-spacing: 0.26px; text-decoration: none !important;">示例行動入口</a>示例文字<a class="underlineOnHover" href="#reference-only" style="color: #726c65; text-decoration-line: none; font-family: Helvetica; font-size: 13px; font-style: normal; font-weight: 400; line-height: 17.29px; letter-spacing: 0.26px; text-decoration: none !important;">示例行動入口</a>示例文字<a class="underlineOnHover" href="#reference-only" style="color: #726c65; text-decoration-line: none; font-family: Helvetica; font-size: 13px; font-style: normal; font-weight: 400; line-height: 17.29px; letter-spacing: 0.26px; text-decoration: none !important;">示例行動入口</a></p>
+                    <p style="padding: 0; font-size: 13px; line-height: 17.29px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.26px; color: #25221e; text-align: center; margin-bottom: 16px; margin-top: 0; margin-left: 0; margin-right: 0;"><a href="#reference-only" class="underlineOnHover" style="color: #726c65; text-decoration-line: none; font-family: Helvetica; font-size: 13px; font-style: normal; font-weight: 400; line-height: 17.29px; letter-spacing: 0.26px; text-decoration: none !important;">示例行動入口</a></p>
+                    <p style="padding: 0; font-size: 13px; line-height: 17.29px; margin: 0; font-family: Helvetica; font-style: normal; font-weight: 400; letter-spacing: 0.26px; color: #726c65; text-align: center; margin-top: 0; margin-bottom: 0; margin-left: 0; margin-right: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    
+  
+</body></html>

@@ -1,0 +1,23 @@
+{
+  "renderer": "WeasyPrint with presentational hints and manually applied width rules",
+  "checks": [
+    {
+      "width": 600,
+      "height": 1403,
+      "text_overflow": false
+    },
+    {
+      "width": 375,
+      "height": 1352,
+      "text_overflow": false
+    },
+    {
+      "width": 320,
+      "height": 1437,
+      "text_overflow": false
+    }
+  ],
+  "actual_browser_tested": false,
+  "actual_email_clients_tested": false,
+  "production_urls": "placeholders"
+}

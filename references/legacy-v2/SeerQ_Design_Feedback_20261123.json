@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-23",
+  "case": "這次，先別急著答應",
+  "image_score": 5,
+  "image_score_out_of": 10,
+  "email_score": 3,
+  "email_score_out_of": 10,
+  "user_verdict": "整體郵件設計不行，要求增加 HTML 郵件模板",
+  "status": "user_rejected_not_positive_reference",
+  "supersedes": "assistant conditional art acceptance",
+  "scope": "只針對這次試作；不擴張成媒材、配色或字體禁令",
+  "user_detailed_reasons": "not provided",
+  "assistant_diagnosis": [
+    "原參考以平面素材為主，未建立整封郵件的版型依據",
+    "主圖、標題和行動入口較分離，服務價值主要靠段落說明",
+    "自行美術驗收標準過於寬鬆；技術通過不能代表視覺通過"
+  ],
+  "diagnosis_status": "assistant analysis, not user-provided reasons"
+}

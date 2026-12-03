@@ -1,0 +1,117 @@
+{
+  "title": "Apple Watch Hermès",
+  "categories": [
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Fashion",
+      "slug": "fashion"
+    },
+    {
+      "name": "Featured Product",
+      "slug": "featured-product"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    }
+  ],
+  "tags": [
+    {
+      "name": "watch",
+      "slug": "watch"
+    },
+    {
+      "name": "luxury",
+      "slug": "luxury"
+    },
+    {
+      "name": "Editorial",
+      "slug": "editorial"
+    },
+    {
+      "name": "tech",
+      "slug": "tech"
+    },
+    {
+      "name": "high end",
+      "slug": "high-end"
+    },
+    {
+      "name": "smartwatch",
+      "slug": "smartwatch"
+    },
+    {
+      "name": "high-quality",
+      "slug": "high-quality"
+    },
+    {
+      "name": "brand alignment",
+      "slug": "brand-alignment"
+    },
+    {
+      "name": "elegant",
+      "slug": "elegant"
+    },
+    {
+      "name": "aspirational",
+      "slug": "aspirational"
+    }
+  ],
+  "company": {
+    "slug": "hermes",
+    "name": "Hermes"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/hermes-apple-watch-luxury-launch.png",
+    "width": 680,
+    "height": 4072
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/hermes-apple-watch-luxury-launch.png",
+    "width": 375,
+    "height": 3096
+  },
+  "publishedAt": "2026-10-27T19:32:17.011Z",
+  "htmlSource": "published",
+  "id": "E17",
+  "brand": "Hermès",
+  "slug": "hermes-apple-watch-luxury-launch",
+  "source_url": "https://reallygoodemails.com/emails/hermes-apple-watch-luxury-launch",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 76485,
+    "tables": 76,
+    "images": 15,
+    "anchors": 32,
+    "has_media_query": true,
+    "source_sha256": "d6dc68c75abd9ed0876ae4ae51f4db084155f17d994080a0c1db771ba43fc0cb"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    4072
+  ],
+  "desktop_image": "images/E17.jpg",
+  "mobile_original_dimensions": [
+    375,
+    3096
+  ],
+  "mobile_image": "images/E17-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "人物編輯攝影",
+  "section_flow": "品牌 → 主人物攝影 → 短詩式介紹與 CTA → 產品網格 → 第二視覺 → 頁尾",
+  "learn": "先用人物與空間建立品牌，再讓物件與細節逐段接上。",
+  "seerq_boundary": "可借鑑中性人物與產品關係；需要自有或另製素材，不仿造聯名。",
+  "code_file": "html/E17.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 62416,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

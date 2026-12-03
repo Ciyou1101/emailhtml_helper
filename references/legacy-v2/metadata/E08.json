@@ -1,0 +1,93 @@
+{
+  "title": "More MOO for you 📗",
+  "categories": [
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    }
+  ],
+  "tags": [
+    {
+      "name": "accessories",
+      "slug": "accessories"
+    },
+    {
+      "name": "greeting-cards",
+      "slug": "greeting-cards"
+    },
+    {
+      "name": "business cards",
+      "slug": "business-cards"
+    },
+    {
+      "name": "postcards",
+      "slug": "postcards"
+    },
+    {
+      "name": "stickers",
+      "slug": "stickers"
+    },
+    {
+      "name": "flyers",
+      "slug": "flyers"
+    }
+  ],
+  "company": {
+    "slug": "moo",
+    "name": "Moo"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/moo-everything-you-need.png",
+    "width": 680,
+    "height": 2038
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/moo-everything-you-need.png",
+    "width": 375,
+    "height": 4303
+  },
+  "publishedAt": "2026-07-03T23:06:15.818Z",
+  "htmlSource": "published",
+  "id": "E08",
+  "brand": "MOO",
+  "slug": "moo-everything-you-need",
+  "source_url": "https://reallygoodemails.com/emails/moo-everything-you-need",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 57485,
+    "tables": 44,
+    "images": 13,
+    "anchors": 32,
+    "has_media_query": true,
+    "source_sha256": "017c9d9c7b0cde79a8060fa78517bec7a687fed3f6f8c9928c2f405066176dc7"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2038
+  ],
+  "desktop_image": "images/E08.jpg",
+  "mobile_original_dimensions": [
+    375,
+    4303
+  ],
+  "mobile_image": "images/E08-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "實物場景與網格選品",
+  "section_flow": "品牌導覽 → 問句與 CTA → 道具實物大圖 → 產品網格 → 品牌入口",
+  "learn": "先以短問句開場，再用實物舞台和較小的選品網格切換資訊密度。",
+  "seerq_boundary": "可用於多主題內容推薦；原道具只作圖文關係參考。",
+  "code_file": "html/E08.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 41285,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="zh-Hant" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8"><title>E06 HotelTonight｜HTML 結構研究版</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+
+    <style type="text/css">
+      #outlook a {
+        padding: 0;
+      }
+      .ReadMsgBody {
+        width: 100%;
+      }
+      .ExternalClass {
+        width: 100%;
+      }
+      .ExternalClass,
+      .ExternalClass span,
+      .ExternalClass td,
+      .ExternalClass div,
+      .ExternalClass p,
+      .ExternalClass font {
+        line-height: 100%;
+      }
+      body,
+      table,
+      td {
+        -webkit-text-size-adjust: 100% !important;
+        -ms-text-size-adjust: 100% !important;
+        margin: 0;
+        padding: 0;
+      }
+      table,
+      td {
+        mso-table-lspace: 0pt !important;
+        mso-table-rspace: 0pt !important;
+        -ms-text-size-adjust: 100% !important;
+        -webkit-text-size-adjust: 100% !important;
+        border-spacing: 0 !important;
+        overflow: hidden;
+        border-collapse: collapse !important;
+      }
+      img {
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+      a img {
+        border: none;
+      }
+      div {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        outline: 0;
+      }
+      div[style*="margin: 16px 0;"] {
+        margin: 0 !important;
+      }
+      a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+      @media only screen and (max-width:650px) {
+        .devicewidth {
+          width: 100% !important;
+          margin-left: 0 !important;
+          max-width: 100% !important;
+        }
+        .bodywidth {
+          width: 90% !important;
+          margin-right: 5% !important;
+          margin-left: 5% !important;
+          max-width: 100% !important;
+        }
+        .bodywidth2 {
+          width: 92% !important;
+          margin-right: 4% !important;
+          margin-left: 4% !important;
+          max-width: 100% !important;
+        }
+        .center {
+          text-align: center !important;
+          margin: 0 auto !important;
+        }
+        .center img {
+          margin: 0 auto !important
+        }
+        .left-a {
+          text-align: left !important;
+        }
+        .mobhide {
+          display: none !important;
+          width: 0 !important;
+          height: 0 !important
+        }
+        .mobshow {
+          display: block !important;
+          width: auto !important;
+          height: auto !important
+        }
+        .m-perks {
+          display: table !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          height: auto !important
+        }
+        .bg-w {
+          background-color: #FFFFFE !important;
+        }
+        th {
+          display: block !important;
+          width: 100% !important;
+        }
+        u+.body .gmail-blend-screen {
+          background: #180529;
+          mix-blend-mode: screen;
+        }
+        u+.body .gmail-blend-difference {
+          background: #180529;
+          mix-blend-mode: difference;
+        }
+        u+.body .gmail-blend-screen2 {
+          background: #000;
+          mix-blend-mode: screen;
+        }
+        u+.body .gmail-blend-difference2 {
+          background: #000;
+          mix-blend-mode: difference;
+        }
+        u+.dbg .gmail-blend-exclusion-blk {
+          background-color: #2D1641;
+          mix-blend-mode: exclusion;
+        }
+        u+.dbg .gmail-blend-difference-blk {
+          background-color: #2D1641;
+          mix-blend-mode: difference;
+          color: #fff;
+        }
+        u+.body .dm-t {
+          color: #DDC1F5 !important;
+        }
+        u+.body .dm-brd {
+          border: 1px solid #DDC1F5 !important;
+        }
+        .hero2 {
+          height: 360px !important
+        }
+        .hero2-bar {
+          width: 90% !important;
+        }
+        .padb0 td {
+          padding: 8px 0 0 !important;
+        }
+        .padt10 {
+          padding-top: 10px !important;
+        }
+        .hero-h {
+          height: 400px !important;
+        }
+        .hero {
+          font-size: 32px !important;
+          line-height: 39px !important;
+        }
+        .hero p {
+          margin: 120px 0 0 !important;
+        }
+        .logo-h {
+          height: 180px !important;
+        }
+        .twocol-h {
+          height: auto !important;
+          padding: 80px 0 !important
+        }
+        .twocol-h2 {
+          height: auto !important;
+          padding: 12px 0 !important
+        }
+        .twocol-h .big {
+          font-size: 80px !important;
+          line-height: 84px !important
+        }
+        .twocol-h .bottom {
+          margin: 0 0 20px !important
+        }
+        .twocol-h2 .box-h {
+          height: auto !important;
+          padding: 30px 0 !important
+        }
+        .twocol-h3 {
+          height: auto !important;
+          padding: 30px 0 !important
+        }
+        [data-ogsc] .mso-d {
+          color: #9d73bf !important;
+        }
+        [data-ogsc] .dm-t {
+          color: #9d73bf !important;
+        }
+        form,
+        .sc-block-c1t6y2yq-ic-form,
+        .ie-input-c1t6y2yq-ic-text-select .ie-text-in {
+          margin: 0 auto !important;
+          max-width: 320px !important;
+          width: 90% !important
+        }
+      }
+    </style>
+    <style type="text/css">
+      @media only screen and (max-width:650px) {
+        u+.body .bg2gradient {
+          background-image: url('http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/6530386e-5b0b-490a-82c2-22c5f611e755.png') !important;
+          background: url('http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/6530386e-5b0b-490a-82c2-22c5f611e755.png') !important;
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: 100% 100%;
+          !important
+        }
+        #converted-body .bg2gradient {
+          background: linear-gradient(180deg, rgba(221, 227, 243, 1) 0%, rgba(227, 222, 252, 1) 42%, rgba(242, 227, 233, 1) 98%) !important;
+          background-color: #e3defc !important;
+          background-image: linear-gradient(180deg, rgba(221, 227, 243, 1) 0%, rgba(227, 222, 252, 1) 42%, rgba(242, 227, 233, 1) 98%) !important;
+        }
+      }
+    </style>
+    <style type="text/css">
+      @media screen {
+        @font-face {
+          font-family: 'Cereal';
+          src: url('https://web-assets.hoteltonight.com/fonts/Cereal/AirbnbCereal_W_Bk.woff') format('woff');
+          font-weight: 400;
+        }
+        @font-face {
+          font-family: 'Cereal-Md';
+          src: url('https://web-assets.hoteltonight.com/fonts/Cereal/AirbnbCereal_W_Md.woff') format('woff');
+          font-weight: 500;
+        }
+        @font-face {
+          font-family: 'Cereal-Bd';
+          src: url('https://web-assets.hoteltonight.com/fonts/Cereal/AirbnbCereal_W_Bd.woff') format('woff');
+          font-weight: 600;
+        }
+        @font-face {
+          font-family: gotham-book;
+          src: url("https://www.hoteltonight.com/ht-web/assets/gotham-book.woff") format("woff");
+          font-weight: normal;
+          font-style: normal;
+        }
+        @font-face {
+          font-family: gotham-medium;
+          src: url("https://www.hoteltonight.com/ht-web/assets/gotham-medium.woff") format("woff");
+          font-weight: normal;
+          font-style: normal;
+        }
+        @font-face {
+          font-family: gotham-bold;
+          src: url("https://www.hoteltonight.com/ht-web/assets/gotham-bold.woff") format("woff");
+          font-weight: normal;
+          font-style: normal;
+        }
+      }
+    </style>
+  </head>
+  <body style="padding:0;margin:0;background-color:#ebecee;" bgcolor="#ebecee" class="body">
+    <style type="text/css">
+      div.preheader {
+        display: none !important;
+      }
+    </style>
+    <div class="preheader" style="font-size: 1px; display: none !important;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+    <div style="display:none;font-size:1px;color:#eeeeee;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+    <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+      <tr>
+        <td class="stylingblock-content-wrapper camarker-inner"></td>
+      </tr>
+    </table>
+    <table style="width:100%;" role="presentation" border="0" cellpadding="0" cellspacing="0" bgcolor="#ebecee">
+      <tr>
+        <td valign="top" align="center">
+
+          <table width="100%" style="width:100%;max-width:600px;margin:0 auto;background-color:#FFFFFE;" role="presentation" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+              <td valign="top" align="center">
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+                      <table width="100%" style="width:100%;max-width:600px;background-color:#2D1641;margin:0 auto" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center">
+                            <table width="100%" style="width:100%;max-width:540px;" role="presentation" border="0" cellpadding="0" cellspacing="0" class="bodywidth">
+                              <tr>
+                                <td height="1" style="font-size:1px;line-height:1px;height:1px;"> </td>
+                              </tr>
+                              <tr>
+                                <td height="7" style="font-size:7px;line-height:7px;height:7px;" class="mobhide"> </td>
+                              </tr>
+                              <tr>
+                                <th valign="middle" align="left" width="50%">
+                                  <table width="100%" role="presentation" border="0" cellpadding="0" cellspacing="0" class="padb0">
+                                    <tr>
+                                      <td valign="middle" align="left" style="width:36px" width="36">
+                                        <img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/602c5dfb-1c53-4830-b634-2c001627e3f2.png" alt="參考圖片" width="27" style="display:block">
+                                      </td>
+                                      <td valign="middle" align="left" style="font-family:Cereal-Bd,Arial,Sans-serif;font-size:14px;line-height:18px;color:#FFFFFE;">示例文字</td>
+                                    </tr>
+                                  </table>
+                                </th>
+                              </tr>
+                              <tr>
+                                <td height="8" style="font-size:8px;line-height:8px;height:8px;"> </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                      <table width="100%" style="width:100%;max-width:600px;margin:0 auto" border="0" cellpadding="0" cellspacing="0" role="presentation" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center">
+                            <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/99c00e43-287c-499a-b02b-df729c58adac.jpg" alt="參考圖片" width="600" style="width:100%;max-width:600px;display:block;"></a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+                      <table width="100%" style="width:100%;max-width:600px;margin:0 auto;background:linear-gradient(180deg, rgba(221,227,243,1) 0%, rgba(227,222,252,1) 42%, rgba(242,227,233,1) 98%);background-color:#e3defc;" align="center" cellspacing="0" cellpadding="0" role="presentation" border="0" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center" style="padding:60px 0">
+                            <div class="gmail-blend-difference">
+                              <div class="gmail-blend-difference">
+                                <table width="100%" style="width:100%;max-width:480px;margin:0 auto;" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                                  <tr>
+                                    <td valign="top" align="center" style="font-family:Cereal-Bd,Arial,sans-serif;font-size:30px;line-height:36px;font-weight:bold;color:#2d1641" class="dm-t">
+                                      <p style="margin-top:0px;margin-bottom:20px;">示例文字</p>
+                                    </td>
+                                  </tr>
+                                </table>
+                                <table width="100%" style="width:100%;max-width:420px;margin:0 auto;" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                                  <tr>
+                                    <td valign="top" align="center" style="font-family:Cereal,Arial,sans-serif;font-size:18px;line-height:25px;color:#2d1641" class="dm-t">
+                                      <p style="margin-top:0px;margin-bottom:0px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </div>
+                            </div>
+                            <table width="100%" style="width:100%;max-width:480px;margin:0 auto;" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                              <tr>
+                                <td valign="top" align="center" style="padding:30px 0 0">
+                                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#FFFFFE;width:100%;max-width:260px;border-radius:10px">
+                                    <tr>
+                                      <td valign="middle" align="center" style="font-family:Cereal-Md,Arial,sans-serif;font-size:18px;line-height:24px;padding:16px 20px">
+                                        <a href="#reference-only" style="text-decoration:none;color:#2d1641">示例行動入口</a>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+                      <table width="100%" style="width:100%;max-width:600px;margin:0 auto" role="presentation" border="0" cellpadding="0" cellspacing="0" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center" background="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/2342d638-17d8-4915-8fdb-888c288e588e.jpg" style="background-image:url('http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/2342d638-17d8-4915-8fdb-888c288e588e.jpg');background-repeat:no-repeat;background-position:center;background-size:100% 100%;" bgcolor="#1d0c28">
+
+                            <table width="100%" style="width:100%;max-width:600px;margin:0 auto;" align="center" cellspacing="0" cellpadding="0" role="presentation" border="0" class="devicewidth">
+                              <tr>
+                                <td valign="top" align="center" style="padding:40px 0 0">
+                                  <table width="100%" style="width:100%;max-width:450px;margin:0 auto" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                                    <tr>
+                                      <td valign="top" align="center" style="font-family:Cereal-Md,Arial,sans-serif;font-weight:500;color:#FFFFFE">
+                                        <a href="#reference-only" style="text-decoration:none;color:#222221"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/54a6bd5f-1f16-45b7-936e-68504f647f52.png" alt="參考圖片" width="180" style="font-size:12px;line-height:15px;display:block"></a>
+
+                                        <img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/3af79f90-a73d-49b7-a8a3-2365431c5079.png" alt="參考圖片" width="160" style="font-size:12px;display:block">
+                                        <div class="gmail-blend-screen2">
+                                          <div class="gmail-blend-difference2">
+                                            <p style="margin-top:0;margin-bottom:0;font-size:28px;line-height:32px;">
+                                              <a href="#reference-only" style="text-decoration:none;color:#FFFFFE" class="mso-white">示例行動入口</a>
+                                            </p>
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td valign="top" align="center" style="font-family:Cereal,Arial,sans-serif;font-size:12px;line-height:20px;color:#FFFFFE" class="mso-white">
+                                        <div class="gmail-blend-screen2">
+                                          <div class="gmail-blend-difference2">
+                                            <p style="margin-top:14px;margin-bottom:20px">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br class="mobhide">示例文字<a href="#reference-only" style="text-decoration:underline;color:#FFFFFE" class="mso-white">示例行動入口</a>示例文字</p>
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td valign="top" align="center" style="padding-bottom:50px">
+                                        <div class="gmail-blend-screen2">
+                                          <div class="gmail-blend-difference2">
+                                            <table role="presentation" style="width:260px;background-color:#FFFFFE;border-radius:10px;display:inline-block;" cellspacing="0" cellpadding="0" border="0" class="center">
+                                              <tr>
+                                                <td align="center" style="font-family:Cereal-Md,Arial,sans-serif;font-size:18px;line-height:24px;padding:16px 0;">
+                                                  <div style="width:260px;margin:0 auto;text-align:center">
+                                                    <a href="#reference-only" style="text-decoration:none;color:#222221;padding:12px 0;">示例行動入口</a>
+                                                  </div>
+                                                </td>
+                                              </tr>
+                                            </table>
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+
+                            </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+                      <table width="100%" style="width:100%;max-width:600px;margin:0 auto" border="0" role="presentation" cellpadding="0" cellspacing="0" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center" style="padding-top:40px">
+                            <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/185e480c-fbd7-45b6-ad70-2e3797c9cecc.png" alt="參考圖片" width="540" style="width:100%;max-width:540px;display:block;"></a>
+                          </td>
+                        </tr>
+                      </table>
+                      <table width="100%" style="width:100%;max-width:420px;margin:0 auto;" align="center" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                        <tr>
+                          <td valign="top" align="center" style="font-family:Cereal-Bd,Arial,sans-serif;font-size:28px;line-height:32px;font-weight:bold;color:#2D1641;text-transform:uppercase;padding-top:20px;">
+                            <img src="https://d38whlyjfr4rg3.cloudfront.net/emails/America/Journeys/Welcome/Badges/Deal%20Badge/30-days-email-welcome-deal-badge-EN.jpg" alt="參考圖片" width="100" style="display:block;" align="center">
+                            <p style="margin-top:0px;margin-bottom:0px;">示例文字</p>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" align="center" style="font-family:Cereal,Arial,sans-serif;font-size:18px;line-height:26px;color:#8F94A0">
+                            <p style="margin-top:15px;margin-bottom:20px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" align="center" style="padding:0px 0 50px">
+                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #6B3299;width:100%;max-width:260px;border-radius:12px">
+                              <tr>
+                                <td valign="middle" align="center" style="padding:2px;">
+                                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#FFFFFE;width:100%;max-width:260px;border-radius:10px">
+                                    <tr>
+                                      <td valign="middle" align="center" style="font-family:Cereal-Md,Arial,sans-serif;font-size:18px;line-height:24px;padding:16px 20px">
+                                        <a href="#reference-only" style="text-decoration:none;color:#6B3299;">示例行動入口</a>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+                      <table width="100%" style="width:100%;max-width:600px;margin:0 auto;background-color:#ebecee" border="0" role="presentation" cellpadding="0" cellspacing="0" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center" style="padding:40px 0 50px">
+                            <table width="100%" style="width:100%;max-width:420px;margin:0 auto;" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                              <tr>
+                                <td valign="top" align="center">
+                                  <img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/f4306a83-9b78-4442-8b3c-2376b3f3707d.png" alt="參考圖片" width="53" style="display:block;">
+                                </td>
+                              </tr>
+                              <tr>
+                                <td align="center"> <a href="#reference-only"><img alt="參考圖片" style="width:100%;max-width:250px;display:block;" src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/e2120db9-d38f-4d45-9c0b-1f48b6f898ed.png" width="250"></a> </td>
+                              </tr>
+                              <tr>
+                                <td valign="top" align="center" style="font-family:Cereal-Bd,Arial,sans-serif;font-size:28px;line-height:34px;font-weight:bold;color:#2D1641;text-transform:uppercase;padding-top:20px;">
+                                  <p style="margin-top:0px;margin-bottom:0px;">示例文字</p>
+                                </td>
+                              </tr>
+                              <tr>
+                                <td valign="top" align="center" style="font-family:Cereal,Arial,sans-serif;font-size:18px;line-height:26px;color:#2D1641">
+                                  <p style="margin-top:20px;margin-bottom:0px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+                      <table width="100%" style="width:100%;max-width:540px;margin:0 auto;" align="center" cellspacing="0" cellpadding="0" role="presentation" border="0" class="bodywidth">
+                        <tr>
+                          <td valign="top" align="center" style="font-family:Cereal-Bd,Arial,sans-serif;font-size:30px;line-height:36px;color:#2D1641;font-weight:bold;padding:60px 0">
+                            <p style="margin-top:0px;margin-bottom:30px;">示例文字</p>
+                            <table width="100%" style="max-width:260px" cellspacing="0" cellpadding="0" role="presentation" border="0">
+                              <tr>
+                                <th valign="top" align="center">
+                                  <a href="#reference-only"><img src="https://d38whlyjfr4rg3.cloudfront.net/emails/America/Social/Apple%20App%20Store%20Badge%20V2.png" alt="參考圖片" width="108" style="display:block;"></a>
+                                </th>
+                                <th valign="top" align="center" class="padt10">
+                                  <a href="#reference-only"><img src="https://d38whlyjfr4rg3.cloudfront.net/emails/America/Social/Google%20Play%20Badge.png" alt="參考圖片" width="121" style="display:block;"></a>
+                                </th>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner">
+<table width="100%" style="width:100%;max-width:540px;margin:0 auto" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" class="bodywidth">
+                        <tr>
+                          <td valign="top" align="center" style="padding-top:30px">
+                            <img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/ea2e2ffa-d752-4396-9d50-56949e5c04a3.png" alt="參考圖片" width="540" style="width:100%;max-width:540px;display:block;">
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" align="center" style="padding:60px 0 40px">
+                            <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/de8a7378-5f8d-4a98-89c8-6e108218b663.png" alt="參考圖片" width="231" style="display:block;"></a>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" align="center">
+                            <table width="100%" style="width:100%;max-width:125px;margin:0 auto;" cellspacing="0" cellpadding="0" role="presentation" border="0">
+                              <tr>
+                                <td valign="top" align="center" width="25%">
+                                  <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/a5712775-6fbd-420a-bd7c-bdd3318842e5.png" alt="參考圖片" width="11" style="display:block;"></a>
+                                </td>
+                                <td valign="top" align="center">
+                                  <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/40795335-4dce-4f8f-bff1-14124d9c6335.png" alt="參考圖片" width="21" style="display:block;"></a>
+                                </td>
+                                <td valign="top" align="center" width="30%">
+                                  <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/9480ca93-0252-4992-ad8e-4bbb118f8119.png" alt="參考圖片" width="17" style="display:block;"></a>
+                                </td>
+                                <td valign="top" align="center">
+                                  <a href="#reference-only"><img src="http://image.news.hoteltonight.com/lib/fe3715707564057b7c1271/m/1/6b0d041a-6c94-4daf-90c0-37fd1cb2f831.png" alt="參考圖片" width="19" style="display:block;"></a>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" align="center" style="font-family:Cereal,Arial,Sans-serif;font-size:16px;line-height:22px;color:#2D1641;padding-top:32px;">
+                            <p style="margin-top:40px;margin-bottom:0px;">
+                              <a href="#reference-only" style="text-decoration:underline;font-family:Cereal-Bd,Arial,sans-serif;color:#2D1641;font-weight:bold;">示例行動入口</a>
+                            </p>
+                            <p style="margin-top:25px;margin-bottom:0px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                            <p style="margin-top:25px;margin-bottom:0px;">
+                              <u style="text-decoration:none;color:#2D1641;">示例文字<br>示例文字</u>
+                            </p>
+                            <p style="margin-top:25px;margin-bottom:60px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br class="mobhide">示例文字<a href="#reference-only" style="white-space:nowrap;text-decoration:underline;font-family:Cereal-Bd,Arial,sans-serif;color:#2D1641;font-weight:bold;">示例行動入口</a>示例文字</p>
+                          </td>
+                        </tr>
+                      </table>
+                      <table width="100%" style="width:100%;max-width:600px;background-color:#2D1641" role="presentation" border="0" cellpadding="0" cellspacing="0" class="devicewidth">
+                        <tr>
+                          <td valign="top" align="center" style="font-family:Cereal,Arial,Sans-serif;font-size:12px;line-height:16px;color:#FFFFFE">
+                            <p style="margin:14px">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table> </td>
+            </tr>
+          </table>
+
+          </td>
+      </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+      <tr>
+        <td class="stylingblock-content-wrapper camarker-inner">
+          <table style="width:100%;" cellspacing="0" cellpadding="0" border="0" align="center" role="presentation">
+            <tr>
+              <td style="font-size:0px; line-height:0px; display:none;">
+                
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    </body>
+</html>

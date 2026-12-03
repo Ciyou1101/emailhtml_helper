@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="zh-Hant" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" style="-webkit-text-size-adjust: none; -webkit-font-smoothing: antialiased; color-scheme: light dark; supported-color-schemes: light dark;">
+  <head>
+
+    <meta charset="utf-8"><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="date=no">
+    <meta name="format-detection" content="address=no">
+    <meta name="format-detection" content="email=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="robots" content="noindex">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>E02 Grammarly｜HTML 結構研究版</title>
+    <style type="text/css">
+      u+#body a {
+        color: inherit;
+        text-decoration: none;
+        font-size: inherit;
+        font-family: inherit;
+        font-weight: inherit;
+        line-height: inherit
+      }
+    </style>
+    <style type="text/css">
+      ReadMsgBody {
+        width: 100%
+      }
+      .ExternalClass {
+        width: 100%
+      }
+      .ExternalClass,
+      .ExternalClass p,
+      .ExternalClass span,
+      .ExternalClass font,
+      .ExternalClass td,
+      .ExternalClass div {
+        line-height: 100%
+      }
+      body {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        margin: 0 auto !important
+      }
+      html {
+        -webkit-text-size-adjust: none;
+        -webkit-font-smoothing: antialiased
+      }
+      a {
+        outline: 0
+      }
+      img {
+        display: block;
+        outline: 0
+      }
+      a img {
+        border: 0
+      }
+      td {
+        mso-line-height-rule: exactly
+      }
+      table td {
+        border-collapse: collapse
+      }
+      @-ms-viewport {
+        width: device-width
+      }
+      a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important
+      }
+    </style>
+    <style type="text/css">
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400;
+        mso-generic-font-family: swiss;
+        font-display: swap;
+        mso-font-alt: Helvetica, Arial, sans-serif;
+        src: url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-regular.otf') format('otf'), url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-regular.woff2') format('woff2')
+      }
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        mso-generic-font-family: swiss;
+        font-display: swap;
+        mso-font-alt: Helvetica, Arial, sans-serif;
+        src: url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-bold.otf') format('otf'), url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-bold.woff2') format('woff2')
+      }
+      @font-face {
+        font-family: 'Inter';
+        font-style: italic;
+        font-weight: 400;
+        mso-generic-font-family: swiss;
+        font-display: swap;
+        mso-font-alt: Helvetica, Arial, sans-serif;
+        src: url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-italic.otf') format('otf'), url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-italic.woff2') format('woff2')
+      }
+      @font-face {
+        font-family: 'Inter';
+        font-style: italic;
+        font-weight: 700;
+        mso-generic-font-family: swiss;
+        font-display: swap;
+        mso-font-alt: Helvetica, Arial, sans-serif;
+        src: url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-bold-italic.otf') format('otf'), url('https://grammarly-marketing.s3.amazonaws.com/emails-images/fonts/inter/inter-bold-italic.woff2') format('woff2')
+      }
+    </style>
+    <style type="text/css">
+      td,
+      p,
+      a,
+      span,
+      strong {
+        font-family: 'Inter', Helvetica, Arial, sans-serif;
+        font-weight: 400;
+        color: #333954
+      }
+      a {
+        color: #4a6ee0
+      }
+      li {
+        font-family: 'Inter', Helvetica, Arial, sans-serif;
+        font-weight: 400;
+        color: #333954
+      }
+      .h1 {
+        font-family: 'Inter', Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 48px;
+        color: #0e101a
+      }
+      .h2 {
+        font-family: 'Inter', Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 32px;
+        color: #0e101a
+      }
+      .h3 {
+        font-family: 'Inter', Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 24px;
+        color: #0e101a
+      }
+      sup,
+      sub {
+        vertical-align: baseline;
+        position: relative;
+        top: -0.4em
+      }
+    </style>
+    <style type="text/css">
+      @media only screen and (max-width:480px) {
+        .container {
+          width: 100% !important
+        }
+        .footer {
+          width: auto !important;
+          margin-left: 0
+        }
+        .mobile-hidden {
+          display: none !important
+        }
+        .logo {
+          display: block !important;
+          padding: 0 !important
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+          max-height: auto !important
+        }
+        .header img {
+          max-width: 100% !important;
+          height: auto !important;
+          max-height: auto !important
+        }
+        .photo img {
+          width: 100% !important;
+          max-width: 100% !important;
+          height: auto !important
+        }
+        .drop {
+          display: block !important;
+          width: 100% !important;
+          float: left;
+          clear: both
+        }
+        .footerlogo {
+          display: block !important;
+          width: 100% !important;
+          padding-top: 15px;
+          float: left;
+          clear: both
+        }
+        .nav4,
+        .nav5,
+        .nav6 {
+          display: none !important
+        }
+        .tableBlock {
+          width: 100% !important
+        }
+        .responsive-td {
+          width: 100% !important;
+          display: block !important;
+          padding: 0 !important
+        }
+        .fluid,
+        .fluid-centered {
+          width: 100% !important;
+          max-width: 100% !important;
+          height: auto !important;
+          margin-left: auto !important;
+          margin-right: auto !important
+        }
+        .fluid-centered {
+          margin-left: auto !important;
+          margin-right: auto !important
+        }
+        table .stylingblock-content-wrapper {
+          border: none !important
+        }
+        * {
+          -webkit-text-size-adjust: none;
+          -ms-text-size-adjust: none;
+          -webkit-font-smoothing: antialiased
+        }
+        .height {
+          height: auto !important
+        }
+        .hide {
+          display: none !important
+        }
+        .stack {
+          display: block !important;
+          width: 100% !important
+        }
+        .w100P {
+          width: 100% !important;
+          height: auto !important
+        }
+        .textC {
+          text-align: center !important
+        }
+        .marginCenter table {
+          margin: 0 auto !important
+        }
+        .show {
+          display: block !important;
+          max-height: none !important;
+          overflow: visible !important;
+          line-height: normal !important
+        }
+        .showTable {
+          display: inline-block !important
+        }
+        h1 {
+          font-family: 'Inter', Helvetica, Arial, sans-serif;
+          font-weight: 700;
+          font-size: 28px;
+          line-height: 40px
+        }
+        .LogoMobilePadding {
+          padding-left: 16px !important
+        }
+        .MobileCTAPadding {
+          padding-right: 16px !important
+        }
+        .MobileTableWidth {
+          width: 91% !important
+        }
+        .w24 {
+          width: 24px !important
+        }
+        .w56 {
+          width: 56px !important
+        }
+        .w80 {
+          width: 80px !important
+        }
+        .w104 {
+          width: 104px !important
+        }
+        .hw64 {
+          width: 64px !important;
+          height: 64px !important
+        }
+        .hw158 {
+          width: 158px !important;
+          height: 158px !important
+        }
+        .dirLTR {
+          direction: ltr !important
+        }
+      }
+    </style>
+    <style type="text/css">
+      :root {
+        color-scheme: light dark;
+        supported-color-schemes: light dark
+      }
+      @media(prefers-color-scheme:dark) {
+        td,
+        p,
+        span,
+        li {
+          color: #fff !important
+        }
+        a {
+          color: #4c7af1
+        }
+        .footerlink {
+          color: #fff !important;
+          text-decoration: underline !important
+        }
+        .footerline {
+          background-color: none !important;
+          border-bottom: solid 1px #fff !important
+        }
+        .fbWhite {
+          content: url('https://image.send.grammarly.com/lib/fe8f12747760017576/m/3/EBS-Facebook-White_Footer_Icon-000.png') !important
+        }
+        .igWhite {
+          content: url('https://image.send.grammarly.com/lib/fe8f12747760017576/m/3/EBS-Instagram-White_Footer_Icon-000.png') !important
+        }
+        .twWhite {
+          content: url('https://image.send.grammarly.com/lib/fe8f12747760017576/m/3/EBS-Twitter-White_Footer_Icon-000.png') !important
+        }
+        .liWhite {
+          content: url('https://image.send.grammarly.com/lib/fe8f12747760017576/m/3/EBS-LinkedIn-White_Footer_Icon-000.png') !important
+        }
+        td .darkBody {
+          background-color: #000001 !important
+        }
+        .lightimage {
+          display: none !important
+        }
+        .darkimageWrapper,
+        .darkimage {
+          display: block !important
+        }
+        .darkModeBG {
+          background-color: #323342 !important
+        }
+        .DarkHeader {
+          background-color: #f5f5f5 !important
+        }
+        .darkModeDarkCopy {
+          color: #000001 !important
+        }
+        .darkModeLink {
+          color: #4c7af1 !important;
+          font-weight: bold !important
+        }
+        [data-ogsc] .darkBody {
+          background-color: #000001 !important
+        }
+        [data-ogsc] .lightimage {
+          display: none !important
+        }
+        [data-ogsc] .darkimageWrapper,
+        [data-ogsc] .darkimage {
+          display: block !important
+        }
+      }
+      [data-ogsc] .lightimage {
+        display: none !important
+      }
+      [data-ogsc] .darkimageWrapper,
+      [data-ogsc] .darkimage {
+        display: block !important
+      }
+    </style>
+
+    </head>
+  <body id="body" class="body darkModeBG" bgcolor="#F5F5F5" style="-webkit-text-size-adjust: none; -ms-text-size-adjust: none; -webkit-font-smoothing: antialiased; padding: 0; margin: 0 auto !important;">
+    <div style="color:transparent;visibility:hidden;opacity:0;font-size:0px;border:0;max-height:1px;width:1px;margin:0px;padding:0px;border-width:0px!important;display:none!important;line-height:0px!important;"><img border="0" width="1" height="1" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="參考圖片"></div>
+    <span style="color:transparent;visibility:hidden;display:none;opacity:0;height:0;width:0;font-size:0;">示例文字</span><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" style="border:0;width:1px;height:1px;border-width:0px!important;display:none!important;line-height:0!important;" width="1" height="1" alt="參考圖片">示例文字<table cellpadding="0" cellspacing="0" border="0" align="center" width="100%" class="darkModeBG" bgcolor="#F5F5F5">
+      <tr>
+        <td align="center" valign="top" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+          <table cellpadding="0" cellspacing="0" border="0" align="center" width="600" class="container" style="margin:0 auto;">
+            <tr>
+              <td valign="top" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+
+                <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                  <tr>
+                    <td class="stylingblock-content-wrapper camarker-inner" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+
+                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                        <tr>
+                          <td class="stylingblock-content-wrapper camarker-inner">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                              <tr>
+                                <td align="left" class="LogoMobilePadding" height="82" valign="middle"> <a alias="header-logo-homepage" href="#reference-only" style="text-decoration:none;border:0;display:inline-block;" title="Grammarly"><img alt="參考圖片" border="0" class="lightimage" height="34" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/Grammarly%20Primary%20Lockup_Light%20BG.png" style="display: block;" title="Grammarly" width="157"></a>
+
+                                  <div class="darkimageWrapper" style="mso-hide: all; display: none;"> <a alias="header-logo-homepage" href="#reference-only" style="text-decoration:none;border:0;display:inline-block;" title="Grammarly"><img alt="參考圖片" border="0" class="darkimage" height="34" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/Grammarly%20Primary%20Lockup_Dark%20BG.png" style="display: block;" title="Grammarly" width="157"></a></div>
+
+                                  </td>
+                                <td align="right" class="MobileCTAPadding" height="82" valign="middle" width="55%"> <span style="font-family:Arial,Helvetica,sans-serif;"><b><b><a alias="header-hyperlink-upgrade" conversion="false" data-linkto="other" href="#reference-only" style="color:#027E6F;text-decoration:none;" title=""><b>示例文字</b>示例文字</a></b></b></span></td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" bgcolor="#FFFFFF" class="darkBody" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+                            <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                              <tr>
+                                <td class="stylingblock-content-wrapper camarker-inner" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+                                  <table cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                    <tr>
+                                      <td align="center" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;"> <a alias="hero-gif-upgrade" conversion="false" data-linkto="other" href="#reference-only" title style="outline: 0; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #4A6EE0;"><img alt="參考圖片" data-assetid="84119" src="https://image.send.grammarly.com/lib/fe8f12747760017576/m/1/Flash-Ticker-Green-HighRes.gif" style="outline: 0; border: none; display: block; padding: 0px; text-align: center; height: auto; width: 100%;" width="1200"></a></td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                            <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                              <tr>
+                                <td class="stylingblock-content-wrapper camarker-inner" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+                                  <table width="100%" cellspacing="0" cellpadding="0" role="presentation">
+                                    <tr>
+                                      <td align="center" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;"><a href="#reference-only" title alias conversion="false" data-linkto="other" style="outline: 0; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #4A6EE0;"><img data-assetid="85567" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/April%20Flash%20Sale%20Email%203%20Hero.png" alt="參考圖片" width="1200" style="outline: 0; display: block; padding: 0px; text-align: center; height: auto; width: 100%; border: 0px;"></a></td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                            <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: #1B0D6F; min-width: 100%; " class="stylingblock-content-wrapper">
+                              <tr>
+                                <td style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; padding: 0px;" class="stylingblock-content-wrapper camarker-inner">
+                                  <h2> </h2>
+                                  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                      <td align="center" valign="top" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+                                        <table border="0" cellpadding="0" cellspacing="0" class="MobileTableWidth" width="87%">
+                                          <tr>
+                                            <td style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; padding-top: 0px; padding-bottom: 24px; text-align: center;" valign="middle" align="center"> <span class="h1" style="font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 32px; line-height: 48px; color: #ffffff;">示例文字<br>示例文字</span></td>
+                                          </tr>
+                                        </table>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                            <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: #1B0D6F; min-width: 100%; " class="stylingblock-content-wrapper">
+                              <tr>
+                                <td style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; padding: 0px 0px 40px;" class="stylingblock-content-wrapper camarker-inner">
+
+                                  <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                    <tr>
+                                      <td align="center" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; padding-bottom: 10px;" valign="top">
+                                        <table border="0" cellpadding="0" cellspacing="0" class="MobileTableWidth" width="76%">
+                                          <tr>
+                                            <td align="left" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; font-size: 16px; line-height: 24px;" valign="top"> <span style="font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #ffffff;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<b>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</b></span></td>
+                                          </tr>
+                                        </table>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                            <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="background-color: #1B0D6F; min-width: 100%; " class="stylingblock-content-wrapper">
+                              <tr>
+                                <td style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; padding: 0px 0px 65px;" class="stylingblock-content-wrapper camarker-inner">
+                                  <table width="100%" border="0" cellspacing="0" cellpadding="10" role="presentation" align="center">
+                                    <tr>
+                                      <td align="center" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+                                        <table border="0" cellspacing="0" cellpadding="0" role="presentation" align="center">
+                                          <tr>
+                                            <td class="innertd buttonblock" bgcolor="#FFFFFF" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse; border-radius: 4px; -moz-border-radius: 4px; -webkit-border-radius: 4px; background-color: #FFFFFF;"><a class="buttonstyles" style="outline: 0; font-size: 14px; font-family: Helvetica, Arial, sans-serif; font-weight: 600; line-height: 32px; color: #027E6F; text-align: center; text-decoration: none; display: block; background-color: #FFFFFF; border: 1px solid #FFFFFF; padding: 8px 32px; border-radius: 4px; -moz-border-radius: 4px; -webkit-border-radius: 4px;" href="#reference-only" title alias conversion="false" data-linkto="other">示例行動入口</a></td>
+                                          </tr>
+                                        </table>
+                                      </td>
+                                    </tr>
+                                  </table>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td valign="top" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+                            <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="min-width: 100%; " class="stylingblock-content-wrapper">
+                              <tr>
+                                <td class="stylingblock-content-wrapper camarker-inner" style="mso-line-height-rule: exactly; font-family: 'Inter', Helvetica, Arial, sans-serif; font-weight: 400; color: #333954; border-collapse: collapse;">
+
+                                  <table align="center" border="0" cellpadding="0" cellspacing="0" class="footerdevice" width="100%">
+                                    <tbody>
+                                      <tr>
+                                        <td align="center">
+                                          <table align="center" border="0" cellpadding="0" cellspacing="0" class="devicewidthinner" width="97%">
+                                            <tbody>
+                                              <tr>
+                                                <td align="left" colspan="2" height="35" style="font-size: 1px; line-height: 1px;" valign="top"> </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="center">
+                                                  <table align="center" border="0" cellpadding="0" cellspacing="0" width="320">
+                                                    <tbody>
+                                                      <tr>
+                                                        <td align="center" width="80"><a href="#reference-only" style="text-decoration: none;"><img alt="參考圖片" border="0" height="22" class="fbWhite" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/facebook_footer_icon.png" style="width: 12px; height: 21px; max-width: 21px; border: none; outline: none; text-decoration: none; font-size: 19px; font-family: Helvetica Neue, Arial, sans-serif; color: #3b5998; font-weight: bold;" width="12"></a></td>
+                                                        <td align="center" width="80"><a href="#reference-only" style="text-decoration: none;"><img alt="參考圖片" border="0" height="26" class="igWhite" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/instagram_footer_icon.png" style='width: 26px; height: 25px; max-width: 26px; border: none; outline: none; text-decoration: none; font-size: 19px; font-family: "Helvetica Neue", Arial, sans-serif; color: rgb(0, 172, 237); font-weight: bold;' width="26"></a></td>
+                                                        <td align="center" width="80"><a href="#reference-only" style="text-decoration: none;"><img alt="參考圖片" border="0" class="liWhite" height="18" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/linkedin_footer_icon2.png" style='width: 19px; height: 18px; max-width: 19px; border: none; outline: none; text-decoration: none; font-size: 19px; font-family: "Helvetica Neue", Arial, sans-serif; color: rgb(0, 123, 182); font-weight: bold;' width="19"></a></td>
+                                                        <td align="center" width="80"><a href="#reference-only" style="text-decoration: none;"><img alt="參考圖片" border="0" class="twWhite" height="23" src="https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/a8e16746030542259a008c5feabcd187/Vector%20%281%29.png" style='width: 23px; height: 20px; max-width: 23px; border: none; outline: none; text-decoration: none; font-size: 19px; font-family: "Helvetica Neue", Arial, sans-serif; color: rgb(0, 172, 237); font-weight: bold;' width="23"></a></td>
+                                                      </tr>
+                                                    </tbody>
+                                                  </table>
+                                                </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="left" height="35" style="font-size: 1px; line-height: 1px; border-bottom: 1px solid #A8A8A8;" valign="top"> </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="left" height="28" style="font-size: 1px; line-height: 1px;" valign="top"> </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="center" style="font-family: Helvetica, arial, sans-serif; font-size: 14px; line-height: 20px; color: #545454; padding-left: 45px; padding-right: 45px;" valign="top"> <a class="footerlink" href="#reference-only" style="text-decoration: none; border-bottom: 1px solid #A8A8A8; color: #545454; white-space: nowrap;">示例行動入口</a>示例文字<a class="footerlink" href="#reference-only" style="text-decoration: none; border-bottom: 1px solid #A8A8A8; color: #545454; white-space: nowrap;">示例行動入口</a>示例文字<a class="footerlink" href="#reference-only" style="text-decoration: none; border-bottom: 1px solid #A8A8A8; color: #545454; white-space: nowrap;">示例行動入口</a> </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="left" height="20" style="font-size: 1px; line-height: 1px;" valign="top"> </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="center" class="gblue" style="font-family: Helvetica, arial, sans-serif; font-size: 13px; line-height: 20px; color: #545454;" valign="top">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<a alias="footer-hyperlink-upgrade" conversion="false" data-linkto="other" href="#reference-only" style="text-decoration:none;" title="Additional terms">示例行動入口</a><a alias="Additional terms apply" conversion="false" data-linkto="other" style="text-decoration:none;" title="Additional terms apply" href="#reference-only"> </a>示例文字<br> <br>示例文字<br> <br>示例文字</td>
+                                              </tr>
+                                              <tr>
+                                                <td align="left" height="20" style="font-size: 1px; line-height: 1px;" valign="top"> </td>
+                                              </tr>
+                                              <tr>
+                                                <td align="center" class="gblue" style="font-family: Helvetica, arial, sans-serif; font-size: 13px; line-height: 20px; color: #545454;" valign="top">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</td>
+                                              </tr>
+                                              <tr>
+                                                <td align="left" height="70" style="font-size: 1px; line-height: 1px;" valign="top"> </td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                        </td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+
+                                  </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+  </td></tr></table></body>
+</html>

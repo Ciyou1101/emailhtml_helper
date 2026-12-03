@@ -1,0 +1,93 @@
+{
+  "title": "Get 20% off - too good to miss out on.",
+  "categories": [
+    {
+      "name": "Discount",
+      "slug": "discount"
+    },
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Discount",
+      "slug": "discount"
+    },
+    {
+      "name": "Promotion",
+      "slug": "promotion"
+    },
+    {
+      "name": "sale",
+      "slug": "sale"
+    },
+    {
+      "name": "sunglasses",
+      "slug": "sunglasses"
+    },
+    {
+      "name": "sunglass hut",
+      "slug": "sunglass-hut"
+    }
+  ],
+  "company": {
+    "slug": "sunglass-hut",
+    "name": "Sunglass Hut"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/sunglass-hut-sunglasshut-discount-sale.png",
+    "width": 680,
+    "height": 4481
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/sunglass-hut-sunglasshut-discount-sale.png",
+    "width": 540,
+    "height": 4481
+  },
+  "publishedAt": "2026-07-13T16:53:52.660Z",
+  "htmlSource": "published",
+  "id": "E04",
+  "brand": "Sunglass Hut",
+  "slug": "sunglass-hut-sunglasshut-discount-sale",
+  "source_url": "https://reallygoodemails.com/emails/sunglass-hut-sunglasshut-discount-sale",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 100103,
+    "tables": 57,
+    "images": 28,
+    "anchors": 59,
+    "has_media_query": true,
+    "source_sha256": "df0c286af0589ba726951d70125b052db2401f2ddd6f07f0ecc708f563f83a3f"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    4481
+  ],
+  "desktop_image": "images/E04.jpg",
+  "mobile_original_dimensions": [
+    540,
+    4481
+  ],
+  "mobile_image": "images/E04-mobile.jpg",
+  "category": "優惠促銷",
+  "visual_style": "人物剪貼與雙入口",
+  "section_flow": "品牌導覽 → 高對比剪貼人物 → 優惠條件 → 雙 CTA → 選品 → 會員資訊",
+  "learn": "主圖的拼貼色塊延伸到優惠區，兩個行動入口有清楚角色。",
+  "seerq_boundary": "可學優惠與角色同場；一般 SeerQ 活動仍優先選一個主要轉換目標。",
+  "code_file": "html/E04.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 56908,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

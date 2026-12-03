@@ -1,0 +1,1004 @@
+<!doctype html>
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="telephone=no" name="format-detection">
+    <title>E09 reMarkable｜HTML 結構研究版</title>
+
+    <style type="text/css">
+      .rollover:hover .rollover-first {
+        max-height: 0px !important;
+        display: none !important;
+      }
+      .rollover:hover .rollover-second {
+        max-height: none !important;
+        display: block !important;
+      }
+      .rollover span {
+        font-size: 0px;
+      }
+      u+.body img~div div {
+        display: none;
+      }
+      #outlook a {
+        padding: 0;
+      }
+      span.MsoHyperlink,
+      span.MsoHyperlinkFollowed {
+        color: inherit;
+        mso-style-priority: 99;
+      }
+      a.a {
+        mso-style-priority: 100 !important;
+        text-decoration: none !important;
+      }
+      a[x-apple-data-detectors],
+      #MessageViewBody a {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+      .bh {
+        display: none;
+        float: left;
+        overflow: hidden;
+        width: 0;
+        max-height: 0;
+        line-height: 0;
+        mso-hide: all;
+      }
+      @media only screen and (max-width:600px) {
+        .cu {
+          padding-right: 15px !important
+        }
+        .ct {
+          padding-left: 15px !important
+        }
+        .cs {
+          padding-right: 30px !important
+        }
+        .cr {
+          padding-left: 30px !important
+        }
+        .cq {
+          padding-left: 25px !important
+        }
+        .cp {
+          padding-right: 25px !important
+        }
+        .co {
+          padding-left: 16px !important
+        }
+        .cn {
+          padding-left: 19px !important
+        }
+        .cm {
+          padding-bottom: 10px !important
+        }
+        .cl {
+          padding-right: 20px !important
+        }
+        .ck {
+          padding-left: 20px !important
+        }
+        .cj {
+          padding-right: 40px !important
+        }
+        .ci {
+          padding-left: 40px !important
+        }
+        .ch {
+          padding-left: 17px !important
+        }
+        *[class="gmail-fix"] {
+          display: none !important
+        }
+        p,
+        a {
+          line-height: 150% !important
+        }
+        h1,
+        h1 a {
+          line-height: 140% !important
+        }
+        h2,
+        h2 a {
+          line-height: 140% !important
+        }
+        h3,
+        h3 a {
+          line-height: 150% !important
+        }
+        h4,
+        h4 a {
+          line-height: 150% !important
+        }
+        h5,
+        h5 a {
+          line-height: 150% !important
+        }
+        h6,
+        h6 a {
+          line-height: 120% !important
+        }
+        .ce p {}
+        .cd p {}
+        h1 {
+          font-size: 22px !important;
+          text-align: left
+        }
+        h2 {
+          font-size: 20px !important;
+          text-align: left
+        }
+        h3 {
+          font-size: 19px !important;
+          text-align: center
+        }
+        h4 {
+          font-size: 15px !important;
+          text-align: left
+        }
+        h5 {
+          font-size: 17px !important;
+          text-align: left
+        }
+        h6 {
+          font-size: 16px !important;
+          text-align: center
+        }
+        .ce p,
+        .ce a {
+          font-size: 18px !important
+        }
+        .cd p,
+        .cd a {
+          font-size: 13px !important
+        }
+        .ca,
+        .ca h1,
+        .ca h2,
+        .ca h3,
+        .ca h4,
+        .ca h5,
+        .ca h6 {
+          text-align: left !important
+        }
+        .by img,
+        .bz img,
+        .ca img {
+          display: inline !important
+        }
+        .by .rollover:hover .rollover-second,
+        .bz .rollover:hover .rollover-second,
+        .ca .rollover:hover .rollover-second {
+          display: inline !important
+        }
+        a.a,
+        button.a {
+          font-size: 16px !important;
+          padding: 15px 20px 15px 20px !important;
+          line-height: 120% !important
+        }
+        a.a,
+        button.a,
+        .bw {
+          display: inline-block !important
+        }
+        .bs,
+        .bs .a,
+        .bt,
+        .bt td,
+        .bf.be {
+          display: inline-block !important
+        }
+        .bp table,
+        .bq,
+        .br {
+          width: 100% !important
+        }
+        .bm table,
+        .bn table,
+        .bo table,
+        .bm,
+        .bo,
+        .bn {
+          width: 100% !important;
+          max-width: 600px !important
+        }
+        .adapt-img {
+          width: 100% !important;
+          height: auto !important
+        }
+        table.be,
+        .esd-block-html table {
+          width: auto !important
+        }
+        .h-auto {
+          height: auto !important
+        }
+        td.bc {
+          height: 40px !important
+        }
+        td.bb {
+          height: 30px !important
+        }
+        td.ba {
+          height: 30px !important
+        }
+        td.z {
+          height: 30px !important
+        }
+        td.y {
+          height: 40px !important
+        }
+        td.x {
+          height: 50px !important
+        }
+        td.w {
+          height: 30px !important
+        }
+        td.v {
+          height: 30px !important
+        }
+        td.u {
+          height: 30px !important
+        }
+        td.s {
+          height: 50px !important
+        }
+        td.r {
+          height: 60px !important
+        }
+        td.q {
+          height: 60px !important
+        }
+        td.p {
+          height: 60px !important
+        }
+        td.n {
+          height: 40px !important
+        }
+        td.m {
+          height: 40px !important
+        }
+        td.l {
+          height: 40px !important
+        }
+        .h .i.j,
+        .h .i.j * {
+          font-size: 20px !important;
+          line-height: 150% !important
+        }
+        td.g {
+          height: 25px !important
+        }
+        td.f {
+          height: 40px !important
+        }
+        td.e {
+          height: 40px !important
+        }
+        .c .d,
+        .c .d * {
+          font-size: 17px !important;
+          line-height: 150% !important
+        }
+        .img-5763 {
+          width: 150px !important
+        }
+        .img-5700 {
+          width: 150px !important
+        }
+        .img-4446 {
+          width: 150px !important
+        }
+        .img-9756 {
+          width: 250px !important
+        }
+        .img-4444 {
+          width: 280px !important
+        }
+        a.a.b {
+          padding: 8px 16px !important;
+          font-size: 14px !important
+        }
+      }
+      @media screen and (max-width:384px) {
+        .mail-message-content {
+          width: 414px !important
+        }
+      }
+    </style>
+  </head>
+  <body class="body" style="width:100%;height:100%;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;padding:0;Margin:0">
+    <style type="text/css">
+      div.preheader {
+        display: none !important;
+      }
+    </style>
+    <div class="preheader" style="font-size: 1px; display: none !important;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+    <div dir="ltr" class="es-wrapper-color" lang="en" style="background-color:#F3EFE7">
+
+      <table width="100%" cellspacing="0" cellpadding="0" class="es-wrapper" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;padding:0;Margin:0;width:100%;height:100%;background-repeat:repeat;background-position:center top;background-color:#F3EFE7">
+        <tbody>
+          <tr>
+            <td valign="top" style="padding:0;Margin:0">
+              <table cellspacing="0" cellpadding="0" align="center" class="bm" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;width:100%;table-layout:fixed !important">
+                <tbody>
+                  <tr>
+                    <td align="center" style="padding:0;Margin:0">
+                      <table cellspacing="0" cellpadding="0" bgcolor="#ffffff" align="center" class="ce" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;background-color:#F3EFE7;width:620px">
+                        <tbody>
+                          <tr>
+                            <td align="left" style="padding:0;Margin:0">
+                              <table cellspacing="0" cellpadding="0" align="left" class="bq" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;float:left">
+                                <tbody>
+                                  <tr>
+                                    <td valign="top" align="center" style="padding:0;Margin:0;width:620px">
+                                      <table width="100%" cellspacing="0" cellpadding="0" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" style="padding:0;Margin:0">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"></p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/e1595015-6e79-45ee-8fd7-e7bf4fbb4247.jpg" alt="參考圖片" width="620" title="Visit our website" class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/a8dbfb7c-59c6-4784-8739-dfdae37e472f.jpg" alt="參考圖片" width="620" title="" class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="ct cu" style="padding:0;Margin:0;padding-right:20px;padding-left:20px">
+                              <table width="100%" cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:580px">
+                                      <table cellspacing="0" width="100%" role="presentation" cellpadding="0" bgcolor="#fcfbf8" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;background-color:#fcfbf8;border-radius:2px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="50" class="bc" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="h cs cr" style="padding:0;Margin:0;padding-right:60px;padding-left:60px">
+                                              <h2 class="i j" style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C">示例主標題<br><br>示例文字<br><br><strong>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</strong><br>
+                                                <br>示例文字<br><br>示例文字</h2>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cq ca" style="padding:0;Margin:0;padding-left:55px;font-size:0"><img width="330" src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/5d2e86d7-5dc9-467d-8767-6bc32ddb0ce0.png" alt="參考圖片" class="img-4444 adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="50" class="f" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 1px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="60" class="x" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr></tr>
+                          <tr></tr>
+                          <tr>
+                            <td align="left" class="ct cu" style="padding:0;Margin:0;padding-right:20px;padding-left:20px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:580px">
+                                      <table cellspacing="0" width="100%" role="presentation" cellpadding="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-radius:2px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/1b99cd26-c168-41ad-9e4e-d75cbac06543.jpeg" alt="參考圖片" width="580" title="https://remarkable.com/using-remarkable/paper-like-writing-and-reading/4-benefits-of-brightening-up-your-notes-with-colors" class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0;border-radius:2px"></a></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellspacing="0" width="100%" role="presentation" cellpadding="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="30" class="u" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 4px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="co" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:36px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><strong>示例文字</strong></h2>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 1px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-top:15px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px">示例行動入口</a></p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="p" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="ct cu" style="padding:0;Margin:0;padding-right:20px;padding-left:20px">
+                              <table cellpadding="0" cellspacing="0" width="100%" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:580px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-radius:2px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/29a8b107-4026-4a5b-a974-4cece9d93257.jpeg" alt="參考圖片" width="580" class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0;border-radius:2px"></a></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table cellpadding="0" cellspacing="0" width="100%" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 1px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="30" class="v" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table width="100%" role="presentation" cellpadding="0" cellspacing="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 4px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="co" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:36px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><strong>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</strong></h2>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 1px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-top:15px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px">示例行動入口</a></p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="q" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="ct cu" style="padding:0;Margin:0;padding-right:20px;padding-left:20px">
+                              <table width="100%" cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:580px">
+                                      <table width="100%" role="presentation" cellpadding="0" cellspacing="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-radius:2px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/7cff7b60-b631-4566-aec7-6b61a9468efb.gif" alt="參考圖片" width="580" class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0;border-radius:2px"></a></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 1px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="30" class="w" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 4px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="co" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:36px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><strong>示例文字</strong></h2>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-top:15px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px">示例行動入口</a></p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="r" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <table cellspacing="0" cellpadding="0" align="center" class="bm" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;width:100%;table-layout:fixed !important">
+                <tbody>
+                  <tr>
+                    <td align="center" bgcolor="transparent" style="padding:0;Margin:0">
+                      <table cellpadding="0" cellspacing="0" bgcolor="#211e1c" align="center" class="ce" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;background-color:#F3EFE7;width:620px">
+                        <tbody>
+                          <tr>
+                            <td align="left" style="padding:0;Margin:0">
+                              <table width="100%" cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:620px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/789dc631-c870-46b8-85b6-bba3267639a5.jpeg" alt="參考圖片" width="620" title="Limited supply. Order now to get yours early." class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-width:0 0 0 1px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="60" class="s" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn cm" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:39px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><strong>示例文字</strong></h2>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-bottom:15px;padding-left:39px;font-size:0"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/8c914181-846f-4266-96af-8a075d9826aa.png" alt="參考圖片" width="170" class="img-5763" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 4px;border-style:solid">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="co" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:36px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><em>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</em></h2>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellspacing="0" width="100%" role="presentation" cellpadding="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px;border-style:solid">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-bottom:15px;padding-left:39px;padding-top:20px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><strong>示例文字</strong>示例文字</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="n" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px;border-style:solid">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn cm" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:39px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><strong>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</strong></h2>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-bottom:15px;padding-left:39px;font-size:0"><img width="170" src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/8c914181-846f-4266-96af-8a075d9826aa.png" alt="參考圖片" class="img-5700" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 4px;border-style:solid">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="co" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:36px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><em>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</em></h2>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table width="100%" role="presentation" cellpadding="0" cellspacing="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-bottom:15px;padding-left:39px;padding-top:20px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><strong>示例文字</strong>示例文字</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="m" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="cp cq" style="padding:0;Margin:0;padding-right:40px;padding-left:40px;border-radius:0 0 2px 2px">
+                              <table width="100%" cellpadding="0" cellspacing="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellspacing="0" width="100%" role="presentation" cellpadding="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn cm" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:39px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><strong>示例文字</strong></h2>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-bottom:15px;padding-left:39px;font-size:0"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/8c914181-846f-4266-96af-8a075d9826aa.png" alt="參考圖片" width="170" class="img-4446" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellspacing="0" width="100%" role="presentation" cellpadding="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 4px;border-style:solid">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="co" style="padding:0;Margin:0;padding-top:15px;padding-bottom:15px;padding-left:36px">
+                                              <h2 style="Margin:0;font-family:arial, 'helvetica neue', helvetica, sans-serif;mso-line-height-rule:exactly;letter-spacing:0;font-size:22px;font-style:normal;font-weight:normal;line-height:33px;color:#211E1C"><em>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br><br>示例文字</em></h2>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table width="100%" role="presentation" cellpadding="0" cellspacing="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px;border-style:solid">
+                                        <tbody>
+                                          <tr>
+                                            <td align="left" class="cn" style="padding:0;Margin:0;padding-bottom:15px;padding-left:39px;padding-top:20px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><strong>示例文字</strong>示例文字</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="l" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="left" class="ct cu" style="padding:0;Margin:0;padding-right:20px;padding-left:20px">
+                              <table cellpadding="0" cellspacing="0" width="100%" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:580px">
+                                      <table width="100%" role="presentation" cellpadding="0" bgcolor="#f9f6f1" cellspacing="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;background-color:#f9f6f1;border-radius:2px">
+                                        <tbody>
+                                          <tr>
+                                            <td height="30" align="center" class="y" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/38e9c8bc-bffb-44bf-a116-4ebe3990f925.png" alt="參考圖片" width="250" class="img-9756 adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                          </tr>
+                                          <tr>
+                                            <td height="30" align="center" class="z" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" class="ck cl" style="padding:0;Margin:0;padding-right:100px;padding-left:100px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:30px;letter-spacing:0;color:#211E1C;font-size:20px"><strong>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</strong>示例文字</p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="30" class="ba" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" style="padding:0;Margin:0">
+
+                                              <span class="bw msohide" style="border-style:solid;border-color:#2CB543;background:#2559F4;border-width:0px;display:inline-block;border-radius:2px;width:auto;mso-hide:all"><a href="#reference-only" class="a" style="mso-style-priority:100 !important;text-decoration:none !important;mso-line-height-rule:exactly;color:#FCFBF8;font-size:19px;padding:18px 40px 20px 40px;display:inline-block;background:#2559F4;border-radius:2px;font-family:arial, 'helvetica neue', helvetica, sans-serif;font-weight:normal;font-style:normal;line-height:22.8px;width:auto;text-align:center;letter-spacing:0;mso-padding-alt:0;mso-border-alt:10px solid #2559F4">示例行動入口</a></span>
+
+                                              </td>
+                                          </tr>
+                                          <tr>
+                                            <td height="30" align="center" class="bb" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" class="ci cj" style="padding:0;Margin:0;font-size:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#211E1C;font-size:20px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/90ed8983-8392-4392-8cc6-e853494b99ec.png" alt="參考圖片" width="350" class="adapt-img" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="60" class="e" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <table cellspacing="0" cellpadding="0" align="center" class="bo" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;width:100%;table-layout:fixed !important;background-color:transparent;background-repeat:repeat;background-position:center top">
+                <tbody>
+                  <tr>
+                    <td align="center" bgcolor="transparent" style="padding:0;Margin:0">
+                      <table bgcolor="#f9f6f1" align="center" cellpadding="0" cellspacing="0" class="cd" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;background-color:#F3EFE7;width:620px">
+                        <tbody>
+                          <tr>
+                            <td align="left" class="cq cp" style="padding:0;Margin:0;padding-right:40px;padding-left:40px">
+                              <table cellspacing="0" width="100%" cellpadding="0" role="none" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                <tbody>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px">
+                                        <tbody>
+                                          <tr>
+                                            <td height="50" align="center" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table width="100%" role="presentation" cellpadding="0" cellspacing="0" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 4px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="10" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="c co" style="padding:0;Margin:0;padding-left:36px">
+                                              <p class="d" style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:25.5px;letter-spacing:0;color:#211e1c;font-size:17px">示例文字<a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#2559f4;font-size:17px;line-height:25.5px">示例行動入口</a></p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="10" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td align="left" style="padding:0;Margin:0;width:540px">
+                                      <table cellpadding="0" cellspacing="0" width="100%" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px;border-style:solid;border-color:#00000000 #00000000 #00000000 #211e1c;border-width:0 0 0 1px">
+                                        <tbody>
+                                          <tr>
+                                            <td align="center" height="20" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cs cn" style="padding:0;Margin:0;padding-right:40px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:21px;letter-spacing:0;color:#827772;font-size:14px"><strong>這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</strong>示例文字<a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:none;color:#827772;font-size:14px">示例行動入口</a></p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="25" class="es-spacer-3849" style="padding:0;Margin:0;height:15px !important;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn cs" style="padding:0;Margin:0;padding-right:40px;padding-left:39px">
+                                              <p style="Margin:0;mso-line-height-rule:exactly;font-family:arial, 'helvetica neue', helvetica, sans-serif;line-height:21px;letter-spacing:0;color:#827772;font-size:14px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px">示例行動入口</a>   <a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px">示例行動入口</a>  
+                                                <a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px">示例行動入口</a>   <a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px">示例行動入口</a>   <a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px">示例行動入口</a>
+                                              </p>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="25" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cp ch" style="padding:0;Margin:0;padding-right:40px;padding-left:39px;font-size:0">
+                                              <table cellspacing="0" cellpadding="0" class="be bt" role="presentation" style="mso-table-lspace:0pt;mso-table-rspace:0pt;border-spacing:0px">
+                                                <tbody>
+                                                  <tr>
+                                                    <td valign="top" align="center" style="padding:0;Margin:0;padding-right:10px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px"><img src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/58c3cf6c-09aa-4b0a-907d-e3585ed1b6df.png" alt="參考圖片" width="35" height="35" title="Instagram" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                                    <td align="center" valign="top" style="padding:0;Margin:0;padding-right:10px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px"><img width="35" height="35" title="X" src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/9d60d816-08b0-4c05-a410-f41be722cdb7.png" alt="參考圖片" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                                    <td valign="top" align="center" style="padding:0;Margin:0;padding-right:10px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px"><img title="LinkedIn" src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/cdc0bb5c-b379-4418-b566-b3e6231c33ce.png" alt="參考圖片" width="35" height="35" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                                    <td align="center" valign="top" style="padding:0;Margin:0;padding-right:10px"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px"><img alt="參考圖片" width="35" height="35" title="Facebook" src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/ccdd4e96-17f8-4007-8e10-bc6d951fdf46.png" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                                    <td align="center" valign="top" style="padding:0;Margin:0"><a href="#reference-only" style="mso-line-height-rule:exactly;text-decoration:underline;color:#827772;font-size:14px"><img height="35" title="YouTube" src="https://image.email.remarkable.com/lib/fe3511737364047c771479/m/1/b0d1bf33-33b7-483a-8ddd-a83505781e05.png" alt="參考圖片" width="35" style="display:block;font-size:20px;border:0;outline:none;text-decoration:none;margin:0"></a></td>
+                                                  </tr>
+                                                </tbody>
+                                              </table>
+                                            </td>
+                                          </tr>
+                                          <tr>
+                                            <td height="25" align="center" class="g" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                          <tr>
+                                            <td align="left" class="cn cs" style="padding:0;Margin:0;padding-right:40px;padding-left:39px">
+
+                                              <span class="bw msohide" style="border-style:solid;border-color:#827772;background:#f3efe7;border-width:1px;display:inline-block;border-radius:2px;width:auto;mso-hide:all"><a href="#reference-only" class="a b" style="mso-style-priority:100 !important;text-decoration:none !important;mso-line-height-rule:exactly;color:#827772;font-size:14px;padding:8px 16px;display:inline-block;background:#f3efe7;border-radius:2px;font-family:arial, 'helvetica neue', helvetica, sans-serif;font-weight:normal;font-style:normal;line-height:16.8px;width:auto;text-align:center;letter-spacing:0;mso-padding-alt:0;mso-border-alt:10px solid #f3efe7">示例行動入口</a></span>
+
+                                              </td>
+                                          </tr>
+                                          <tr>
+                                            <td align="center" height="50" style="padding:0;Margin:0;font-size:0"></td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+
+                      <div style="line-height:0;font-size:0">
+                        
+                        
+                      </div>
+
+                      </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="logo" content="https://eicqoiy.stripocdn.email/content/guids/CABINET_97e9ffc818bdc591055e3805344c6b020c5b814e443fa50cd18b9dab74887bed/images/senderlogo.jpg">
+    </div>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+{
+  "title": "Say hello to the new ActionRocket",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "Curated Content",
+      "slug": "curated"
+    },
+    {
+      "name": "Announcement",
+      "slug": "announcement"
+    },
+    {
+      "name": "Newsletter",
+      "slug": "newsletter"
+    }
+  ],
+  "tags": [
+    {
+      "name": "email-marketing",
+      "slug": "email-marketing"
+    },
+    {
+      "name": "Editorial Design",
+      "slug": "editorial-design"
+    },
+    {
+      "name": " Thought Leadership",
+      "slug": "-thought-leadership"
+    },
+    {
+      "name": "CRM",
+      "slug": "crm"
+    }
+  ],
+  "company": {
+    "slug": "actionrocket",
+    "name": "ActionRocket"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/actionrocket-email-new-site.png",
+    "width": 700,
+    "height": 3806
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/actionrocket-email-new-site.png",
+    "width": 375,
+    "height": 5158
+  },
+  "publishedAt": "2026-11-17T23:21:56.931Z",
+  "htmlSource": "published",
+  "id": "E21",
+  "brand": "ActionRocket",
+  "slug": "actionrocket-email-new-site",
+  "source_url": "https://reallygoodemails.com/emails/actionrocket-email-new-site",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 61881,
+    "tables": 48,
+    "images": 16,
+    "anchors": 21,
+    "has_media_query": true,
+    "source_sha256": "33c223e5fe2a2b5afed936af9b9171d760fb7e5c34c1fff620b26400d1694f5a"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    700,
+    3806
+  ],
+  "desktop_image": "images/E21.jpg",
+  "mobile_original_dimensions": [
+    375,
+    5158
+  ],
+  "mobile_image": "images/E21-mobile.jpg",
+  "category": "內容編輯",
+  "visual_style": "黑白分區與圖文卡",
+  "section_flow": "刊物標頭 → 深色信件與 CTA → 淺色內容卡組 → 社群／署名收尾",
+  "learn": "用整段明暗切換區分主消息與延伸內容，內容卡的圖文比例有秩序。",
+  "seerq_boundary": "適合更新與專題；「歡迎回來」只在受眾情境正確時使用。",
+  "code_file": "html/E21.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 48382,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

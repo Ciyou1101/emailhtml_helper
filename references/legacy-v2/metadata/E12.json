@@ -1,0 +1,93 @@
+{
+  "title": "Welcome to Replit",
+  "categories": [
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Onboarding",
+      "slug": "onboarding"
+    },
+    {
+      "name": "Welcome",
+      "slug": "welcome"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    }
+  ],
+  "tags": [
+    {
+      "name": "developer tools",
+      "slug": "developer-tools"
+    },
+    {
+      "name": "single cta",
+      "slug": "single-cta"
+    },
+    {
+      "name": "warm palette",
+      "slug": "warm-palette"
+    },
+    {
+      "name": "low friction",
+      "slug": "low-friction"
+    }
+  ],
+  "company": {
+    "slug": "replit",
+    "name": "Replit"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/replit-welcome-onboarding.png",
+    "width": 680,
+    "height": 823
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/replit-welcome-onboarding.png",
+    "width": 375,
+    "height": 738
+  },
+  "publishedAt": "2026-11-14T18:53:27.584Z",
+  "htmlSource": "published",
+  "id": "E12",
+  "brand": "Replit",
+  "slug": "replit-welcome-onboarding",
+  "source_url": "https://reallygoodemails.com/emails/replit-welcome-onboarding",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 13618,
+    "tables": 8,
+    "images": 6,
+    "anchors": 9,
+    "has_media_query": true,
+    "source_sha256": "e27b5bb3f5ff4699e9906451e30b02724c24f977f28cad0d1e1e3c957d1985b4"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    823
+  ],
+  "desktop_image": "images/E12.jpg",
+  "mobile_original_dimensions": [
+    375,
+    738
+  ],
+  "mobile_image": "images/E12-mobile.jpg",
+  "category": "歡迎啟用",
+  "visual_style": "緊湊單卡",
+  "section_flow": "品牌 → 啟用卡大圖 → 短說明 → 主要 CTA → 輔助教學 → 頁尾",
+  "learn": "用一個主要容器整合主題、圖與行動，資訊短且有內部層級。",
+  "seerq_boundary": "可參考短版郵件；不能把所有活動都壓成同一張白卡。",
+  "code_file": "html/E12.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 9143,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,14 +1,16 @@
 {
+  "version": 1,
   "production_template_count": 1,
   "templates": [
     {
       "id": "birthday-editorial",
       "path": "templates/birthday-editorial/email.html",
       "category": "birthday",
-      "visual_status": "user approved design in conversation",
-      "configuration_status": "placeholders explicitly requested",
-      "technical_status": "prior static checks; actual inbox not tested",
-      "offline_assets_status": "pending import; source package retained"
+      "design_evidence": "campaigns/birthday-2026-12/approved-design-mobile.png",
+      "preference_status": "approved_for_this_campaign",
+      "technical_status": "static_checks_only; inbox_not_tested",
+      "configuration_status": "placeholders"
     }
-  ]
+  ],
+  "research_html_not_production_templates": 30
 }

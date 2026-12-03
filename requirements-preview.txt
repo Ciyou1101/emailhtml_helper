@@ -1,0 +1,3 @@
+# Optional only. Core validation/configuration scripts use the Python standard library.
+weasyprint>=66,<70
+PyMuPDF>=1.24,<2

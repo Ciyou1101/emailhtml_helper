@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-Hant" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office"><head>
+    <meta charset="utf-8"><meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+
+    <title>E21 ActionRocket｜HTML 結構研究版</title>
+
+    
+
+    <style type="text/css">
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      table {
+        border-collapse: collapse;
+        mso-table-lspace: 0;
+        mso-table-rspace: 0;
+      }
+      u+.body a {
+        color: inherit;
+        text-decoration: none;
+        font-size: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+      }
+      blockquote {
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    <style type="text/css">
+      div[style*='margin: 16px 0'] {
+        margin: 0 !important;
+      }
+      a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+      input {
+        display: none;
+      }
+    </style>
+    <style type="text/css">
+      u+.body .interactive {
+        display: none !important
+      }
+      u+.body .fallback {
+        display: block
+      }
+      .interactive {
+        display: none !important;
+      }
+      .fallback {
+        display: block !important;
+      }
+      @media screen and (max-width: 800px) {
+        .mobpad {
+          padding-left: 30px !important;
+          padding-right: 30px !important;
+        }
+        .outer {
+          width: 700px !important;
+        }
+      }
+      @media screen and (max-width: 640px) {
+        .btn-center {
+          text-align: center !important;
+        }
+        .btn-center table {
+          margin: 0 auto !important;
+        }
+        .w100pc,
+        .outer {
+          width: 100% !important;
+          min-width: 100% !important;
+          max-width: 1000px !important;
+          height: auto !important;
+        }
+        .show {
+          display: block !important;
+        }
+        .nomob {
+          display: none !important;
+        }
+        .colsplit {
+          width: 100% !important;
+          float: left !important;
+          display: block !important;
+        }
+        .mobpad,
+        .mobpad640 {
+          padding-left: 7.5% !important;
+          padding-right: 7.5% !important;
+        }
+        .nomobpad {
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+        }
+        .ml-auto,
+        .mx-auto {
+          margin-left: auto !important
+        }
+        .mr-auto,
+        .mx-auto {
+          margin-right: auto !important
+        }
+        .ml-0,
+        .mx-0 {
+          margin-left: 0 !important
+        }
+        .mr-0,
+        .mx-0 {
+          margin-right: 0 !important
+        }
+        .ml-10,
+        .mx-10 {
+          margin-left: 10px !important
+        }
+        .mr-10,
+        .mx-10 {
+          margin-right: 10px !important
+        }
+        .mx-20 {
+          margin-left: 20px !important;
+          margin-right: 20px !important;
+        }
+        .mt-0 {
+          margin-top: 0 !important;
+        }
+        .mt-8 {
+          margin-top: 8px !important;
+        }
+        .mt-20 {
+          margin-top: 20px !important;
+        }
+        .textcenter {
+          text-align: center !important;
+        }
+        .h-auto {
+          height: auto !important;
+        }
+        .pt-12 {
+          padding-top: 12px !important;
+        }
+        .pt-20 {
+          padding-top: 20px !important;
+        }
+        .pb-60 {
+          padding-bottom: 60px !important;
+        }
+        .px-0 {
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+        }
+        .px-20 {
+          padding-left: 20px !important;
+          padding-right: 20px !important;
+        }
+        .pl-15 {
+          padding-left: 15px !important;
+        }
+        .w-50pc {
+          width: 50% !important;
+        }
+        .font-24 {
+          font-size: 24px !important;
+          line-height: 30px !important
+        }
+        .font-28 {
+          font-size: 28px !important;
+          line-height: 32px !important
+        }
+        .font-40 {
+          font-size: 40px !important;
+          line-height: 42px !important
+        }
+        .font-22 {
+          font-size: 22px !important;
+          line-height: 29px !important
+        }
+        .carousel-pad {
+          padding-left: 20px !important;
+          padding-right: 20px !important
+        }
+        .arrow-left {
+          left: 12px !important
+        }
+        .arrow-right {
+          right: 12px !important
+        }
+      }
+    </style>
+    <style type="text/css">
+      :root {
+        color-scheme: light dark;
+        supported-color-schemes: light dark;
+      }
+      /* Dark mode (Apple Mail, iOS, Outlook.com/app via [data-ogsb]).
+         Black sections stay black, white and cream sections go dark, the green accent stays green. */
+      @media (prefers-color-scheme: dark) {
+        td,
+        th {
+          background-color: rgb(21, 19, 18) !important;
+        }
+        * {
+          color: rgb(255, 255, 255) !important;
+          -webkit-text-fill-color: rgb(255, 255, 255) !important;
+        }
+        .dm-tp,
+        .dm-tpdeep table,
+        .dm-tpdeep td,
+        .dm-tpdeep th {
+          background-color: transparent !important;
+        }
+        .dm-bg-black,
+        td.dm-bg-black,
+        table.dm-bg-black {
+          background-color: rgb(0, 0, 0) !important
+        }
+        .dm-bg-dark,
+        td.dm-bg-dark,
+        table.dm-bg-dark {
+          background-color: rgb(21, 19, 18) !important
+        }
+        .dm-bg-card,
+        td.dm-bg-card {
+          background-color: rgb(34, 32, 30) !important
+        }
+        .dm-bg-tile,
+        td.dm-bg-tile {
+          background-color: rgb(20, 20, 20) !important
+        }
+        .dm-bg-accent,
+        td.dm-bg-accent {
+          background-color: #2CE5B1 !important
+        }
+        .dm-nogradient {
+          background-image: none !important
+        }
+        .dm-border-white {
+          border-color: #ffffff !important
+        }
+        .dm-text-black {
+          color: rgb(0, 0, 0) !important;
+          -webkit-text-fill-color: rgb(0, 0, 0) !important
+        }
+        .dm-text-white {
+          color: rgb(255, 255, 255) !important;
+          -webkit-text-fill-color: rgb(255, 255, 255) !important
+        }
+        .dm-text-accent {
+          color: #2CE5B1 !important;
+          -webkit-text-fill-color: #2CE5B1 !important
+        }
+        .dm-text-grey {
+          color: #999999 !important;
+          -webkit-text-fill-color: #999999 !important
+        }
+        .list-container li {
+          border-color: #363636 !important
+        }
+        [data-ogsb] td,
+        [data-ogsb] th {
+          background-color: rgb(21, 19, 18) !important;
+        }
+        [data-ogsb] * {
+          color: rgb(255, 255, 255) !important;
+        }
+        [data-ogsb] .dm-text-black {
+          color: rgb(0, 0, 0) !important
+        }
+        [data-ogsb] .dm-text-accent {
+          color: #2CE5B1 !important
+        }
+      }
+    </style>
+
+    <meta name="generator" content="HubSpot">
+    <meta property="og:url" content="https://www.actionrocket.co/-temporary-slug-08f8bee0-75ea-4ed4-8635-c8ff4b8dd347">
+    <meta name="robots" content="noindex,follow">
+  </head>
+  <body class="body" xml:lang="en" style="background-color: #f3f3f3">
+    <div role="article" aria-roledescription="email" aria-label="Email Weekly" lang="en" dir="ltr" style="font-size: medium; font-size: max(16px, 1rem)">
+      <div id="preview_text" style="display:none;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+
+      <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width:100%;background: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+
+              <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:800px;background: #000000" class="w100pc outer dm-bg-black dm-tpdeep">
+                <tbody>
+                  <tr>
+                    <td align="center" style="padding: 0 70px; border-bottom: 1px solid #282828; height: 48px" class="mobpad">
+                      <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="width:100%">
+                        <tbody>
+                          <tr>
+                            <td align="left" style="font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 16px; letter-spacing: 1px; text-transform: uppercase; color: #999999" class="dm-text-grey">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</td>
+                            <td align="right" class="nomob" style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 12px; line-height: 16px; color: #ffffff"><a href="#reference-only" style="color:#ffffff; text-decoration: underline;" data-hs-link-id="0" data-hs-link-id-v2="6pXXkkHp">示例行動入口</a></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <table border="0" align="center" cellpadding="0" cellspacing="0" class="w100pc outer dm-bg-black dm-tpdeep" style="width:800px;background: #000000" role="presentation">
+                <tbody>
+                  <tr>
+                    <td style="padding: 36px 70px 45px" class="mobpad">
+                      <table border="0" cellpadding="0" width="100%" cellspacing="0" role="presentation">
+                        <tbody>
+                          <tr>
+                            <td align="left" valign="middle">
+                              <img src="https://files.actionrocket.dev/AR/images/EW-Logo.png" width="240" height="40" alt="參考圖片" style="display:block; width:240px; height:auto; max-width:100%;">
+                            </td>
+                            <td align="right" valign="middle" style="font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 12px; line-height: 16px; text-transform: uppercase; color: #ffffff; text-decoration: none; white-space: nowrap">示例文字</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-black dm-tpdeep" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #000000">
+                <tbody>
+                  <tr>
+                    <td align="left" style="padding: 29px 70px 60px" class="mobpad">
+                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 500; font-size: 54px; line-height: 55px; letter-spacing: -1.8px; margin: 0; color: #ffffff;" class="font-40">示例文字<br><span style="color: #2CE5B1;" class="dm-text-accent">示例文字</span></p>
+                      <h1 style="font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; font-size: 30px; line-height: 36px; margin: 16px 0 0; color: #ffffff;">示例主標題</h1>
+                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 16px; line-height: 24px; margin: 16px 0; color: #ffffff;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                      <ul style="list-style-image: url(https://files.actionrocket.dev/AR/images/bullet.png); margin: 0; padding-left: 0;" class="list-container">
+                        <li style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; color: #fff; text-align: left; margin: 0 0 0 6px; padding: 20px 0 6px 20px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</li>
+                        <li style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; color: #fff; text-align: left; margin: 0 0 0 6px; padding: 20px 0 6px 20px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</li>
+                        <li style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; color: #fff; text-align: left; margin: 0 0 0 6px; padding: 20px 0 30px 20px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</li>
+                      </ul>
+                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 16px; line-height: 24px; margin: 16px 0 30px; color: #ffffff;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br><br>示例文字<br>示例文字</p>
+                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                        <tbody>
+                          <tr>
+                            <td class="button dm-bg-accent" style="background-color: #2CE5B1; border-radius: 3px;">
+                              <a class="dm-text-black" href="#reference-only" style="background-color: #2CE5B1; border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 44px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 164px;" data-hs-link-id="0" data-hs-link-id-v2="kT52Zht1">
+</a>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="left" style="padding: 60px 70px 40px" class="mobpad">
+                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 500; font-size: 32px; line-height: 37px; letter-spacing: -1.3px; margin: 0 0 10px; color: #000000;" class="font-28">示例主標題<span style="font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; letter-spacing: 0;">示例文字</span></h2>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="center" class="mobpad640" style="padding-bottom: 40px;">
+                      <table class="w100pc" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 660px;">
+                        <tbody>
+                          <tr>
+                            <td align="center" bgcolor="#F1EDE5" style="background-color: #F1EDE5; border-radius: 7px; padding: 29px;" class="px-20 pt-20 dm-bg-card dm-tpdeep">
+                              <table border="0" cellpadding="0" cellspacing="0" role="none" style="width: 602px;" class="w100pc">
+                                <tbody>
+                                  <tr>
+                                    <th class="colsplit" style="width: 256px; font-weight: normal;" align="center" valign="middle">
+                                      <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="wB45nTYf"><img src="https://www.actionrocket.co/hs-fs/hubfs/Blog%20covers%202026/AR-blog-02-hand-wave-1400x800.png?width=512&amp;upscale=true&amp;name=AR-blog-02-hand-wave-1400x800.png" alt="參考圖片" width="256" style="max-width:256px; width:100%; display:block; height:auto; border-radius:3px;"></a>
+                                    </th>
+                                    <th class="colsplit" style="width: 29px; height: 24px;"> </th>
+                                    <th class="colsplit textcenter btn-center" style="width: 317px; font-weight: normal;" align="left" valign="middle">
+                                      <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 13px; letter-spacing: 1px; text-transform: uppercase; margin: 0; color: #000000;">示例文字</p>
+                                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 25px; line-height: 33px; letter-spacing: -1px; margin: 14px 0 0; color: #000000;">示例主標題</h2>
+                                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; margin: 14px 0 21px; color: #000000;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                        <tbody>
+                                          <tr>
+                                            <td class="button dm-border-white" style="border: 1px solid #555555; border-radius: 3px;">
+                                              <a href="#reference-only" style="border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 42px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 162px;" data-hs-link-id="1" data-hs-link-id-v2="ae2qheZJ">
+</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </th>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="center" class="mobpad640" style="padding-bottom: 40px;">
+                      <table class="w100pc" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 660px;">
+                        <tbody>
+                          <tr>
+                            <td align="center" bgcolor="#F1EDE5" style="background-color: #F1EDE5; border-radius: 7px; padding: 29px;" class="px-20 pt-20 dm-bg-card dm-tpdeep">
+                              <table border="0" cellpadding="0" cellspacing="0" role="none" style="width: 602px;" class="w100pc">
+                                <tbody>
+                                  <tr>
+                                    <th class="colsplit" style="width: 256px; font-weight: normal;" align="center" valign="middle">
+                                      <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="4Ug/Yf7P"><img src="https://www.actionrocket.co/hs-fs/hubfs/Blog%20covers%202026/AR-blog-03-hand-circle-1400x800.png?width=512&amp;upscale=true&amp;name=AR-blog-03-hand-circle-1400x800.png" alt="參考圖片" width="256" style="max-width:256px; width:100%; display:block; height:auto; border-radius:3px;"></a>
+                                    </th>
+                                    <th class="colsplit" style="width: 29px; height: 24px;"> </th>
+                                    <th class="colsplit textcenter btn-center" style="width: 317px; font-weight: normal;" align="left" valign="middle">
+                                      <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 13px; letter-spacing: 1px; text-transform: uppercase; margin: 0; color: #000000;">示例文字</p>
+                                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 25px; line-height: 33px; letter-spacing: -1px; margin: 14px 0 0; color: #000000;">示例主標題</h2>
+                                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; margin: 14px 0 21px; color: #000000;">示例文字<i>示例文字</i>示例文字</p>
+                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                        <tbody>
+                                          <tr>
+                                            <td class="button dm-border-white" style="border: 1px solid #555555; border-radius: 3px;">
+                                              <a href="#reference-only" style="border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 42px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 162px;" data-hs-link-id="1" data-hs-link-id-v2="HEmseIiJ">
+</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </th>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="center" class="mobpad640" style="padding-bottom: 40px;">
+                      <table class="w100pc" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 660px;">
+                        <tbody>
+                          <tr>
+                            <td align="center" bgcolor="#F1EDE5" style="background-color: #F1EDE5; border-radius: 7px; padding: 29px;" class="px-20 pt-20 dm-bg-card dm-tpdeep">
+                              <table border="0" cellpadding="0" cellspacing="0" role="none" style="width: 602px;" class="w100pc">
+                                <tbody>
+                                  <tr>
+                                    <th class="colsplit" style="width: 256px; font-weight: normal;" align="center" valign="middle">
+                                      <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="jizttN5P"><img src="https://www.actionrocket.co/hs-fs/hubfs/Blog%20covers%202026/AR-blog-09-cube-1400x800.png?width=512&amp;upscale=true&amp;name=AR-blog-09-cube-1400x800.png" alt="參考圖片" width="256" style="max-width:256px; width:100%; display:block; height:auto; border-radius:3px;"></a>
+                                    </th>
+                                    <th class="colsplit" style="width: 29px; height: 24px;"> </th>
+                                    <th class="colsplit textcenter btn-center" style="width: 317px; font-weight: normal;" align="left" valign="middle">
+                                      <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 13px; letter-spacing: 1px; text-transform: uppercase; margin: 0; color: #000000;">示例文字</p>
+                                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 25px; line-height: 33px; letter-spacing: -1px; margin: 14px 0 0; color: #000000;">示例主標題</h2>
+                                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; margin: 14px 0 21px; color: #000000;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                        <tbody>
+                                          <tr>
+                                            <td class="button dm-border-white" style="border: 1px solid #555555; border-radius: 3px;">
+                                              <a href="#reference-only" style="border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 42px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 162px;" data-hs-link-id="1" data-hs-link-id-v2="wWjoPYLg">
+</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </th>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="center" class="mobpad640" style="padding-bottom: 40px;">
+                      <table class="w100pc" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 660px;">
+                        <tbody>
+                          <tr>
+                            <td align="center" bgcolor="#F1EDE5" style="background-color: #F1EDE5; border-radius: 7px; padding: 29px;" class="px-20 pt-20 dm-bg-card dm-tpdeep">
+                              <table border="0" cellpadding="0" cellspacing="0" role="none" style="width: 602px;" class="w100pc">
+                                <tbody>
+                                  <tr>
+                                    <th class="colsplit" style="width: 256px; font-weight: normal;" align="center" valign="middle">
+                                      <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="6mCrAPCf"><img src="https://www.actionrocket.co/hs-fs/hubfs/Blog%20covers%202026/AR-blog-29-cylinder-1400x800.png?width=512&amp;upscale=true&amp;name=AR-blog-29-cylinder-1400x800.png" alt="參考圖片" width="256" style="max-width:256px; width:100%; display:block; height:auto; border-radius:3px;"></a>
+                                    </th>
+                                    <th class="colsplit" style="width: 29px; height: 24px;"> </th>
+                                    <th class="colsplit textcenter btn-center" style="width: 317px; font-weight: normal;" align="left" valign="middle">
+                                      <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 13px; letter-spacing: 1px; text-transform: uppercase; margin: 0; color: #000000;">示例文字</p>
+                                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 25px; line-height: 33px; letter-spacing: -1px; margin: 14px 0 0; color: #000000;">示例主標題</h2>
+                                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; margin: 14px 0 21px; color: #000000;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                        <tbody>
+                                          <tr>
+                                            <td class="button dm-border-white" style="border: 1px solid #555555; border-radius: 3px;">
+                                              <a href="#reference-only" style="border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 42px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 200px;" data-hs-link-id="1" data-hs-link-id-v2="9USFifU8">
+</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </th>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="center" class="mobpad640" style="padding-bottom: 40px;">
+                      <table class="w100pc" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 660px;">
+                        <tbody>
+                          <tr>
+                            <td align="center" bgcolor="#F1EDE5" style="background-color: #F1EDE5; border-radius: 7px; padding: 29px;" class="px-20 pt-20 dm-bg-card dm-tpdeep">
+                              <table border="0" cellpadding="0" cellspacing="0" role="none" style="width: 602px;" class="w100pc">
+                                <tbody>
+                                  <tr>
+                                    <th class="colsplit" style="width: 256px; font-weight: normal;" align="center" valign="middle">
+                                      <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="TFhkhZUv"><img src="https://www.actionrocket.co/hs-fs/hubfs/Blog%20covers%202026/AR-blog-06-eye-lines-1400x800.png?width=512&amp;upscale=true&amp;name=AR-blog-06-eye-lines-1400x800.png" alt="參考圖片" width="256" style="max-width:256px; width:100%; display:block; height:auto; border-radius:3px;"></a>
+                                    </th>
+                                    <th class="colsplit" style="width: 29px; height: 24px;"> </th>
+                                    <th class="colsplit textcenter btn-center" style="width: 317px; font-weight: normal;" align="left" valign="middle">
+                                      <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 13px; letter-spacing: 1px; text-transform: uppercase; margin: 0; color: #000000;">示例文字</p>
+                                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 25px; line-height: 33px; letter-spacing: -1px; margin: 14px 0 0; color: #000000;">示例主標題</h2>
+                                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; margin: 14px 0 21px; color: #000000;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                        <tbody>
+                                          <tr>
+                                            <td class="button dm-border-white" style="border: 1px solid #555555; border-radius: 3px;">
+                                              <a href="#reference-only" style="border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 42px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 200px;" data-hs-link-id="1" data-hs-link-id-v2="ij4BHIeq">
+</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </th>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td align="center" class="mobpad640" style="padding-bottom: 40px;">
+                      <table class="w100pc" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 660px;">
+                        <tbody>
+                          <tr>
+                            <td align="center" bgcolor="#F1EDE5" style="background-color: #F1EDE5; border-radius: 7px; padding: 29px;" class="px-20 pt-20 dm-bg-card dm-tpdeep">
+                              <table border="0" cellpadding="0" cellspacing="0" role="none" style="width: 602px;" class="w100pc">
+                                <tbody>
+                                  <tr>
+                                    <th class="colsplit" style="width: 256px; font-weight: normal;" align="center" valign="middle">
+                                      <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="Da1gdnVe"><img src="https://www.actionrocket.co/hs-fs/hubfs/Blog%20covers%202026/AR-blog-22-grid-horizon-1400x800.png?width=512&amp;upscale=true&amp;name=AR-blog-22-grid-horizon-1400x800.png" alt="參考圖片" width="256" style="max-width:256px; width:100%; display:block; height:auto; border-radius:3px;"></a>
+                                    </th>
+                                    <th class="colsplit" style="width: 29px; height: 24px;"> </th>
+                                    <th class="colsplit textcenter btn-center" style="width: 317px; font-weight: normal;" align="left" valign="middle">
+                                      <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 13px; letter-spacing: 1px; text-transform: uppercase; margin: 0; color: #000000;">示例文字</p>
+                                      <h2 style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 25px; line-height: 33px; letter-spacing: -1px; margin: 14px 0 0; color: #000000;">示例主標題</h2>
+                                      <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 14px; line-height: 22px; margin: 14px 0 21px; color: #000000;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                                      <table border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                        <tbody>
+                                          <tr>
+                                            <td class="button dm-border-white" style="border: 1px solid #555555; border-radius: 3px;">
+                                              <a href="#reference-only" style="border-radius: 3px; color: #000000; display: inline-block; font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 400; line-height: 42px; mso-padding-alt: 0; padding: 0; text-align: center; text-decoration: none; width: 200px;" data-hs-link-id="1" data-hs-link-id-v2="VNzswPV7">
+</a>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </th>
+                                  </tr>
+                                </tbody>
+                              </table>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table> <table role="none" cellpadding="0" cellspacing="0" border="0" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+              <table class="w100pc outer dm-bg-dark" role="none" cellpadding="0" cellspacing="0" border="0" style="width: 800px; background-color: #ffffff;">
+                <tbody>
+                  <tr>
+                    <td>
+                      <div style="height:58px;line-height:58px;"> </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table cellpadding="0" cellspacing="0" border="0" role="none" style="width: 100%; background-color: #f3f3f3">
+        <tbody>
+          <tr>
+            <td align="center">
+
+              <div class="w100pc outer mobpad dm-bg-black dm-tpdeep" style="width:800px; background:#000000; padding: 58px 70px 60px;" align="center">
+
+                <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 10px; line-height: 21px; letter-spacing: 1px; text-transform: uppercase; margin: 0 0 50px; color: #999999; text-align: center;" class="dm-text-grey">示例文字<span style="font-family: 'Geist', Arial, Helvetica, sans-serif; font-size: 16px; letter-spacing: 0; color: #2CE5B1;" class="dm-text-accent">示例文字</span></p> <a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="uuoY95Ql">
+                  <img width="148" height="16" alt="參考圖片" style="display:block;" src="https://files.actionrocket.dev/AR/images/AR-Logo.png">
+                </a>
+                <div style="height:33px;line-height:33px;"> </div>
+
+                <table border="0" cellspacing="0" cellpadding="0" role="none">
+                  <tbody>
+                    <tr>
+                      <th align="center" style="font-weight:normal;" class="colsplit">
+                        <table border="0" cellspacing="0" cellpadding="0" role="none" align="center">
+                          <tbody>
+                            <tr>
+                              <td style="padding-right:16px">
+                                <img src="https://www.actionrocket.co/hs-fs/hubfs/dma%20event%20behind%20the%20screens/award-1.png?width=140&amp;upscale=true&amp;name=award-1.png" alt="參考圖片" width="70" style="display:block;">
+                              </td>
+                              <td align="center">
+                                <img src="https://www.actionrocket.co/hs-fs/hubfs/dma%20event%20behind%20the%20screens/award-2.png?width=140&amp;upscale=true&amp;name=award-2.png" alt="參考圖片" width="70" style="display:block;">
+                              </td>
+                              <td align="center" style="padding-left:30px">
+                                <img src="https://files.actionrocket.dev/AR/images/award-Hermes.png" alt="參考圖片" width="64" style="display:block;">
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </th>
+                      <th height="20" style="width:16px;" class="colsplit">示例文字</th>
+                      <th align="center" style="font-weight:normal;" class="colsplit">
+                        <table border="0" cellspacing="0" cellpadding="0" role="none" class="w100pc">
+                          <tbody>
+                            <tr>
+                              <td style="padding-right:16px" align="right" class="px-0 w-50pc">
+                                <div class="mr-10">
+                                  <img src="https://www.actionrocket.co/hs-fs/hubfs/dma%20event%20behind%20the%20screens/award-3.png?width=320&amp;upscale=true&amp;name=award-3.png" alt="參考圖片" width="160" style="display:block; width:100%; max-width:160px;">
+                                </div>
+                              </td>
+                              <td align="left" class="w-50pc">
+                                <div class="ml-10">
+                                  <img src="https://www.actionrocket.co/hs-fs/hubfs/dma%20event%20behind%20the%20screens/award-4.png?width=256&amp;upscale=true&amp;name=award-4.png" alt="參考圖片" width="128" style="display:block; width:100%; max-width:128px;">
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </th>
+                      <th height="20" style="width:16px;" class="colsplit">示例文字</th>
+                      <th align="center" style="font-weight:normal;" class="colsplit">
+                        <img src="https://www.actionrocket.co/hs-fs/hubfs/dma%20event%20behind%20the%20screens/award-5.png?width=148&amp;upscale=true&amp;name=award-5.png" alt="參考圖片" width="74" style="display:block; margin:0 auto;">
+                      </th>
+                    </tr>
+                  </tbody>
+                </table> <div style="height:35px;line-height:35px;"> </div>
+                <table border="0" cellpadding="0" cellspacing="0" role="none" width="588" class="w100pc" style="width:588px;">
+                  <tbody>
+                    <tr>
+                      <td style="border-top:1px solid #282828; font-size:1px; line-height:1px;"> </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div style="height:37px;line-height:37px;"> </div>
+
+                <table cellpadding="0" cellspacing="0" role="none" border="0">
+                  <tbody>
+                    <tr>
+                      <td><a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="8tSL4XwW"><img src="https://files.actionrocket.dev/AR/images/footer-instagram.png" height="30" width="30" alt="參考圖片" style="display:block;"></a></td>
+                      <td width="22"> </td>
+                      <td><a href="#reference-only" data-hs-link-id="0" data-hs-link-id-v2="WaljoGUk"><img src="https://files.actionrocket.dev/AR/images/footer-linkedin.png" height="30" width="32" alt="參考圖片" style="display:block;"></a></td>
+                    </tr>
+                  </tbody>
+                </table> <p style="margin-bottom: 1em; font-family: 'Geist Mono', 'Courier New', Courier, monospace; font-weight: 400; font-size: 11px; line-height: 18px; margin: 37px 0 0; color: #999999; text-align: center;" class="dm-text-grey">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 12px; line-height: 16px; margin: 37px 0 0; color: #999999; text-align: center;" class="dm-text-grey">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</p>
+                <p style="margin-bottom: 1em; font-family: 'Geist', Arial, Helvetica, sans-serif; font-weight: 400; font-size: 12px; line-height: 16px; margin: 27px 0 0; color: #ffffff; text-align: center;">
+                  <a href="#reference-only" style="color: #ffffff; text-decoration: underline" data-hs-link-id="1" data-hs-link-id-v2="LrQb6ePb">示例行動入口</a>  
+                  <a href="#reference-only" style="color: #ffffff; text-decoration: underline" data-hs-link-id="0" data-hs-link-id-v2="wUkci9Ai">示例行動入口</a>  
+                  <a href="#reference-only" style="color: #ffffff; text-decoration: underline" data-hs-link-id="0" data-hs-link-id-v2="zOG9aHnb">示例行動入口</a>  
+                  <a href="#reference-only" style="color: #ffffff; text-decoration: underline" data-hs-link-id="0" data-hs-link-id-v2="qjPJqCop">示例行動入口</a>
+                </p>
+
+                </div>
+
+              </td>
+          </tr>
+        </tbody>
+      </table> </div>
+    
+  
+</body></html>

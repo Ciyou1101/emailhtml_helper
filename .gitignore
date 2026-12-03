@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+.venv/
+build/
+configured/
+
+# Original reference delivery remains in the source archive; repository uses full-size lightweight previews.
+references/legacy-v2/images/
+references/legacy-v2/overviews/
+references/birthday/

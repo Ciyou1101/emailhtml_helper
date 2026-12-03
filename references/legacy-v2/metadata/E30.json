@@ -1,0 +1,117 @@
+{
+  "title": "Welcome to our House, come on in",
+  "categories": [
+    {
+      "name": "Home Decor & Gardening",
+      "slug": "home-decor-and-furniture"
+    },
+    {
+      "name": "Welcome",
+      "slug": "welcome"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    },
+    {
+      "name": "Coupon",
+      "slug": "coupon"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Interior Design",
+      "slug": "interior-design"
+    },
+    {
+      "name": "Discount code",
+      "slug": "discount-code"
+    },
+    {
+      "name": "luxury",
+      "slug": "luxury"
+    },
+    {
+      "name": "brand identity",
+      "slug": "brand-identity"
+    },
+    {
+      "name": "editorial layout",
+      "slug": "editorial-layout"
+    },
+    {
+      "name": "wallpaper",
+      "slug": "wallpaper"
+    },
+    {
+      "name": "first purchase",
+      "slug": "first-purchase"
+    },
+    {
+      "name": "free samples",
+      "slug": "free-samples"
+    },
+    {
+      "name": "interior photography",
+      "slug": "interior-photography"
+    },
+    {
+      "name": "british design",
+      "slug": "british-design"
+    }
+  ],
+  "company": {
+    "slug": "house-of-hackney",
+    "name": "House of Hackney"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/house-of-hackney-welcome-coupon.png",
+    "width": 680,
+    "height": 4045
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/house-of-hackney-welcome-coupon.png",
+    "width": 375,
+    "height": 2808
+  },
+  "publishedAt": "2026-09-14T17:23:42.509Z",
+  "htmlSource": "published",
+  "id": "E30",
+  "brand": "House of Hackney",
+  "slug": "house-of-hackney-welcome-coupon",
+  "source_url": "https://reallygoodemails.com/emails/house-of-hackney-welcome-coupon",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 77363,
+    "tables": 71,
+    "images": 21,
+    "anchors": 42,
+    "has_media_query": true,
+    "source_sha256": "c7e0cccd846120b542558ab0ea60c52380c8e69452e25ad90ba61e72181e25c7"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    4045
+  ],
+  "desktop_image": "images/E30.jpg",
+  "mobile_original_dimensions": [
+    375,
+    2808
+  ],
+  "mobile_image": "images/E30-mobile.jpg",
+  "category": "優惠促銷",
+  "visual_style": "室內氛圍與品牌世界",
+  "section_flow": "服務提示／品牌導覽 → 室內大圖 → 歡迎與優惠入口 → 探索／選購／到訪卡 → 品牌收尾",
+  "learn": "主圖的深綠與紋樣延伸到後續探索路徑，建立整體世界觀。",
+  "seerq_boundary": "可學品牌與入口整合；不能把原文化圖案直接當作命理符號。",
+  "code_file": "html/E30.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 60159,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

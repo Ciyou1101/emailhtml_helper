@@ -1,9 +1,13 @@
 {
   "workflow_step": 8,
-  "visual_status": "user_approved",
-  "code_status": "restored_from_saved_HTML; normal CTA outside conditional blocks",
-  "links": "placeholders_requested",
-  "actual_email_clients_tested": false,
-  "assets_in_github": false,
-  "send_requested": false
+  "visual_status": "user_approved_2026-12-01",
+  "code_status": "implemented; static checks recorded separately",
+  "link_status": "awaiting_final_urls; placeholders explicitly authorized",
+  "inbox_status": "not_tested",
+  "send_status": "not_requested",
+  "approved_design": [
+    "approved-design-mobile.png",
+    "approved-design-desktop.png"
+  ],
+  "note": "Repository initialization does not automatically configure or send this email."
 }

@@ -1,0 +1,93 @@
+{
+  "title": "Welcome, Smiles!",
+  "categories": [
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "Onboarding",
+      "slug": "onboarding"
+    },
+    {
+      "name": "Travel and Leisure",
+      "slug": "travel-and-leisure"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Travel and Leisure",
+      "slug": "travel-and-leisure"
+    },
+    {
+      "name": "last minute booking",
+      "slug": "last-minute-booking"
+    },
+    {
+      "name": "hotel deals",
+      "slug": "hotel-deals"
+    },
+    {
+      "name": "airbnb credit",
+      "slug": "airbnb-credit"
+    },
+    {
+      "name": "hotel search",
+      "slug": "hotel-search"
+    }
+  ],
+  "company": {
+    "slug": "hoteltonight",
+    "name": "HotelTonight"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/hoteltonight-welcome-email.png",
+    "width": 680,
+    "height": 3882
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/hoteltonight-welcome-email.png",
+    "width": 375,
+    "height": 3686
+  },
+  "publishedAt": "2026-07-07T16:57:57.396Z",
+  "htmlSource": "published",
+  "id": "E06",
+  "brand": "HotelTonight",
+  "slug": "hoteltonight-welcome-email",
+  "source_url": "https://reallygoodemails.com/emails/hoteltonight-welcome-email",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 43908,
+    "tables": 36,
+    "images": 16,
+    "anchors": 18,
+    "has_media_query": true,
+    "source_sha256": "8bbfe34f3617a5c8c8fc2fed41302a3b0f7ef32af14795f8e4ed3e80d776a9c3"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    3882
+  ],
+  "desktop_image": "images/E06.jpg",
+  "mobile_original_dimensions": [
+    375,
+    3686
+  ],
+  "mobile_image": "images/E06-mobile.jpg",
+  "category": "歡迎啟用",
+  "visual_style": "攝影與漸層卡片",
+  "section_flow": "會員提示 → 生活情境大圖 → 歡迎卡與 CTA → 禮遇卡 → app 入口 → 頁尾",
+  "learn": "大圖接到同一色系的歡迎卡，後續禮遇區塊有明顯層級。",
+  "seerq_boundary": "適合已確認的新用戶禮；不預設會員等級或未提供的禮遇。",
+  "code_file": "html/E06.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 34916,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

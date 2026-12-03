@@ -1,0 +1,121 @@
+{
+  "title": "Why top brands are going sound-on",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "Advertising/Marketing Agency",
+      "slug": "agency"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "Product Update / New Feature",
+      "slug": "product-update-new-feature"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Advertising",
+      "slug": "advertising"
+    },
+    {
+      "name": "spotify",
+      "slug": "spotify"
+    },
+    {
+      "name": "carousel ads",
+      "slug": "carousel-ads"
+    },
+    {
+      "name": "split testing",
+      "slug": "split-testing"
+    },
+    {
+      "name": "automated bid",
+      "slug": "automated-bid"
+    },
+    {
+      "name": "ad manager",
+      "slug": "ad-manager"
+    },
+    {
+      "name": "statistic hero",
+      "slug": "statistic-hero"
+    },
+    {
+      "name": "audio ads",
+      "slug": "audio-ads"
+    },
+    {
+      "name": "b2b advertising",
+      "slug": "b2b-advertising"
+    },
+    {
+      "name": "purple pink palette",
+      "slug": "purple-pink-palette"
+    }
+  ],
+  "company": {
+    "slug": "spotify",
+    "name": "Spotify"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/spotify-advertising-carousel-ads.png",
+    "width": 680,
+    "height": 3803
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/spotify-advertising-carousel-ads.png",
+    "width": 375,
+    "height": 5048
+  },
+  "publishedAt": "2026-08-14T19:45:54.473Z",
+  "htmlSource": "published",
+  "id": "E13",
+  "brand": "Spotify",
+  "slug": "spotify-advertising-carousel-ads",
+  "source_url": "https://reallygoodemails.com/emails/spotify-advertising-carousel-ads",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 57751,
+    "tables": 46,
+    "images": 7,
+    "anchors": 24,
+    "has_media_query": true,
+    "source_sha256": "da8aa3faf04f4ca99f47af9a37201c8445893bdf91213a11e96a34286e3371f1"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    3803
+  ],
+  "desktop_image": "images/E13.jpg",
+  "mobile_original_dimensions": [
+    375,
+    5048
+  ],
+  "mobile_image": "images/E13-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "數字與色帶節奏",
+  "section_flow": "品牌 → 大字主張 → 放大數字 → 支持說明與 CTA → 案例／功能 → 色帶收尾",
+  "learn": "大數字是內容證據而非裝飾，前後區塊以字重和色帶建立節奏。",
+  "seerq_boundary": "SeerQ 無真實數據時不能仿造數字背書；可轉用已確認的利益主張。",
+  "code_file": "html/E13.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 45738,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

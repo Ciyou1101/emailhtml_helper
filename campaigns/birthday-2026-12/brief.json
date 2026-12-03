@@ -5,7 +5,7 @@
     "HK"
   ],
   "language": "zh-Hant",
-  "goal": "gift claim and app return for readings/consultation",
+  "goal": "birthday gift claim and return to App for readings/consultation",
   "facts": {
     "reading_coupon": {
       "discount": "5 折",
@@ -23,5 +23,5 @@
   },
   "validity": null,
   "eligibility": null,
-  "user_requested": "生日祝福、回访理由、四项小图；缩小 IP，降低生成海报感；正式链接先占位"
+  "user_requested": "不展示其他活动规则；保留明确生日祝福、回访理由和四项小图；缩小 IP，降低生成海报感。"
 }

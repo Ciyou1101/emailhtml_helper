@@ -1,0 +1,125 @@
+{
+  "title": "Save 30% and gain growth skills that set you apart",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "Course",
+      "slug": "course"
+    },
+    {
+      "name": "Discount",
+      "slug": "discount"
+    },
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Education / School",
+      "slug": "education-school"
+    },
+    {
+      "name": "Promotion",
+      "slug": "promotion"
+    }
+  ],
+  "tags": [
+    {
+      "name": "AI",
+      "slug": "ai"
+    },
+    {
+      "name": " 30% off",
+      "slug": "-30-off"
+    },
+    {
+      "name": "masterclass",
+      "slug": "masterclass"
+    },
+    {
+      "name": "professional development",
+      "slug": "professional-development"
+    },
+    {
+      "name": "career",
+      "slug": "career"
+    },
+    {
+      "name": "certificate",
+      "slug": "certificate"
+    },
+    {
+      "name": "co-branding",
+      "slug": "co-branding"
+    },
+    {
+      "name": "uber",
+      "slug": "uber"
+    },
+    {
+      "name": "pre-enroll",
+      "slug": "pre-enroll"
+    },
+    {
+      "name": "growth skills",
+      "slug": "growth-skills"
+    }
+  ],
+  "company": {
+    "slug": "masterclass",
+    "name": "Masterclass"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/masterclass-uber-growth-skills-pre-enroll.png",
+    "width": 680,
+    "height": 3881
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/masterclass-uber-growth-skills-pre-enroll.png",
+    "width": 640,
+    "height": 3881
+  },
+  "publishedAt": "2026-11-10T20:01:49.619Z",
+  "htmlSource": "published",
+  "id": "E07",
+  "brand": "MasterClass",
+  "slug": "masterclass-uber-growth-skills-pre-enroll",
+  "source_url": "https://reallygoodemails.com/emails/masterclass-uber-growth-skills-pre-enroll",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 35793,
+    "tables": 10,
+    "images": 14,
+    "anchors": 30,
+    "has_media_query": true,
+    "source_sha256": "77b89ec369043958e8684e0b49add67355dbabff3b32d07547325dafbfde062c"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    3881
+  ],
+  "desktop_image": "images/E07.jpg",
+  "mobile_original_dimensions": [
+    640,
+    3881
+  ],
+  "mobile_image": "images/E07-mobile.jpg",
+  "category": "優惠促銷",
+  "visual_style": "大字與空間深度",
+  "section_flow": "聯名標頭 → 大字與透視物件 → CTA 與優惠 → 講者／課程 → 內容卡 → 收尾",
+  "learn": "主標跨越有深度的舞台，優惠文字與正文的背景維持連續。",
+  "seerq_boundary": "可學大字、人物和服務價值共同構圖；不挪用講師背書或合作關係。",
+  "code_file": "html/E07.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 18520,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,0 +1,137 @@
+{
+  "title": "Thanks for signing up",
+  "categories": [
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Review and Testimonial",
+      "slug": "review-testimonial"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "Onboarding",
+      "slug": "onboarding"
+    },
+    {
+      "name": "Free Trial or Trial",
+      "slug": "trial-free-trial"
+    },
+    {
+      "name": "Welcome",
+      "slug": "welcome"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Customer testimonials",
+      "slug": "customer-testimonials"
+    },
+    {
+      "name": "editorial layout",
+      "slug": "editorial-layout"
+    },
+    {
+      "name": "onboarding sequence",
+      "slug": "onboarding-sequence"
+    },
+    {
+      "name": "customer reviews",
+      "slug": "customer-reviews"
+    },
+    {
+      "name": "product tour",
+      "slug": "product-tour"
+    },
+    {
+      "name": "Premium Design",
+      "slug": "premium-design"
+    },
+    {
+      "name": "risk-free trial",
+      "slug": "risk-free-trial"
+    },
+    {
+      "name": "product onboarding",
+      "slug": "product-onboarding"
+    },
+    {
+      "name": "premium tech",
+      "slug": "premium-tech"
+    },
+    {
+      "name": "digital paper",
+      "slug": "digital-paper"
+    },
+    {
+      "name": "e ink",
+      "slug": "e-ink"
+    },
+    {
+      "name": "guided tour",
+      "slug": "guided-tour"
+    },
+    {
+      "name": "paper pro",
+      "slug": "paper-pro"
+    }
+  ],
+  "company": {
+    "slug": "remarkable",
+    "name": "reMarkable"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/remarkable-welcome-onboarding.png",
+    "width": 680,
+    "height": 7130
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/remarkable-welcome-onboarding.png",
+    "width": 375,
+    "height": 6209
+  },
+  "publishedAt": "2026-11-03T23:08:31.988Z",
+  "htmlSource": "published",
+  "id": "E09",
+  "brand": "reMarkable",
+  "slug": "remarkable-welcome-onboarding",
+  "source_url": "https://reallygoodemails.com/emails/remarkable-welcome-onboarding",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 78113,
+    "tables": 52,
+    "images": 17,
+    "anchors": 24,
+    "has_media_query": true,
+    "source_sha256": "03048efa2f671c143b37465aad5407d1602f60ed8fa41bfe23f6bc645c65088b"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    7130
+  ],
+  "desktop_image": "images/E09.jpg",
+  "mobile_original_dimensions": [
+    375,
+    6209
+  ],
+  "mobile_image": "images/E09-mobile.jpg",
+  "category": "歡迎啟用",
+  "visual_style": "編輯式品牌敘事",
+  "section_flow": "品牌與大標 → 人物情境照 → 歡迎文字 → 圖文功能段 → 品牌故事 → app／社群入口",
+  "learn": "大字、人物與閱讀節奏協同；不是只有一張漂亮照片加一段話。",
+  "seerq_boundary": "可借鑑工具如何融入生活；篇幅長，不能直接作短促銷信骨架。",
+  "code_file": "html/E09.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 70248,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

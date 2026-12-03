@@ -1,0 +1,117 @@
+{
+  "title": "Framer Monthly",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    },
+    {
+      "name": "Product Update / New Feature",
+      "slug": "product-update-new-feature"
+    },
+    {
+      "name": "Newsletter",
+      "slug": "newsletter"
+    }
+  ],
+  "tags": [
+    {
+      "name": "minimalist design",
+      "slug": "minimalist-design"
+    },
+    {
+      "name": "skills",
+      "slug": "skills"
+    },
+    {
+      "name": "saas newsletter",
+      "slug": "saas-newsletter"
+    },
+    {
+      "name": "framer",
+      "slug": "framer"
+    },
+    {
+      "name": "web-design-tool",
+      "slug": "web-design-tool"
+    },
+    {
+      "name": "feature-release",
+      "slug": "feature-release"
+    },
+    {
+      "name": "monthly digest",
+      "slug": "monthly-digest"
+    },
+    {
+      "name": "software update",
+      "slug": "software-update"
+    },
+    {
+      "name": "3d transforms",
+      "slug": "3d-transforms"
+    },
+    {
+      "name": "cms lists",
+      "slug": "cms-lists"
+    }
+  ],
+  "company": {
+    "slug": "framer",
+    "name": "Framer"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/framer-monthly-product-update.png",
+    "width": 680,
+    "height": 1994
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/framer-monthly-product-update.png",
+    "width": 375,
+    "height": 1873
+  },
+  "publishedAt": "2026-10-20T16:29:09.193Z",
+  "htmlSource": "published",
+  "id": "E22",
+  "brand": "Framer",
+  "slug": "framer-monthly-product-update",
+  "source_url": "https://reallygoodemails.com/emails/framer-monthly-product-update",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 64194,
+    "tables": 8,
+    "images": 4,
+    "anchors": 16,
+    "has_media_query": true,
+    "source_sha256": "2a4d0e2077ce883884b289bc4c9ea39c1ea9f1455efccbb1e22f1164c74feed5"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    1994
+  ],
+  "desktop_image": "images/E22.jpg",
+  "mobile_original_dimensions": [
+    375,
+    1873
+  ],
+  "mobile_image": "images/E22-mobile.jpg",
+  "category": "內容編輯",
+  "visual_style": "產品更新長卷",
+  "section_flow": "品牌 → 更新摘要 → 功能大圖與短解說 → 連續功能段 → 收尾",
+  "learn": "視覺以真實功能為主，每段圖的尺度和留白配合資訊重要性。",
+  "seerq_boundary": "可學功能敘事；篇幅較長，不作短優惠信的直接版型。",
+  "code_file": "html/E22.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 52881,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

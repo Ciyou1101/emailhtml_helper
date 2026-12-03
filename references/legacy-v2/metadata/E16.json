@@ -1,0 +1,117 @@
+{
+  "title": "Don’t wait until you feel it",
+  "categories": [
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Health & Beauty",
+      "slug": "health-and-wellness-medical"
+    },
+    {
+      "name": "Featured Product",
+      "slug": "featured-product"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    }
+  ],
+  "tags": [
+    {
+      "name": "social proof",
+      "slug": "social-proof"
+    },
+    {
+      "name": "wearable",
+      "slug": "wearable"
+    },
+    {
+      "name": "Product Feature",
+      "slug": "product-feature"
+    },
+    {
+      "name": "health tracking",
+      "slug": "health-tracking"
+    },
+    {
+      "name": "Product features",
+      "slug": "product-features"
+    },
+    {
+      "name": "Premium Design",
+      "slug": "premium-design"
+    },
+    {
+      "name": "smart ring",
+      "slug": "smart-ring"
+    },
+    {
+      "name": "health metrics",
+      "slug": "health-metrics"
+    },
+    {
+      "name": "preventive health",
+      "slug": "preventive-health"
+    },
+    {
+      "name": "proactive health",
+      "slug": "proactive-health"
+    }
+  ],
+  "company": {
+    "slug": "oura",
+    "name": "Oura"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/oura-ring-health-metrics-promo.png",
+    "width": 680,
+    "height": 2455
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/oura-ring-health-metrics-promo.png",
+    "width": 375,
+    "height": 1815
+  },
+  "publishedAt": "2026-11-04T19:50:48.059Z",
+  "htmlSource": "published",
+  "id": "E16",
+  "brand": "Oura",
+  "slug": "oura-ring-health-metrics-promo",
+  "source_url": "https://reallygoodemails.com/emails/oura-ring-health-metrics-promo",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 49507,
+    "tables": 33,
+    "images": 8,
+    "anchors": 15,
+    "has_media_query": true,
+    "source_sha256": "524625437c6197bc40ee9c3a87e161788678a4c9e7473387bd877b4044710d67"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2455
+  ],
+  "desktop_image": "images/E16.jpg",
+  "mobile_original_dimensions": [
+    375,
+    1815
+  ],
+  "mobile_image": "images/E16-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "深色攝影與介面",
+  "section_flow": "品牌 → 手持 app 主圖 → 大標與 CTA → 短利益 → 指標／介面卡 → 頁尾",
+  "learn": "人物手部、app 與產品價值在同一個視覺系統，深色沒有只靠空白堆字。",
+  "seerq_boundary": "可學工具感；不移植健康監測、診斷或預警承諾。",
+  "code_file": "html/E16.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 32445,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

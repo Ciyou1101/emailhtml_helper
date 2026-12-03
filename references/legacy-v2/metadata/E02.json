@@ -1,0 +1,92 @@
+{
+  "title": "📢 Last chance for 50% off Premium",
+  "categories": [
+    {
+      "name": "Discount",
+      "slug": "discount"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    },
+    {
+      "name": "Upgrade and Premium",
+      "slug": "upgrade-premium"
+    },
+    {
+      "name": "Last Chance",
+      "slug": "last-chance"
+    }
+  ],
+  "tags": [
+    {
+      "name": " flash sale",
+      "slug": "-flash-sale"
+    },
+    {
+      "name": "discount offer",
+      "slug": "discount-offer"
+    },
+    {
+      "name": "premium upgrade",
+      "slug": "premium-upgrade"
+    },
+    {
+      "name": "50 percent off",
+      "slug": "50-percent-off"
+    },
+    {
+      "name": "saas promotion",
+      "slug": "saas-promotion"
+    }
+  ],
+  "company": {
+    "slug": "grammarly",
+    "name": "Grammarly"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/last-chance-for-50-off-premium.png",
+    "width": 680,
+    "height": 1620
+  },
+  "mobileScreenshot": null,
+  "publishedAt": "2024-04-29T18:44:14.750Z",
+  "htmlSource": "published",
+  "id": "E02",
+  "brand": "Grammarly",
+  "slug": "last-chance-for-50-off-premium",
+  "source_url": "https://reallygoodemails.com/emails/last-chance-for-50-off-premium",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 43096,
+    "tables": 22,
+    "images": 10,
+    "anchors": 15,
+    "has_media_query": true,
+    "source_sha256": "a93fa67c077c9291f312c00bc26f5e0639fa4f12db7779cb3a993361caabefcb"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    1620
+  ],
+  "desktop_image": "images/E02.jpg",
+  "category": "優惠促銷",
+  "visual_style": "深色價值展示",
+  "section_flow": "導覽與提示帶 → 大比例折扣 → 工具介面 → 使用價值 → 升級 CTA → 頁尾",
+  "learn": "折扣數字與產品操作一起出現，深色主區塊維持上下連貫。",
+  "seerq_boundary": "適合付費服務；需用真實 SeerQ 畫面，不能抄寫折扣或生成假介面。",
+  "code_file": "html/E02.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 33058,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

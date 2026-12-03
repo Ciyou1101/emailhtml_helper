@@ -1,0 +1,101 @@
+{
+  "title": "How do email design systems even work?",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "Beefree",
+      "slug": "beefree"
+    },
+    {
+      "name": "Educational Content",
+      "slug": "educational-content"
+    },
+    {
+      "name": "Event / Conference / Trade Show",
+      "slug": "event-conference-trade-show"
+    },
+    {
+      "name": "Webinar",
+      "slug": "webinar"
+    }
+  ],
+  "tags": [
+    {
+      "name": "ai tools",
+      "slug": "ai-tools"
+    },
+    {
+      "name": "conversational tone",
+      "slug": "conversational-tone"
+    },
+    {
+      "name": "email design system",
+      "slug": "email-design-system"
+    },
+    {
+      "name": "sticker style",
+      "slug": "sticker-style"
+    },
+    {
+      "name": "brand drift",
+      "slug": "brand-drift"
+    }
+  ],
+  "company": {
+    "slug": "really-good-emails",
+    "name": "Really Good Emails"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/rge-studio-email-design-system-webinar.png",
+    "width": 680,
+    "height": 2012
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/rge-studio-email-design-system-webinar.png",
+    "width": 375,
+    "height": 2340
+  },
+  "publishedAt": "2026-11-12T20:40:14.210Z",
+  "htmlSource": "published",
+  "id": "E25",
+  "brand": "RGE Studio",
+  "slug": "rge-studio-email-design-system-webinar",
+  "source_url": "https://reallygoodemails.com/emails/rge-studio-email-design-system-webinar",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 78943,
+    "tables": 54,
+    "images": 11,
+    "anchors": 28,
+    "has_media_query": true,
+    "source_sha256": "565460f7c34f9d36ad738d3857b19afafd179f050ae0d123923f66ff9e0c6a46"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2012
+  ],
+  "desktop_image": "images/E25.jpg",
+  "mobile_original_dimensions": [
+    375,
+    2340
+  ],
+  "mobile_image": "images/E25-mobile.jpg",
+  "category": "活動社群",
+  "visual_style": "人物拼貼與資訊框",
+  "section_flow": "品牌 → 講者拼貼與活動題 → 時間／CTA → 開場說明 → 內容清單框 → 收尾",
+  "learn": "講者、圖案、標題和時間組成一張完整活動面板，正文再補決策資訊。",
+  "seerq_boundary": "適合已確認的活動或諮詢專題；沒有講者素材就不要捏造身份。",
+  "code_file": "html/E25.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 58892,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

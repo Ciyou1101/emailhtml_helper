@@ -1,0 +1,105 @@
+{
+  "title": "Life just passing, flash right through me",
+  "categories": [
+    {
+      "name": "Curated Content",
+      "slug": "curated"
+    },
+    {
+      "name": "Digest",
+      "slug": "email-digest"
+    },
+    {
+      "name": "Informational",
+      "slug": "informational"
+    },
+    {
+      "name": "Newsletter",
+      "slug": "newsletter"
+    }
+  ],
+  "tags": [
+    {
+      "name": "News",
+      "slug": "news"
+    },
+    {
+      "name": "Data",
+      "slug": "data"
+    },
+    {
+      "name": "daily digest",
+      "slug": "daily-digest"
+    },
+    {
+      "name": "hand drawn illustration",
+      "slug": "hand-drawn-illustration"
+    },
+    {
+      "name": "state of the world",
+      "slug": "state-of-the-world"
+    },
+    {
+      "name": "terminal style",
+      "slug": "terminal-style"
+    },
+    {
+      "name": "cultural references",
+      "slug": "cultural-references"
+    }
+  ],
+  "company": {
+    "slug": "public-announcement",
+    "name": "Public Announcement"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/public-announcement-daily-digest.png",
+    "width": 680,
+    "height": 2862
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/public-announcement-daily-digest.png",
+    "width": 375,
+    "height": 3382
+  },
+  "publishedAt": "2026-11-17T17:13:04.528Z",
+  "htmlSource": "published",
+  "id": "E24",
+  "brand": "Public Announcement",
+  "slug": "public-announcement-daily-digest",
+  "source_url": "https://reallygoodemails.com/emails/public-announcement-daily-digest",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 62796,
+    "tables": 19,
+    "images": 2,
+    "anchors": 39,
+    "has_media_query": true,
+    "source_sha256": "14e7349471e91c8ff56f754384de2aeaecb50376b83a54b082c084a07b372c04"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2862
+  ],
+  "desktop_image": "images/E24.jpg",
+  "mobile_original_dimensions": [
+    375,
+    3382
+  ],
+  "mobile_image": "images/E24-mobile.jpg",
+  "category": "內容編輯",
+  "visual_style": "手繪主視覺與欄目",
+  "section_flow": "小型刊物標頭 → 大手繪圖 → 多個文字欄目 → 署名／訂閱收尾",
+  "learn": "粗線手繪先建立辨識度，再讓細字欄目承接內容；不靠滿版裝飾符號。",
+  "seerq_boundary": "可學原創插畫與編輯語氣；文量大，僅適合內容型郵件。",
+  "code_file": "html/E24.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 53926,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

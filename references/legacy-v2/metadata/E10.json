@@ -1,0 +1,109 @@
+{
+  "title": "Smiles, take control of your day in 30 seconds",
+  "categories": [
+    {
+      "name": "App",
+      "slug": "app"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "Onboarding",
+      "slug": "onboarding"
+    },
+    {
+      "name": "Welcome",
+      "slug": "welcome"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    },
+    {
+      "name": "Product Update / New Feature",
+      "slug": "product-update-new-feature"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Productivity",
+      "slug": "productivity"
+    },
+    {
+      "name": "activation",
+      "slug": "activation"
+    },
+    {
+      "name": "task management",
+      "slug": "task-management"
+    },
+    {
+      "name": "calendar-sync",
+      "slug": "calendar-sync"
+    },
+    {
+      "name": "custom illustration",
+      "slug": "custom-illustration"
+    },
+    {
+      "name": "first task",
+      "slug": "first-task"
+    }
+  ],
+  "company": {
+    "slug": "todoist",
+    "name": "Todoist"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/todoist-first-task-onboarding.png",
+    "width": 680,
+    "height": 1375
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/todoist-first-task-onboarding.png",
+    "width": 981,
+    "height": 1375
+  },
+  "publishedAt": "2026-11-09T16:37:36.293Z",
+  "htmlSource": "published",
+  "id": "E10",
+  "brand": "Todoist",
+  "slug": "todoist-first-task-onboarding",
+  "source_url": "https://reallygoodemails.com/emails/todoist-first-task-onboarding",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 35616,
+    "tables": 20,
+    "images": 9,
+    "anchors": 11,
+    "has_media_query": true,
+    "source_sha256": "fc51c45d9ddc94c9bf3abedff94de261b65c35b879810f75a24c9fd949888cf2"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    1375
+  ],
+  "desktop_image": "images/E10.jpg",
+  "mobile_original_dimensions": [
+    981,
+    1375
+  ],
+  "mobile_image": "images/E10-mobile.jpg",
+  "category": "歡迎啟用",
+  "visual_style": "信件式啟用",
+  "section_flow": "Logo 與小插畫 → 署名信件 → 單一啟用 CTA → 小提示卡 → 頁尾",
+  "learn": "把第一個行動說得具體，插畫不搶正文；保留作簡短信件型對照。",
+  "seerq_boundary": "適合低干擾啟用；視覺張力較低，不作本輪促銷美術的預設標準。",
+  "code_file": "html/E10.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 28916,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

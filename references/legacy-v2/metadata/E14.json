@@ -1,0 +1,117 @@
+{
+  "title": "Introducing Insights: Your real-time source of financial clarity",
+  "categories": [
+    {
+      "name": "B2B",
+      "slug": "b2b"
+    },
+    {
+      "name": "Financial",
+      "slug": "financial"
+    },
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "Loyalty / Rewards",
+      "slug": "loyalty-rewards"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Fintech",
+      "slug": "fintech"
+    },
+    {
+      "name": "analytics",
+      "slug": "analytics"
+    },
+    {
+      "name": "Reporting",
+      "slug": "reporting"
+    },
+    {
+      "name": "financial insights",
+      "slug": "financial-insights"
+    },
+    {
+      "name": "financial health",
+      "slug": "financial-health"
+    },
+    {
+      "name": "real-time data",
+      "slug": "real-time-data"
+    },
+    {
+      "name": "interactive charts",
+      "slug": "interactive-charts"
+    },
+    {
+      "name": "ai-powered insights",
+      "slug": "ai-powered-insights"
+    }
+  ],
+  "company": {
+    "slug": "mercury",
+    "name": "Mercury"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mercury-insights-real-time-financial-data.png",
+    "width": 680,
+    "height": 1367
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/mercury-insights-real-time-financial-data.png",
+    "width": 375,
+    "height": 1440
+  },
+  "publishedAt": "2026-07-15T15:23:56.785Z",
+  "htmlSource": "published",
+  "id": "E14",
+  "brand": "Mercury",
+  "slug": "mercury-insights-real-time-financial-data",
+  "source_url": "https://reallygoodemails.com/emails/mercury-insights-real-time-financial-data",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 42907,
+    "tables": 27,
+    "images": 10,
+    "anchors": 13,
+    "has_media_query": true,
+    "source_sha256": "2fa9fc3d280d5f5745144d776c4d2c934b1997f6bd12dc939125b0140103f5e6"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    1367
+  ],
+  "desktop_image": "images/E14.jpg",
+  "mobile_original_dimensions": [
+    375,
+    1440
+  ],
+  "mobile_image": "images/E14-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "信件與介面證據",
+  "section_flow": "品牌 → 開場信件 → 大介面圖 → 三個功能要點 → CTA 與署名 → 頁尾",
+  "learn": "把具體畫面放在介紹與行動之間；保留作功能證據型對照。",
+  "seerq_boundary": "適合產品更新；不是高創意促銷視覺的唯一美術參考。",
+  "code_file": "html/E14.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 31770,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Boots on the ground. Paris.",
+  "categories": [
+    {
+      "name": "Curated Content",
+      "slug": "curated"
+    },
+    {
+      "name": "Fashion",
+      "slug": "fashion"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "Travel and Leisure",
+      "slug": "travel-and-leisure"
+    },
+    {
+      "name": "Newsletter",
+      "slug": "newsletter"
+    }
+  ],
+  "tags": [
+    {
+      "name": "editorial layout",
+      "slug": "editorial-layout"
+    },
+    {
+      "name": "product placement",
+      "slug": "product-placement"
+    },
+    {
+      "name": "pull quotes",
+      "slug": "pull-quotes"
+    },
+    {
+      "name": "lifestyle narrative",
+      "slug": "lifestyle-narrative"
+    },
+    {
+      "name": "paris fashion",
+      "slug": "paris-fashion"
+    },
+    {
+      "name": "swedish english",
+      "slug": "swedish-english"
+    },
+    {
+      "name": "location captions",
+      "slug": "location-captions"
+    }
+  ],
+  "company": {
+    "slug": "rains",
+    "name": "Rains"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/rains-paris-fashion-editorial.png",
+    "width": 680,
+    "height": 6067
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/rains-paris-fashion-editorial.png",
+    "width": 375,
+    "height": 4384
+  },
+  "publishedAt": "2026-11-17T17:22:52.406Z",
+  "htmlSource": "published",
+  "id": "E29",
+  "brand": "Rains",
+  "slug": "rains-paris-fashion-editorial",
+  "source_url": "https://reallygoodemails.com/emails/rains-paris-fashion-editorial",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 147507,
+    "tables": 127,
+    "images": 22,
+    "anchors": 27,
+    "has_media_query": true,
+    "source_sha256": "63929979abbff0161d60ddf2a2032a0d105230a28b02628f54c4f43b051fa7d3"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    6067
+  ],
+  "desktop_image": "images/E29.jpg",
+  "mobile_original_dimensions": [
+    375,
+    4384
+  ],
+  "mobile_image": "images/E29-mobile.jpg",
+  "category": "內容編輯",
+  "visual_style": "街拍編輯長卷",
+  "section_flow": "品牌導覽 → 大字題目 → 主街拍 → 編輯文字 → 連續照片組 → 單品／品牌收尾",
+  "learn": "同一人物與場景多種取景建立敘事，圖片序列不是無關素材堆疊。",
+  "seerq_boundary": "可學人物場景敘事；需要有內容關聯的素材，不因性別中性就刪除人物。",
+  "code_file": "html/E29.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 111769,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Hi. We're Perfy! 👋",
+  "categories": [
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Discount",
+      "slug": "discount"
+    },
+    {
+      "name": "Customer Service",
+      "slug": "customer-service"
+    },
+    {
+      "name": "Soda",
+      "slug": "soda"
+    },
+    {
+      "name": "Advertising",
+      "slug": "advertising"
+    },
+    {
+      "name": "Health and wellness",
+      "slug": "health-and-wellness"
+    },
+    {
+      "name": "tasting",
+      "slug": "tasting"
+    }
+  ],
+  "company": {
+    "slug": "perfy",
+    "name": "Perfy"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/hi-we-re-perfy.png",
+    "width": 680,
+    "height": 3374
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/hi-we-re-perfy.png",
+    "width": 375,
+    "height": 2478
+  },
+  "publishedAt": "2026-07-07T19:34:42.143Z",
+  "htmlSource": "published",
+  "id": "E20",
+  "brand": "Perfy",
+  "slug": "hi-we-re-perfy",
+  "source_url": "https://reallygoodemails.com/emails/hi-we-re-perfy",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 25510,
+    "tables": 22,
+    "images": 11,
+    "anchors": 15,
+    "has_media_query": true,
+    "source_sha256": "a8f875dd95538b20242ce09ab864f0c508bc4e237630dca6fa31947feb05d5ce"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    3374
+  ],
+  "desktop_image": "images/E20.jpg",
+  "mobile_original_dimensions": [
+    375,
+    2478
+  ],
+  "mobile_image": "images/E20-mobile.jpg",
+  "category": "優惠促銷",
+  "visual_style": "高彩度品牌介紹",
+  "section_flow": "品牌主張與優惠 CTA → 產品組合 → 品牌故事 → 保證／問答卡 → CTA 與深色收尾",
+  "learn": "暖色漸層、黑色圓角按鈕與產品圖連成一個整體，背景切換有敘事用途。",
+  "seerq_boundary": "可借鑑活潑促銷；不沿用健康利益、保證或優惠碼。",
+  "code_file": "html/E20.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 22243,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

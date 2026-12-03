@@ -1,0 +1,3364 @@
+{
+  "version": "2.0-email-layout-batch-01",
+  "date": "2026-11-23",
+  "scope": "本批完整郵件參考；不重算既有全庫數量",
+  "case_count": 30,
+  "source_html_obtained_count": 30,
+  "study_html_count": 30,
+  "mobile_capture_count": 29,
+  "distinct_source_hashes": 30,
+  "comparison_with_previous_198": "not performed; not claiming a net increment against every earlier source file",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "cases": [
+    {
+      "title": "Ending soon: 40% off Headspace",
+      "categories": [
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "Health & Beauty",
+          "slug": "health-and-wellness-medical"
+        },
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "Curated Content",
+          "slug": "curated"
+        },
+        {
+          "name": "Seasonal",
+          "slug": "seasonal"
+        },
+        {
+          "name": "Personalized",
+          "slug": "personalized"
+        },
+        {
+          "name": "Healthcare",
+          "slug": "healthcare"
+        },
+        {
+          "name": "Subscription",
+          "slug": "subscription"
+        },
+        {
+          "name": "Promotion",
+          "slug": "promotion"
+        }
+      ],
+      "tags": [
+        {
+          "name": "hsa fsa eligible",
+          "slug": "hsa-fsa-eligible"
+        },
+        {
+          "name": "Wellness",
+          "slug": "wellness"
+        },
+        {
+          "name": "Mental Health",
+          "slug": "mental-health"
+        },
+        {
+          "name": "meditation",
+          "slug": "meditation"
+        },
+        {
+          "name": "mindfulness",
+          "slug": "mindfulness"
+        },
+        {
+          "name": "discount offer",
+          "slug": "discount-offer"
+        },
+        {
+          "name": "HSA/FSA Eligible",
+          "slug": "hsafsa-eligible"
+        },
+        {
+          "name": "40 percent off",
+          "slug": "40-percent-off"
+        },
+        {
+          "name": "personalized greeting",
+          "slug": "personalized-greeting"
+        }
+      ],
+      "company": {
+        "slug": "headspace",
+        "name": "Headspace"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/ending-soon-40-off-headspace.png",
+        "width": 680,
+        "height": 1657
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/ending-soon-40-off-headspace.png",
+        "width": 375,
+        "height": 1301
+      },
+      "publishedAt": "2026-01-26T16:24:10.833Z",
+      "htmlSource": "published",
+      "id": "E01",
+      "brand": "Headspace",
+      "slug": "ending-soon-40-off-headspace",
+      "source_url": "https://reallygoodemails.com/emails/ending-soon-40-off-headspace",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 67712,
+        "tables": 10,
+        "images": 6,
+        "anchors": 18,
+        "has_media_query": true,
+        "source_sha256": "58420080236a952d31628109c074735f705775c0c6f8782473f9531a4952df5a"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        1657
+      ],
+      "desktop_image": "images/E01.jpg",
+      "mobile_original_dimensions": [
+        375,
+        1301
+      ],
+      "mobile_image": "images/E01-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "插畫與優惠共構",
+      "section_flow": "品牌標頭 → 短主張與首個 CTA → 插畫優惠 → 說明與重複 CTA → 服務連結",
+      "learn": "讓優惠數字進入角色場景，首屏與正文的按鈕共同承接同一優惠。",
+      "seerq_boundary": "適合折扣或訂閱活動；不沿用健康宣稱、原角色或療癒口吻。",
+      "code_file": "html/E01.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 36837,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "📢 Last chance for 50% off Premium",
+      "categories": [
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "name": "Upgrade and Premium",
+          "slug": "upgrade-premium"
+        },
+        {
+          "name": "Last Chance",
+          "slug": "last-chance"
+        }
+      ],
+      "tags": [
+        {
+          "name": " flash sale",
+          "slug": "-flash-sale"
+        },
+        {
+          "name": "discount offer",
+          "slug": "discount-offer"
+        },
+        {
+          "name": "premium upgrade",
+          "slug": "premium-upgrade"
+        },
+        {
+          "name": "50 percent off",
+          "slug": "50-percent-off"
+        },
+        {
+          "name": "saas promotion",
+          "slug": "saas-promotion"
+        }
+      ],
+      "company": {
+        "slug": "grammarly",
+        "name": "Grammarly"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/last-chance-for-50-off-premium.png",
+        "width": 680,
+        "height": 1620
+      },
+      "mobileScreenshot": null,
+      "publishedAt": "2024-04-29T18:44:14.750Z",
+      "htmlSource": "published",
+      "id": "E02",
+      "brand": "Grammarly",
+      "slug": "last-chance-for-50-off-premium",
+      "source_url": "https://reallygoodemails.com/emails/last-chance-for-50-off-premium",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 43096,
+        "tables": 22,
+        "images": 10,
+        "anchors": 15,
+        "has_media_query": true,
+        "source_sha256": "a93fa67c077c9291f312c00bc26f5e0639fa4f12db7779cb3a993361caabefcb"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        1620
+      ],
+      "desktop_image": "images/E02.jpg",
+      "category": "優惠促銷",
+      "visual_style": "深色價值展示",
+      "section_flow": "導覽與提示帶 → 大比例折扣 → 工具介面 → 使用價值 → 升級 CTA → 頁尾",
+      "learn": "折扣數字與產品操作一起出現，深色主區塊維持上下連貫。",
+      "seerq_boundary": "適合付費服務；需用真實 SeerQ 畫面，不能抄寫折扣或生成假介面。",
+      "code_file": "html/E02.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 33058,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Welcome to Spruce! Claim Your $45 Credit",
+      "categories": [
+        {
+          "name": "App",
+          "slug": "app"
+        },
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "Home Decor & Gardening",
+          "slug": "home-decor-and-furniture"
+        },
+        {
+          "name": "Onboarding",
+          "slug": "onboarding"
+        },
+        {
+          "name": "Welcome",
+          "slug": "welcome"
+        },
+        {
+          "name": "Service",
+          "slug": "service"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Discount code",
+          "slug": "discount-code"
+        },
+        {
+          "name": "First Order Discount",
+          "slug": "first-order-discount"
+        },
+        {
+          "name": "app download",
+          "slug": "app-download"
+        },
+        {
+          "name": "home cleaning",
+          "slug": "home-cleaning"
+        },
+        {
+          "name": "first booking",
+          "slug": "first-booking"
+        },
+        {
+          "name": "housekeeping",
+          "slug": "housekeeping"
+        },
+        {
+          "name": "cleaning service",
+          "slug": "cleaning-service"
+        },
+        {
+          "name": "move out clean",
+          "slug": "move-out-clean"
+        },
+        {
+          "name": "service onboarding",
+          "slug": "service-onboarding"
+        }
+      ],
+      "company": {
+        "slug": "spruce",
+        "name": "Spruce"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/spruce-welcome-cleaning-discount.png",
+        "width": 680,
+        "height": 2187
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/spruce-welcome-cleaning-discount.png",
+        "width": 375,
+        "height": 2274
+      },
+      "publishedAt": "2026-11-10T20:02:49.265Z",
+      "htmlSource": "published",
+      "id": "E03",
+      "brand": "Spruce",
+      "slug": "spruce-welcome-cleaning-discount",
+      "source_url": "https://reallygoodemails.com/emails/spruce-welcome-cleaning-discount",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 53426,
+        "tables": 53,
+        "images": 12,
+        "anchors": 18,
+        "has_media_query": true,
+        "source_sha256": "cda0bb3286e7f44593b61ae63e1966404dd0ff7a295e625ffa628d0bf35fcc2e"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2187
+      ],
+      "desktop_image": "images/E03.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2274
+      ],
+      "mobile_image": "images/E03-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "生活攝影與服務卡",
+      "section_flow": "品牌標頭 → 真實服務照片 → 歡迎與優惠 CTA → 三種服務卡 → 品牌收尾",
+      "learn": "先用實際使用情境建立可信度，再把服務分成有圖有名的選項。",
+      "seerq_boundary": "可轉用諮詢主題分類；不能暗示未確認的真人服務或師資。",
+      "code_file": "html/E03.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 45922,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Get 20% off - too good to miss out on.",
+      "categories": [
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "Promotion",
+          "slug": "promotion"
+        },
+        {
+          "name": "sale",
+          "slug": "sale"
+        },
+        {
+          "name": "sunglasses",
+          "slug": "sunglasses"
+        },
+        {
+          "name": "sunglass hut",
+          "slug": "sunglass-hut"
+        }
+      ],
+      "company": {
+        "slug": "sunglass-hut",
+        "name": "Sunglass Hut"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/sunglass-hut-sunglasshut-discount-sale.png",
+        "width": 680,
+        "height": 4481
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/sunglass-hut-sunglasshut-discount-sale.png",
+        "width": 540,
+        "height": 4481
+      },
+      "publishedAt": "2026-07-13T16:53:52.660Z",
+      "htmlSource": "published",
+      "id": "E04",
+      "brand": "Sunglass Hut",
+      "slug": "sunglass-hut-sunglasshut-discount-sale",
+      "source_url": "https://reallygoodemails.com/emails/sunglass-hut-sunglasshut-discount-sale",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 100103,
+        "tables": 57,
+        "images": 28,
+        "anchors": 59,
+        "has_media_query": true,
+        "source_sha256": "df0c286af0589ba726951d70125b052db2401f2ddd6f07f0ecc708f563f83a3f"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        4481
+      ],
+      "desktop_image": "images/E04.jpg",
+      "mobile_original_dimensions": [
+        540,
+        4481
+      ],
+      "mobile_image": "images/E04-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "人物剪貼與雙入口",
+      "section_flow": "品牌導覽 → 高對比剪貼人物 → 優惠條件 → 雙 CTA → 選品 → 會員資訊",
+      "learn": "主圖的拼貼色塊延伸到優惠區，兩個行動入口有清楚角色。",
+      "seerq_boundary": "可學優惠與角色同場；一般 SeerQ 活動仍優先選一個主要轉換目標。",
+      "code_file": "html/E04.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 56908,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Save up to 25% on all our cookware",
+      "categories": [
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "Featured Product",
+          "slug": "featured-product"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        },
+        {
+          "name": "Promotion",
+          "slug": "promotion"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "sets",
+          "slug": "sets"
+        },
+        {
+          "name": "cookware",
+          "slug": "cookware"
+        },
+        {
+          "name": "sale",
+          "slug": "sale"
+        },
+        {
+          "name": "Sale Announcement",
+          "slug": "sale-announcement"
+        },
+        {
+          "name": "stainless steel",
+          "slug": "stainless-steel"
+        },
+        {
+          "name": "set",
+          "slug": "set"
+        },
+        {
+          "name": "ceramic clad",
+          "slug": "ceramic-clad"
+        }
+      ],
+      "company": {
+        "slug": "made-in-cookware",
+        "name": "Made In Cookware"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/made-in-cookware-sale.png",
+        "width": 680,
+        "height": 4015
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/made-in-cookware-sale.png",
+        "width": 375,
+        "height": 2795
+      },
+      "publishedAt": "2026-07-06T19:58:25.186Z",
+      "htmlSource": "published",
+      "id": "E05",
+      "brand": "Made In",
+      "slug": "made-in-cookware-sale",
+      "source_url": "https://reallygoodemails.com/emails/made-in-cookware-sale",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 57200,
+        "tables": 41,
+        "images": 8,
+        "anchors": 13,
+        "has_media_query": true,
+        "source_sha256": "34824fd2fd623b0632eac49a5972ce7a9548f99044411f64cad13218b5797139"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        4015
+      ],
+      "desktop_image": "images/E05.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2795
+      ],
+      "mobile_image": "images/E05-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "場景照片與優惠標籤",
+      "section_flow": "品牌標頭 → 場景大圖與促銷字 → 短條件與 CTA → 多段產品卡 → 頁尾",
+      "learn": "促銷標籤直接落在場景內，下方用不同尺度的卡片延續選購節奏。",
+      "seerq_boundary": "適合多檔服務活動；不把原作多品項數量當成 SeerQ 必須照做的結構。",
+      "code_file": "html/E05.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 49326,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Welcome, Smiles!",
+      "categories": [
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "Onboarding",
+          "slug": "onboarding"
+        },
+        {
+          "name": "Travel and Leisure",
+          "slug": "travel-and-leisure"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Travel and Leisure",
+          "slug": "travel-and-leisure"
+        },
+        {
+          "name": "last minute booking",
+          "slug": "last-minute-booking"
+        },
+        {
+          "name": "hotel deals",
+          "slug": "hotel-deals"
+        },
+        {
+          "name": "airbnb credit",
+          "slug": "airbnb-credit"
+        },
+        {
+          "name": "hotel search",
+          "slug": "hotel-search"
+        }
+      ],
+      "company": {
+        "slug": "hoteltonight",
+        "name": "HotelTonight"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/hoteltonight-welcome-email.png",
+        "width": 680,
+        "height": 3882
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/hoteltonight-welcome-email.png",
+        "width": 375,
+        "height": 3686
+      },
+      "publishedAt": "2026-07-07T16:57:57.396Z",
+      "htmlSource": "published",
+      "id": "E06",
+      "brand": "HotelTonight",
+      "slug": "hoteltonight-welcome-email",
+      "source_url": "https://reallygoodemails.com/emails/hoteltonight-welcome-email",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 43908,
+        "tables": 36,
+        "images": 16,
+        "anchors": 18,
+        "has_media_query": true,
+        "source_sha256": "8bbfe34f3617a5c8c8fc2fed41302a3b0f7ef32af14795f8e4ed3e80d776a9c3"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        3882
+      ],
+      "desktop_image": "images/E06.jpg",
+      "mobile_original_dimensions": [
+        375,
+        3686
+      ],
+      "mobile_image": "images/E06-mobile.jpg",
+      "category": "歡迎啟用",
+      "visual_style": "攝影與漸層卡片",
+      "section_flow": "會員提示 → 生活情境大圖 → 歡迎卡與 CTA → 禮遇卡 → app 入口 → 頁尾",
+      "learn": "大圖接到同一色系的歡迎卡，後續禮遇區塊有明顯層級。",
+      "seerq_boundary": "適合已確認的新用戶禮；不預設會員等級或未提供的禮遇。",
+      "code_file": "html/E06.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 34916,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Save 30% and gain growth skills that set you apart",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "Course",
+          "slug": "course"
+        },
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Education / School",
+          "slug": "education-school"
+        },
+        {
+          "name": "Promotion",
+          "slug": "promotion"
+        }
+      ],
+      "tags": [
+        {
+          "name": "AI",
+          "slug": "ai"
+        },
+        {
+          "name": " 30% off",
+          "slug": "-30-off"
+        },
+        {
+          "name": "masterclass",
+          "slug": "masterclass"
+        },
+        {
+          "name": "professional development",
+          "slug": "professional-development"
+        },
+        {
+          "name": "career",
+          "slug": "career"
+        },
+        {
+          "name": "certificate",
+          "slug": "certificate"
+        },
+        {
+          "name": "co-branding",
+          "slug": "co-branding"
+        },
+        {
+          "name": "uber",
+          "slug": "uber"
+        },
+        {
+          "name": "pre-enroll",
+          "slug": "pre-enroll"
+        },
+        {
+          "name": "growth skills",
+          "slug": "growth-skills"
+        }
+      ],
+      "company": {
+        "slug": "masterclass",
+        "name": "Masterclass"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/masterclass-uber-growth-skills-pre-enroll.png",
+        "width": 680,
+        "height": 3881
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/masterclass-uber-growth-skills-pre-enroll.png",
+        "width": 640,
+        "height": 3881
+      },
+      "publishedAt": "2026-11-10T20:01:49.619Z",
+      "htmlSource": "published",
+      "id": "E07",
+      "brand": "MasterClass",
+      "slug": "masterclass-uber-growth-skills-pre-enroll",
+      "source_url": "https://reallygoodemails.com/emails/masterclass-uber-growth-skills-pre-enroll",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 35793,
+        "tables": 10,
+        "images": 14,
+        "anchors": 30,
+        "has_media_query": true,
+        "source_sha256": "77b89ec369043958e8684e0b49add67355dbabff3b32d07547325dafbfde062c"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        3881
+      ],
+      "desktop_image": "images/E07.jpg",
+      "mobile_original_dimensions": [
+        640,
+        3881
+      ],
+      "mobile_image": "images/E07-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "大字與空間深度",
+      "section_flow": "聯名標頭 → 大字與透視物件 → CTA 與優惠 → 講者／課程 → 內容卡 → 收尾",
+      "learn": "主標跨越有深度的舞台，優惠文字與正文的背景維持連續。",
+      "seerq_boundary": "可學大字、人物和服務價值共同構圖；不挪用講師背書或合作關係。",
+      "code_file": "html/E07.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 18520,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "More MOO for you 📗",
+      "categories": [
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        }
+      ],
+      "tags": [
+        {
+          "name": "accessories",
+          "slug": "accessories"
+        },
+        {
+          "name": "greeting-cards",
+          "slug": "greeting-cards"
+        },
+        {
+          "name": "business cards",
+          "slug": "business-cards"
+        },
+        {
+          "name": "postcards",
+          "slug": "postcards"
+        },
+        {
+          "name": "stickers",
+          "slug": "stickers"
+        },
+        {
+          "name": "flyers",
+          "slug": "flyers"
+        }
+      ],
+      "company": {
+        "slug": "moo",
+        "name": "Moo"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/moo-everything-you-need.png",
+        "width": 680,
+        "height": 2038
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/moo-everything-you-need.png",
+        "width": 375,
+        "height": 4303
+      },
+      "publishedAt": "2026-07-03T23:06:15.818Z",
+      "htmlSource": "published",
+      "id": "E08",
+      "brand": "MOO",
+      "slug": "moo-everything-you-need",
+      "source_url": "https://reallygoodemails.com/emails/moo-everything-you-need",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 57485,
+        "tables": 44,
+        "images": 13,
+        "anchors": 32,
+        "has_media_query": true,
+        "source_sha256": "017c9d9c7b0cde79a8060fa78517bec7a687fed3f6f8c9928c2f405066176dc7"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2038
+      ],
+      "desktop_image": "images/E08.jpg",
+      "mobile_original_dimensions": [
+        375,
+        4303
+      ],
+      "mobile_image": "images/E08-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "實物場景與網格選品",
+      "section_flow": "品牌導覽 → 問句與 CTA → 道具實物大圖 → 產品網格 → 品牌入口",
+      "learn": "先以短問句開場，再用實物舞台和較小的選品網格切換資訊密度。",
+      "seerq_boundary": "可用於多主題內容推薦；原道具只作圖文關係參考。",
+      "code_file": "html/E08.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 41285,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Thanks for signing up",
+      "categories": [
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Review and Testimonial",
+          "slug": "review-testimonial"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "Onboarding",
+          "slug": "onboarding"
+        },
+        {
+          "name": "Free Trial or Trial",
+          "slug": "trial-free-trial"
+        },
+        {
+          "name": "Welcome",
+          "slug": "welcome"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Customer testimonials",
+          "slug": "customer-testimonials"
+        },
+        {
+          "name": "editorial layout",
+          "slug": "editorial-layout"
+        },
+        {
+          "name": "onboarding sequence",
+          "slug": "onboarding-sequence"
+        },
+        {
+          "name": "customer reviews",
+          "slug": "customer-reviews"
+        },
+        {
+          "name": "product tour",
+          "slug": "product-tour"
+        },
+        {
+          "name": "Premium Design",
+          "slug": "premium-design"
+        },
+        {
+          "name": "risk-free trial",
+          "slug": "risk-free-trial"
+        },
+        {
+          "name": "product onboarding",
+          "slug": "product-onboarding"
+        },
+        {
+          "name": "premium tech",
+          "slug": "premium-tech"
+        },
+        {
+          "name": "digital paper",
+          "slug": "digital-paper"
+        },
+        {
+          "name": "e ink",
+          "slug": "e-ink"
+        },
+        {
+          "name": "guided tour",
+          "slug": "guided-tour"
+        },
+        {
+          "name": "paper pro",
+          "slug": "paper-pro"
+        }
+      ],
+      "company": {
+        "slug": "remarkable",
+        "name": "reMarkable"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/remarkable-welcome-onboarding.png",
+        "width": 680,
+        "height": 7130
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/remarkable-welcome-onboarding.png",
+        "width": 375,
+        "height": 6209
+      },
+      "publishedAt": "2026-11-03T23:08:31.988Z",
+      "htmlSource": "published",
+      "id": "E09",
+      "brand": "reMarkable",
+      "slug": "remarkable-welcome-onboarding",
+      "source_url": "https://reallygoodemails.com/emails/remarkable-welcome-onboarding",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 78113,
+        "tables": 52,
+        "images": 17,
+        "anchors": 24,
+        "has_media_query": true,
+        "source_sha256": "03048efa2f671c143b37465aad5407d1602f60ed8fa41bfe23f6bc645c65088b"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        7130
+      ],
+      "desktop_image": "images/E09.jpg",
+      "mobile_original_dimensions": [
+        375,
+        6209
+      ],
+      "mobile_image": "images/E09-mobile.jpg",
+      "category": "歡迎啟用",
+      "visual_style": "編輯式品牌敘事",
+      "section_flow": "品牌與大標 → 人物情境照 → 歡迎文字 → 圖文功能段 → 品牌故事 → app／社群入口",
+      "learn": "大字、人物與閱讀節奏協同；不是只有一張漂亮照片加一段話。",
+      "seerq_boundary": "可借鑑工具如何融入生活；篇幅長，不能直接作短促銷信骨架。",
+      "code_file": "html/E09.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 70248,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Smiles, take control of your day in 30 seconds",
+      "categories": [
+        {
+          "name": "App",
+          "slug": "app"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "Onboarding",
+          "slug": "onboarding"
+        },
+        {
+          "name": "Welcome",
+          "slug": "welcome"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "name": "Product Update / New Feature",
+          "slug": "product-update-new-feature"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "name": "activation",
+          "slug": "activation"
+        },
+        {
+          "name": "task management",
+          "slug": "task-management"
+        },
+        {
+          "name": "calendar-sync",
+          "slug": "calendar-sync"
+        },
+        {
+          "name": "custom illustration",
+          "slug": "custom-illustration"
+        },
+        {
+          "name": "first task",
+          "slug": "first-task"
+        }
+      ],
+      "company": {
+        "slug": "todoist",
+        "name": "Todoist"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/todoist-first-task-onboarding.png",
+        "width": 680,
+        "height": 1375
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/todoist-first-task-onboarding.png",
+        "width": 981,
+        "height": 1375
+      },
+      "publishedAt": "2026-11-09T16:37:36.293Z",
+      "htmlSource": "published",
+      "id": "E10",
+      "brand": "Todoist",
+      "slug": "todoist-first-task-onboarding",
+      "source_url": "https://reallygoodemails.com/emails/todoist-first-task-onboarding",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 35616,
+        "tables": 20,
+        "images": 9,
+        "anchors": 11,
+        "has_media_query": true,
+        "source_sha256": "fc51c45d9ddc94c9bf3abedff94de261b65c35b879810f75a24c9fd949888cf2"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        1375
+      ],
+      "desktop_image": "images/E10.jpg",
+      "mobile_original_dimensions": [
+        981,
+        1375
+      ],
+      "mobile_image": "images/E10-mobile.jpg",
+      "category": "歡迎啟用",
+      "visual_style": "信件式啟用",
+      "section_flow": "Logo 與小插畫 → 署名信件 → 單一啟用 CTA → 小提示卡 → 頁尾",
+      "learn": "把第一個行動說得具體，插畫不搶正文；保留作簡短信件型對照。",
+      "seerq_boundary": "適合低干擾啟用；視覺張力較低，不作本輪促銷美術的預設標準。",
+      "code_file": "html/E10.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 28916,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "✌️ Welcome to Womp!",
+      "categories": [
+        {
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "Onboarding",
+          "slug": "onboarding"
+        },
+        {
+          "name": "Welcome",
+          "slug": "welcome"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "gifs",
+          "slug": "gifs"
+        },
+        {
+          "name": "product tour",
+          "slug": "product-tour"
+        },
+        {
+          "name": "3d printing",
+          "slug": "3d-printing"
+        },
+        {
+          "name": "art and design",
+          "slug": "art-and-design"
+        },
+        {
+          "name": "3d modeling",
+          "slug": "3d-modeling"
+        },
+        {
+          "name": "purple cta",
+          "slug": "purple-cta"
+        },
+        {
+          "name": "3d illustration",
+          "slug": "3d-illustration"
+        },
+        {
+          "name": "quick start guides",
+          "slug": "quick-start-guides"
+        },
+        {
+          "name": "enterprise plan",
+          "slug": "enterprise-plan"
+        },
+        {
+          "name": "ai workflows",
+          "slug": "ai-workflows"
+        },
+        {
+          "name": "ai workflow",
+          "slug": "ai-workflow"
+        },
+        {
+          "name": "3d creation",
+          "slug": "3d-creation"
+        }
+      ],
+      "company": {
+        "slug": "womp",
+        "name": "Womp"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/womp-welcome-onboarding.png",
+        "width": 680,
+        "height": 2130
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/womp-welcome-onboarding.png",
+        "width": 375,
+        "height": 2287
+      },
+      "publishedAt": "2026-08-18T19:07:47.778Z",
+      "htmlSource": "published",
+      "id": "E11",
+      "brand": "Womp",
+      "slug": "womp-welcome-onboarding",
+      "source_url": "https://reallygoodemails.com/emails/womp-welcome-onboarding",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 108840,
+        "tables": 45,
+        "images": 14,
+        "anchors": 12,
+        "has_media_query": true,
+        "source_sha256": "cc30634ee0e5814caa9d581ed529b20a761c8caad7e8d6556340f8c02d89af6c"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2130
+      ],
+      "desktop_image": "images/E11.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2287
+      ],
+      "mobile_image": "images/E11-mobile.jpg",
+      "category": "歡迎啟用",
+      "visual_style": "三段功能圖文",
+      "section_flow": "歡迎短文 → 功能一圖文卡 → 功能二卡 → 功能三卡 → 頁尾",
+      "learn": "每張圖都對應一個功能，配合不同操作入口，而非純裝飾輪播。",
+      "seerq_boundary": "適合多功能介紹；只使用真實存在的功能與畫面。",
+      "code_file": "html/E11.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 93257,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Welcome to Replit",
+      "categories": [
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Onboarding",
+          "slug": "onboarding"
+        },
+        {
+          "name": "Welcome",
+          "slug": "welcome"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "developer tools",
+          "slug": "developer-tools"
+        },
+        {
+          "name": "single cta",
+          "slug": "single-cta"
+        },
+        {
+          "name": "warm palette",
+          "slug": "warm-palette"
+        },
+        {
+          "name": "low friction",
+          "slug": "low-friction"
+        }
+      ],
+      "company": {
+        "slug": "replit",
+        "name": "Replit"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/replit-welcome-onboarding.png",
+        "width": 680,
+        "height": 823
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/replit-welcome-onboarding.png",
+        "width": 375,
+        "height": 738
+      },
+      "publishedAt": "2026-11-14T18:53:27.584Z",
+      "htmlSource": "published",
+      "id": "E12",
+      "brand": "Replit",
+      "slug": "replit-welcome-onboarding",
+      "source_url": "https://reallygoodemails.com/emails/replit-welcome-onboarding",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 13618,
+        "tables": 8,
+        "images": 6,
+        "anchors": 9,
+        "has_media_query": true,
+        "source_sha256": "e27b5bb3f5ff4699e9906451e30b02724c24f977f28cad0d1e1e3c957d1985b4"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        823
+      ],
+      "desktop_image": "images/E12.jpg",
+      "mobile_original_dimensions": [
+        375,
+        738
+      ],
+      "mobile_image": "images/E12-mobile.jpg",
+      "category": "歡迎啟用",
+      "visual_style": "緊湊單卡",
+      "section_flow": "品牌 → 啟用卡大圖 → 短說明 → 主要 CTA → 輔助教學 → 頁尾",
+      "learn": "用一個主要容器整合主題、圖與行動，資訊短且有內部層級。",
+      "seerq_boundary": "可參考短版郵件；不能把所有活動都壓成同一張白卡。",
+      "code_file": "html/E12.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 9143,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Why top brands are going sound-on",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "Advertising/Marketing Agency",
+          "slug": "agency"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "Product Update / New Feature",
+          "slug": "product-update-new-feature"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Advertising",
+          "slug": "advertising"
+        },
+        {
+          "name": "spotify",
+          "slug": "spotify"
+        },
+        {
+          "name": "carousel ads",
+          "slug": "carousel-ads"
+        },
+        {
+          "name": "split testing",
+          "slug": "split-testing"
+        },
+        {
+          "name": "automated bid",
+          "slug": "automated-bid"
+        },
+        {
+          "name": "ad manager",
+          "slug": "ad-manager"
+        },
+        {
+          "name": "statistic hero",
+          "slug": "statistic-hero"
+        },
+        {
+          "name": "audio ads",
+          "slug": "audio-ads"
+        },
+        {
+          "name": "b2b advertising",
+          "slug": "b2b-advertising"
+        },
+        {
+          "name": "purple pink palette",
+          "slug": "purple-pink-palette"
+        }
+      ],
+      "company": {
+        "slug": "spotify",
+        "name": "Spotify"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/spotify-advertising-carousel-ads.png",
+        "width": 680,
+        "height": 3803
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/spotify-advertising-carousel-ads.png",
+        "width": 375,
+        "height": 5048
+      },
+      "publishedAt": "2026-08-14T19:45:54.473Z",
+      "htmlSource": "published",
+      "id": "E13",
+      "brand": "Spotify",
+      "slug": "spotify-advertising-carousel-ads",
+      "source_url": "https://reallygoodemails.com/emails/spotify-advertising-carousel-ads",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 57751,
+        "tables": 46,
+        "images": 7,
+        "anchors": 24,
+        "has_media_query": true,
+        "source_sha256": "da8aa3faf04f4ca99f47af9a37201c8445893bdf91213a11e96a34286e3371f1"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        3803
+      ],
+      "desktop_image": "images/E13.jpg",
+      "mobile_original_dimensions": [
+        375,
+        5048
+      ],
+      "mobile_image": "images/E13-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "數字與色帶節奏",
+      "section_flow": "品牌 → 大字主張 → 放大數字 → 支持說明與 CTA → 案例／功能 → 色帶收尾",
+      "learn": "大數字是內容證據而非裝飾，前後區塊以字重和色帶建立節奏。",
+      "seerq_boundary": "SeerQ 無真實數據時不能仿造數字背書；可轉用已確認的利益主張。",
+      "code_file": "html/E13.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 45738,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Introducing Insights: Your real-time source of financial clarity",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "Financial",
+          "slug": "financial"
+        },
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "Loyalty / Rewards",
+          "slug": "loyalty-rewards"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Fintech",
+          "slug": "fintech"
+        },
+        {
+          "name": "analytics",
+          "slug": "analytics"
+        },
+        {
+          "name": "Reporting",
+          "slug": "reporting"
+        },
+        {
+          "name": "financial insights",
+          "slug": "financial-insights"
+        },
+        {
+          "name": "financial health",
+          "slug": "financial-health"
+        },
+        {
+          "name": "real-time data",
+          "slug": "real-time-data"
+        },
+        {
+          "name": "interactive charts",
+          "slug": "interactive-charts"
+        },
+        {
+          "name": "ai-powered insights",
+          "slug": "ai-powered-insights"
+        }
+      ],
+      "company": {
+        "slug": "mercury",
+        "name": "Mercury"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mercury-insights-real-time-financial-data.png",
+        "width": 680,
+        "height": 1367
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/mercury-insights-real-time-financial-data.png",
+        "width": 375,
+        "height": 1440
+      },
+      "publishedAt": "2026-07-15T15:23:56.785Z",
+      "htmlSource": "published",
+      "id": "E14",
+      "brand": "Mercury",
+      "slug": "mercury-insights-real-time-financial-data",
+      "source_url": "https://reallygoodemails.com/emails/mercury-insights-real-time-financial-data",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 42907,
+        "tables": 27,
+        "images": 10,
+        "anchors": 13,
+        "has_media_query": true,
+        "source_sha256": "2fa9fc3d280d5f5745144d776c4d2c934b1997f6bd12dc939125b0140103f5e6"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        1367
+      ],
+      "desktop_image": "images/E14.jpg",
+      "mobile_original_dimensions": [
+        375,
+        1440
+      ],
+      "mobile_image": "images/E14-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "信件與介面證據",
+      "section_flow": "品牌 → 開場信件 → 大介面圖 → 三個功能要點 → CTA 與署名 → 頁尾",
+      "learn": "把具體畫面放在介紹與行動之間；保留作功能證據型對照。",
+      "seerq_boundary": "適合產品更新；不是高創意促銷視覺的唯一美術參考。",
+      "code_file": "html/E14.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 31770,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Meet the new Calendly",
+      "categories": [
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "name": "Product Update / New Feature",
+          "slug": "product-update-new-feature"
+        }
+      ],
+      "tags": [
+        {
+          "name": "feature update",
+          "slug": "feature-update"
+        },
+        {
+          "name": "Calendly",
+          "slug": "calendly"
+        },
+        {
+          "name": "meeting notes",
+          "slug": "meeting-notes"
+        },
+        {
+          "name": "event replay",
+          "slug": "event-replay"
+        },
+        {
+          "name": "ai meeting assistant",
+          "slug": "ai-meeting-assistant"
+        }
+      ],
+      "company": {
+        "slug": "calendly",
+        "name": "Calendly"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/calendly-new-ai-products-launch.png",
+        "width": 680,
+        "height": 2516
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/calendly-new-ai-products-launch.png",
+        "width": 981,
+        "height": 2516
+      },
+      "publishedAt": "2026-11-17T17:09:18.909Z",
+      "htmlSource": "published",
+      "id": "E15",
+      "brand": "Calendly",
+      "slug": "calendly-new-ai-products-launch",
+      "source_url": "https://reallygoodemails.com/emails/calendly-new-ai-products-launch",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 76804,
+        "tables": 47,
+        "images": 18,
+        "anchors": 27,
+        "has_media_query": false,
+        "source_sha256": "c489895c8732bcb5fe3f380556425d4fbb35c997b3326657cff6142c63ceaaa8"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2516
+      ],
+      "desktop_image": "images/E15.jpg",
+      "mobile_original_dimensions": [
+        981,
+        2516
+      ],
+      "mobile_image": "images/E15-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "影片與交錯功能卡",
+      "section_flow": "品牌 → 發布主標與導言 → 影片縮圖與 CTA → 左右交錯功能 → 收尾入口",
+      "learn": "第一屏介紹整體變化，後續卡片用不同圖文方向避免單調。",
+      "seerq_boundary": "可轉用真實功能展示；影片圖示若無影片連結，不應當成能播放的功能。",
+      "code_file": "html/E15.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 57001,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Don’t wait until you feel it",
+      "categories": [
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Health & Beauty",
+          "slug": "health-and-wellness-medical"
+        },
+        {
+          "name": "Featured Product",
+          "slug": "featured-product"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        }
+      ],
+      "tags": [
+        {
+          "name": "social proof",
+          "slug": "social-proof"
+        },
+        {
+          "name": "wearable",
+          "slug": "wearable"
+        },
+        {
+          "name": "Product Feature",
+          "slug": "product-feature"
+        },
+        {
+          "name": "health tracking",
+          "slug": "health-tracking"
+        },
+        {
+          "name": "Product features",
+          "slug": "product-features"
+        },
+        {
+          "name": "Premium Design",
+          "slug": "premium-design"
+        },
+        {
+          "name": "smart ring",
+          "slug": "smart-ring"
+        },
+        {
+          "name": "health metrics",
+          "slug": "health-metrics"
+        },
+        {
+          "name": "preventive health",
+          "slug": "preventive-health"
+        },
+        {
+          "name": "proactive health",
+          "slug": "proactive-health"
+        }
+      ],
+      "company": {
+        "slug": "oura",
+        "name": "Oura"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/oura-ring-health-metrics-promo.png",
+        "width": 680,
+        "height": 2455
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/oura-ring-health-metrics-promo.png",
+        "width": 375,
+        "height": 1815
+      },
+      "publishedAt": "2026-11-04T19:50:48.059Z",
+      "htmlSource": "published",
+      "id": "E16",
+      "brand": "Oura",
+      "slug": "oura-ring-health-metrics-promo",
+      "source_url": "https://reallygoodemails.com/emails/oura-ring-health-metrics-promo",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 49507,
+        "tables": 33,
+        "images": 8,
+        "anchors": 15,
+        "has_media_query": true,
+        "source_sha256": "524625437c6197bc40ee9c3a87e161788678a4c9e7473387bd877b4044710d67"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2455
+      ],
+      "desktop_image": "images/E16.jpg",
+      "mobile_original_dimensions": [
+        375,
+        1815
+      ],
+      "mobile_image": "images/E16-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "深色攝影與介面",
+      "section_flow": "品牌 → 手持 app 主圖 → 大標與 CTA → 短利益 → 指標／介面卡 → 頁尾",
+      "learn": "人物手部、app 與產品價值在同一個視覺系統，深色沒有只靠空白堆字。",
+      "seerq_boundary": "可學工具感；不移植健康監測、診斷或預警承諾。",
+      "code_file": "html/E16.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 32445,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Apple Watch Hermès",
+      "categories": [
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Fashion",
+          "slug": "fashion"
+        },
+        {
+          "name": "Featured Product",
+          "slug": "featured-product"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        }
+      ],
+      "tags": [
+        {
+          "name": "watch",
+          "slug": "watch"
+        },
+        {
+          "name": "luxury",
+          "slug": "luxury"
+        },
+        {
+          "name": "Editorial",
+          "slug": "editorial"
+        },
+        {
+          "name": "tech",
+          "slug": "tech"
+        },
+        {
+          "name": "high end",
+          "slug": "high-end"
+        },
+        {
+          "name": "smartwatch",
+          "slug": "smartwatch"
+        },
+        {
+          "name": "high-quality",
+          "slug": "high-quality"
+        },
+        {
+          "name": "brand alignment",
+          "slug": "brand-alignment"
+        },
+        {
+          "name": "elegant",
+          "slug": "elegant"
+        },
+        {
+          "name": "aspirational",
+          "slug": "aspirational"
+        }
+      ],
+      "company": {
+        "slug": "hermes",
+        "name": "Hermes"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/hermes-apple-watch-luxury-launch.png",
+        "width": 680,
+        "height": 4072
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/hermes-apple-watch-luxury-launch.png",
+        "width": 375,
+        "height": 3096
+      },
+      "publishedAt": "2026-10-27T19:32:17.011Z",
+      "htmlSource": "published",
+      "id": "E17",
+      "brand": "Hermès",
+      "slug": "hermes-apple-watch-luxury-launch",
+      "source_url": "https://reallygoodemails.com/emails/hermes-apple-watch-luxury-launch",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 76485,
+        "tables": 76,
+        "images": 15,
+        "anchors": 32,
+        "has_media_query": true,
+        "source_sha256": "d6dc68c75abd9ed0876ae4ae51f4db084155f17d994080a0c1db771ba43fc0cb"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        4072
+      ],
+      "desktop_image": "images/E17.jpg",
+      "mobile_original_dimensions": [
+        375,
+        3096
+      ],
+      "mobile_image": "images/E17-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "人物編輯攝影",
+      "section_flow": "品牌 → 主人物攝影 → 短詩式介紹與 CTA → 產品網格 → 第二視覺 → 頁尾",
+      "learn": "先用人物與空間建立品牌，再讓物件與細節逐段接上。",
+      "seerq_boundary": "可借鑑中性人物與產品關係；需要自有或另製素材，不仿造聯名。",
+      "code_file": "html/E17.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 62416,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "JUST LANDED: Disney & Pixar’s Toy Story 5 | Away",
+      "categories": [
+        {
+          "name": "Product Launch",
+          "slug": "product-launch"
+        },
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "Announcement",
+          "slug": "announcement"
+        },
+        {
+          "name": "Featured Product",
+          "slug": "featured-product"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        },
+        {
+          "name": "Travel and Leisure",
+          "slug": "travel-and-leisure"
+        },
+        {
+          "name": "Product Sale",
+          "slug": "product-sale"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Newsletter",
+          "slug": "newsletter"
+        },
+        {
+          "name": "Limited Time",
+          "slug": "limited-time"
+        },
+        {
+          "name": "Limited Edition",
+          "slug": "limited-edition"
+        },
+        {
+          "name": "Luggage",
+          "slug": "luggage"
+        },
+        {
+          "name": "Personalization",
+          "slug": "personalization"
+        },
+        {
+          "name": "colorful design",
+          "slug": "colorful-design"
+        },
+        {
+          "name": "family travel",
+          "slug": "family-travel"
+        },
+        {
+          "name": "toy story 5",
+          "slug": "toy-story-5"
+        }
+      ],
+      "company": {
+        "slug": "away",
+        "name": "AWAY"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/just-landed-disney-pixars-toy-story-5.png",
+        "width": 680,
+        "height": 5582
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/just-landed-disney-pixars-toy-story-5.png",
+        "width": 375,
+        "height": 3789
+      },
+      "publishedAt": "2026-06-30T20:06:42.214Z",
+      "htmlSource": "published",
+      "id": "E18",
+      "brand": "Away",
+      "slug": "just-landed-disney-pixars-toy-story-5",
+      "source_url": "https://reallygoodemails.com/emails/just-landed-disney-pixars-toy-story-5",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 100404,
+        "tables": 75,
+        "images": 20,
+        "anchors": 32,
+        "has_media_query": true,
+        "source_sha256": "a46429edb05c9678c256a88e22d2865c4d0a2ef5293b4389c2aed67f8ed148d4"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        5582
+      ],
+      "desktop_image": "images/E18.jpg",
+      "mobile_original_dimensions": [
+        375,
+        3789
+      ],
+      "mobile_image": "images/E18-mobile.jpg",
+      "category": "產品功能",
+      "visual_style": "角色與產品共構",
+      "section_flow": "雙品牌 → 角色化產品主圖 → 說明與 CTA → 故事場景 → 系列卡 → 收尾",
+      "learn": "角色直接由產品與佈景承擔，後續色塊與場景維持同一敘事。",
+      "seerq_boundary": "適合 Masters 與活動物件互動；不使用原授權角色或假合作。",
+      "code_file": "html/E18.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 88686,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "LAST CHANCE: Sunscreen Smoothie at Erewhon 🏝️",
+      "categories": [
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Last Chance",
+          "slug": "last-chance"
+        },
+        {
+          "name": "summer",
+          "slug": "summer"
+        },
+        {
+          "name": "Sunscreen",
+          "slug": "sunscreen"
+        },
+        {
+          "name": "smoothie",
+          "slug": "smoothie"
+        },
+        {
+          "name": "erewhon",
+          "slug": "erewhon"
+        }
+      ],
+      "company": {
+        "slug": "vacation",
+        "name": "Vacation"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/vacation-sunscreen-smoothie.png",
+        "width": 680,
+        "height": 4318
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/vacation-sunscreen-smoothie.png",
+        "width": 375,
+        "height": 3098
+      },
+      "publishedAt": "2026-07-13T16:46:34.227Z",
+      "htmlSource": "published",
+      "id": "E19",
+      "brand": "Vacation",
+      "slug": "vacation-sunscreen-smoothie",
+      "source_url": "https://reallygoodemails.com/emails/vacation-sunscreen-smoothie",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 112089,
+        "tables": 98,
+        "images": 18,
+        "anchors": 17,
+        "has_media_query": true,
+        "source_sha256": "3e197a4379f01d4d33cff46b4830b304a4ee9f07bfa6a5caf4b4bc601d15fef2"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        4318
+      ],
+      "desktop_image": "images/E19.jpg",
+      "mobile_original_dimensions": [
+        375,
+        3098
+      ],
+      "mobile_image": "images/E19-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "海報感限時活動",
+      "section_flow": "品牌 → 強主張與產品海報 → 截止說明 → 文字故事 → 第二主張 → CTA → 收尾",
+      "learn": "大字、標籤與產品同場，海報視覺貫穿後續段落。",
+      "seerq_boundary": "可參考活動張力；期限與稀缺性必須來自當次確認資料。",
+      "code_file": "html/E19.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 100790,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Hi. We're Perfy! 👋",
+      "categories": [
+        {
+          "name": "Promotional",
+          "slug": "promotional"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Discount",
+          "slug": "discount"
+        },
+        {
+          "name": "Customer Service",
+          "slug": "customer-service"
+        },
+        {
+          "name": "Soda",
+          "slug": "soda"
+        },
+        {
+          "name": "Advertising",
+          "slug": "advertising"
+        },
+        {
+          "name": "Health and wellness",
+          "slug": "health-and-wellness"
+        },
+        {
+          "name": "tasting",
+          "slug": "tasting"
+        }
+      ],
+      "company": {
+        "slug": "perfy",
+        "name": "Perfy"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/hi-we-re-perfy.png",
+        "width": 680,
+        "height": 3374
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/hi-we-re-perfy.png",
+        "width": 375,
+        "height": 2478
+      },
+      "publishedAt": "2026-07-07T19:34:42.143Z",
+      "htmlSource": "published",
+      "id": "E20",
+      "brand": "Perfy",
+      "slug": "hi-we-re-perfy",
+      "source_url": "https://reallygoodemails.com/emails/hi-we-re-perfy",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 25510,
+        "tables": 22,
+        "images": 11,
+        "anchors": 15,
+        "has_media_query": true,
+        "source_sha256": "a8f875dd95538b20242ce09ab864f0c508bc4e237630dca6fa31947feb05d5ce"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        3374
+      ],
+      "desktop_image": "images/E20.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2478
+      ],
+      "mobile_image": "images/E20-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "高彩度品牌介紹",
+      "section_flow": "品牌主張與優惠 CTA → 產品組合 → 品牌故事 → 保證／問答卡 → CTA 與深色收尾",
+      "learn": "暖色漸層、黑色圓角按鈕與產品圖連成一個整體，背景切換有敘事用途。",
+      "seerq_boundary": "可借鑑活潑促銷；不沿用健康利益、保證或優惠碼。",
+      "code_file": "html/E20.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 22243,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Say hello to the new ActionRocket",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "Curated Content",
+          "slug": "curated"
+        },
+        {
+          "name": "Announcement",
+          "slug": "announcement"
+        },
+        {
+          "name": "Newsletter",
+          "slug": "newsletter"
+        }
+      ],
+      "tags": [
+        {
+          "name": "email-marketing",
+          "slug": "email-marketing"
+        },
+        {
+          "name": "Editorial Design",
+          "slug": "editorial-design"
+        },
+        {
+          "name": " Thought Leadership",
+          "slug": "-thought-leadership"
+        },
+        {
+          "name": "CRM",
+          "slug": "crm"
+        }
+      ],
+      "company": {
+        "slug": "actionrocket",
+        "name": "ActionRocket"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/actionrocket-email-new-site.png",
+        "width": 700,
+        "height": 3806
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/actionrocket-email-new-site.png",
+        "width": 375,
+        "height": 5158
+      },
+      "publishedAt": "2026-11-17T23:21:56.931Z",
+      "htmlSource": "published",
+      "id": "E21",
+      "brand": "ActionRocket",
+      "slug": "actionrocket-email-new-site",
+      "source_url": "https://reallygoodemails.com/emails/actionrocket-email-new-site",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 61881,
+        "tables": 48,
+        "images": 16,
+        "anchors": 21,
+        "has_media_query": true,
+        "source_sha256": "33c223e5fe2a2b5afed936af9b9171d760fb7e5c34c1fff620b26400d1694f5a"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        700,
+        3806
+      ],
+      "desktop_image": "images/E21.jpg",
+      "mobile_original_dimensions": [
+        375,
+        5158
+      ],
+      "mobile_image": "images/E21-mobile.jpg",
+      "category": "內容編輯",
+      "visual_style": "黑白分區與圖文卡",
+      "section_flow": "刊物標頭 → 深色信件與 CTA → 淺色內容卡組 → 社群／署名收尾",
+      "learn": "用整段明暗切換區分主消息與延伸內容，內容卡的圖文比例有秩序。",
+      "seerq_boundary": "適合更新與專題；「歡迎回來」只在受眾情境正確時使用。",
+      "code_file": "html/E21.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 48382,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Framer Monthly",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "name": "Product Update / New Feature",
+          "slug": "product-update-new-feature"
+        },
+        {
+          "name": "Newsletter",
+          "slug": "newsletter"
+        }
+      ],
+      "tags": [
+        {
+          "name": "minimalist design",
+          "slug": "minimalist-design"
+        },
+        {
+          "name": "skills",
+          "slug": "skills"
+        },
+        {
+          "name": "saas newsletter",
+          "slug": "saas-newsletter"
+        },
+        {
+          "name": "framer",
+          "slug": "framer"
+        },
+        {
+          "name": "web-design-tool",
+          "slug": "web-design-tool"
+        },
+        {
+          "name": "feature-release",
+          "slug": "feature-release"
+        },
+        {
+          "name": "monthly digest",
+          "slug": "monthly-digest"
+        },
+        {
+          "name": "software update",
+          "slug": "software-update"
+        },
+        {
+          "name": "3d transforms",
+          "slug": "3d-transforms"
+        },
+        {
+          "name": "cms lists",
+          "slug": "cms-lists"
+        }
+      ],
+      "company": {
+        "slug": "framer",
+        "name": "Framer"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/framer-monthly-product-update.png",
+        "width": 680,
+        "height": 1994
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/framer-monthly-product-update.png",
+        "width": 375,
+        "height": 1873
+      },
+      "publishedAt": "2026-10-20T16:29:09.193Z",
+      "htmlSource": "published",
+      "id": "E22",
+      "brand": "Framer",
+      "slug": "framer-monthly-product-update",
+      "source_url": "https://reallygoodemails.com/emails/framer-monthly-product-update",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 64194,
+        "tables": 8,
+        "images": 4,
+        "anchors": 16,
+        "has_media_query": true,
+        "source_sha256": "2a4d0e2077ce883884b289bc4c9ea39c1ea9f1455efccbb1e22f1164c74feed5"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        1994
+      ],
+      "desktop_image": "images/E22.jpg",
+      "mobile_original_dimensions": [
+        375,
+        1873
+      ],
+      "mobile_image": "images/E22-mobile.jpg",
+      "category": "內容編輯",
+      "visual_style": "產品更新長卷",
+      "section_flow": "品牌 → 更新摘要 → 功能大圖與短解說 → 連續功能段 → 收尾",
+      "learn": "視覺以真實功能為主，每段圖的尺度和留白配合資訊重要性。",
+      "seerq_boundary": "可學功能敘事；篇幅較長，不作短優惠信的直接版型。",
+      "code_file": "html/E22.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 52881,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "🌀 Does this make my brain look big?",
+      "categories": [
+        {
+          "name": "Curated Content",
+          "slug": "curated"
+        },
+        {
+          "name": "News",
+          "slug": "news"
+        },
+        {
+          "name": "Newsletter",
+          "slug": "newsletter"
+        }
+      ],
+      "tags": [
+        {
+          "name": "typography",
+          "slug": "typography"
+        },
+        {
+          "name": "Editorial",
+          "slug": "editorial"
+        },
+        {
+          "name": "single column",
+          "slug": "single-column"
+        },
+        {
+          "name": "entertainment news",
+          "slug": "entertainment-news"
+        },
+        {
+          "name": "science news",
+          "slug": "science-news"
+        },
+        {
+          "name": "rounded cards",
+          "slug": "rounded-cards"
+        },
+        {
+          "name": "news digest",
+          "slug": "news-digest"
+        },
+        {
+          "name": "purple accent",
+          "slug": "purple-accent"
+        },
+        {
+          "name": "witty copy",
+          "slug": "witty-copy"
+        },
+        {
+          "name": "internet microdoses",
+          "slug": "internet-microdoses"
+        },
+        {
+          "name": "community question",
+          "slug": "community-question"
+        }
+      ],
+      "company": {
+        "slug": "cosmos",
+        "name": "Cosmos"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/cosmos-internet-microdoses-newsletter.png",
+        "width": 680,
+        "height": 4992
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/cosmos-internet-microdoses-newsletter.png",
+        "width": 375,
+        "height": 6381
+      },
+      "publishedAt": "2026-10-27T19:58:11.680Z",
+      "htmlSource": "published",
+      "id": "E23",
+      "brand": "Cosmos",
+      "slug": "cosmos-internet-microdoses-newsletter",
+      "source_url": "https://reallygoodemails.com/emails/cosmos-internet-microdoses-newsletter",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 106102,
+        "tables": 18,
+        "images": 6,
+        "anchors": 22,
+        "has_media_query": true,
+        "source_sha256": "0de032193621f431694e6dbbbcee9727b98d036de4ff3ba1f620a43554b7b37c"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        4992
+      ],
+      "desktop_image": "images/E23.jpg",
+      "mobile_original_dimensions": [
+        375,
+        6381
+      ],
+      "mobile_image": "images/E23-mobile.jpg",
+      "category": "內容編輯",
+      "visual_style": "策展式密度",
+      "section_flow": "刊物大標與小圖組 → 編輯導言 → 圖文選輯 → 列表／連結 → 收尾",
+      "learn": "以不同圖形裁切和圖組切換打破純文字長卷，密度與間距有節奏。",
+      "seerq_boundary": "適合命理內容專題；不能不加刪減搬成單一轉換目的的促銷信。",
+      "code_file": "html/E23.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 86863,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Life just passing, flash right through me",
+      "categories": [
+        {
+          "name": "Curated Content",
+          "slug": "curated"
+        },
+        {
+          "name": "Digest",
+          "slug": "email-digest"
+        },
+        {
+          "name": "Informational",
+          "slug": "informational"
+        },
+        {
+          "name": "Newsletter",
+          "slug": "newsletter"
+        }
+      ],
+      "tags": [
+        {
+          "name": "News",
+          "slug": "news"
+        },
+        {
+          "name": "Data",
+          "slug": "data"
+        },
+        {
+          "name": "daily digest",
+          "slug": "daily-digest"
+        },
+        {
+          "name": "hand drawn illustration",
+          "slug": "hand-drawn-illustration"
+        },
+        {
+          "name": "state of the world",
+          "slug": "state-of-the-world"
+        },
+        {
+          "name": "terminal style",
+          "slug": "terminal-style"
+        },
+        {
+          "name": "cultural references",
+          "slug": "cultural-references"
+        }
+      ],
+      "company": {
+        "slug": "public-announcement",
+        "name": "Public Announcement"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/public-announcement-daily-digest.png",
+        "width": 680,
+        "height": 2862
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/public-announcement-daily-digest.png",
+        "width": 375,
+        "height": 3382
+      },
+      "publishedAt": "2026-11-17T17:13:04.528Z",
+      "htmlSource": "published",
+      "id": "E24",
+      "brand": "Public Announcement",
+      "slug": "public-announcement-daily-digest",
+      "source_url": "https://reallygoodemails.com/emails/public-announcement-daily-digest",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 62796,
+        "tables": 19,
+        "images": 2,
+        "anchors": 39,
+        "has_media_query": true,
+        "source_sha256": "14e7349471e91c8ff56f754384de2aeaecb50376b83a54b082c084a07b372c04"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2862
+      ],
+      "desktop_image": "images/E24.jpg",
+      "mobile_original_dimensions": [
+        375,
+        3382
+      ],
+      "mobile_image": "images/E24-mobile.jpg",
+      "category": "內容編輯",
+      "visual_style": "手繪主視覺與欄目",
+      "section_flow": "小型刊物標頭 → 大手繪圖 → 多個文字欄目 → 署名／訂閱收尾",
+      "learn": "粗線手繪先建立辨識度，再讓細字欄目承接內容；不靠滿版裝飾符號。",
+      "seerq_boundary": "可學原創插畫與編輯語氣；文量大，僅適合內容型郵件。",
+      "code_file": "html/E24.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 53926,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "How do email design systems even work?",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "Beefree",
+          "slug": "beefree"
+        },
+        {
+          "name": "Educational Content",
+          "slug": "educational-content"
+        },
+        {
+          "name": "Event / Conference / Trade Show",
+          "slug": "event-conference-trade-show"
+        },
+        {
+          "name": "Webinar",
+          "slug": "webinar"
+        }
+      ],
+      "tags": [
+        {
+          "name": "ai tools",
+          "slug": "ai-tools"
+        },
+        {
+          "name": "conversational tone",
+          "slug": "conversational-tone"
+        },
+        {
+          "name": "email design system",
+          "slug": "email-design-system"
+        },
+        {
+          "name": "sticker style",
+          "slug": "sticker-style"
+        },
+        {
+          "name": "brand drift",
+          "slug": "brand-drift"
+        }
+      ],
+      "company": {
+        "slug": "really-good-emails",
+        "name": "Really Good Emails"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/rge-studio-email-design-system-webinar.png",
+        "width": 680,
+        "height": 2012
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/rge-studio-email-design-system-webinar.png",
+        "width": 375,
+        "height": 2340
+      },
+      "publishedAt": "2026-11-12T20:40:14.210Z",
+      "htmlSource": "published",
+      "id": "E25",
+      "brand": "RGE Studio",
+      "slug": "rge-studio-email-design-system-webinar",
+      "source_url": "https://reallygoodemails.com/emails/rge-studio-email-design-system-webinar",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 78943,
+        "tables": 54,
+        "images": 11,
+        "anchors": 28,
+        "has_media_query": true,
+        "source_sha256": "565460f7c34f9d36ad738d3857b19afafd179f050ae0d123923f66ff9e0c6a46"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2012
+      ],
+      "desktop_image": "images/E25.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2340
+      ],
+      "mobile_image": "images/E25-mobile.jpg",
+      "category": "活動社群",
+      "visual_style": "人物拼貼與資訊框",
+      "section_flow": "品牌 → 講者拼貼與活動題 → 時間／CTA → 開場說明 → 內容清單框 → 收尾",
+      "learn": "講者、圖案、標題和時間組成一張完整活動面板，正文再補決策資訊。",
+      "seerq_boundary": "適合已確認的活動或諮詢專題；沒有講者素材就不要捏造身份。",
+      "code_file": "html/E25.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 58892,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "The Creator Day replay is ready",
+      "categories": [
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Event / Conference / Trade Show",
+          "slug": "event-conference-trade-show"
+        },
+        {
+          "name": "Webinar",
+          "slug": "webinar"
+        }
+      ],
+      "tags": [
+        {
+          "name": "dark mode",
+          "slug": "dark-mode"
+        },
+        {
+          "name": "Community Building",
+          "slug": "community-building"
+        },
+        {
+          "name": "creator community",
+          "slug": "creator-community"
+        },
+        {
+          "name": "Creator Economy",
+          "slug": "creator-economy"
+        },
+        {
+          "name": "On-demand Content",
+          "slug": "on-demand-content"
+        },
+        {
+          "name": "pinterest",
+          "slug": "pinterest"
+        },
+        {
+          "name": "on demand video",
+          "slug": "on-demand-video"
+        },
+        {
+          "name": "community onboarding",
+          "slug": "community-onboarding"
+        },
+        {
+          "name": "cinematic hero",
+          "slug": "cinematic-hero"
+        },
+        {
+          "name": "video thumbnail",
+          "slug": "video-thumbnail"
+        },
+        {
+          "name": "post event follow up",
+          "slug": "post-event-follow-up"
+        },
+        {
+          "name": "post event recap",
+          "slug": "post-event-recap"
+        },
+        {
+          "name": "event replay",
+          "slug": "event-replay"
+        },
+        {
+          "name": "no-show recovery",
+          "slug": "no-show-recovery"
+        }
+      ],
+      "company": {
+        "slug": "pinterest",
+        "name": "Pinterest"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/pinterest-creator-day-replay.png",
+        "width": 680,
+        "height": 1388
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/pinterest-creator-day-replay.png",
+        "width": 375,
+        "height": 1429
+      },
+      "publishedAt": "2026-10-22T14:50:33.159Z",
+      "htmlSource": "published",
+      "id": "E26",
+      "brand": "Pinterest",
+      "slug": "pinterest-creator-day-replay",
+      "source_url": "https://reallygoodemails.com/emails/pinterest-creator-day-replay",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 26435,
+        "tables": 16,
+        "images": 3,
+        "anchors": 12,
+        "has_media_query": true,
+        "source_sha256": "a9cf7db6b0c9fe827754fb176cc7120aca59e704c0923db4f8f482494fb00049"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        1388
+      ],
+      "desktop_image": "images/E26.jpg",
+      "mobile_original_dimensions": [
+        375,
+        1429
+      ],
+      "mobile_image": "images/E26-mobile.jpg",
+      "category": "活動社群",
+      "visual_style": "舞台與影片回放",
+      "section_flow": "品牌 → 紅幕活動主標 → 回放說明與 CTA → 影片縮圖 → 社群 CTA → 頁尾",
+      "learn": "舞台幕布建立活動感，主要回放入口與次要社群入口有層級。",
+      "seerq_boundary": "適合真實活動回放；次要 CTA 可依 SeerQ 目的刪除。",
+      "code_file": "html/E26.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 23045,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "We're cooking up something special 👀",
+      "categories": [
+        {
+          "name": "Announcement",
+          "slug": "announcement"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "name": "Event / Conference / Trade Show",
+          "slug": "event-conference-trade-show"
+        },
+        {
+          "name": "Webinar",
+          "slug": "webinar"
+        }
+      ],
+      "tags": [
+        {
+          "name": "dark mode",
+          "slug": "dark-mode"
+        },
+        {
+          "name": "ai tools",
+          "slug": "ai-tools"
+        },
+        {
+          "name": "Competition",
+          "slug": "competition"
+        },
+        {
+          "name": "virtual event",
+          "slug": "virtual-event"
+        },
+        {
+          "name": "conference registration",
+          "slug": "conference-registration"
+        },
+        {
+          "name": "video teaser",
+          "slug": "video-teaser"
+        },
+        {
+          "name": "free registration",
+          "slug": "free-registration"
+        },
+        {
+          "name": "video preview",
+          "slug": "video-preview"
+        },
+        {
+          "name": "app automation",
+          "slug": "app-automation"
+        },
+        {
+          "name": "custom typography",
+          "slug": "custom-typography"
+        },
+        {
+          "name": "gamified finale",
+          "slug": "gamified-finale"
+        },
+        {
+          "name": "pre event push",
+          "slug": "pre-event-push"
+        }
+      ],
+      "company": {
+        "slug": "zapier",
+        "name": "Zapier"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/zapier-zapconnect-build-off.png",
+        "width": 680,
+        "height": 2073
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/zapier-zapconnect-build-off.png",
+        "width": 375,
+        "height": 2242
+      },
+      "publishedAt": "2026-09-08T23:14:47.573Z",
+      "htmlSource": "published",
+      "id": "E27",
+      "brand": "Zapier",
+      "slug": "zapier-zapconnect-build-off",
+      "source_url": "https://reallygoodemails.com/emails/zapier-zapconnect-build-off",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 87316,
+        "tables": 43,
+        "images": 12,
+        "anchors": 17,
+        "has_media_query": true,
+        "source_sha256": "b641bdd5357b833ee1f4bbf3bf1c9af8f89ab14d049fdf687f76f5182006827c"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2073
+      ],
+      "desktop_image": "images/E27.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2242
+      ],
+      "mobile_image": "images/E27-mobile.jpg",
+      "category": "活動社群",
+      "visual_style": "海報式活動邀請",
+      "section_flow": "活動標頭與入口 → 深色日期主標 → 影片縮圖 → 說明／CTA → 內容亮點 → 頁尾",
+      "learn": "淺色外框與深色內容形成舞台，日期、標題、主圖和行動集中。",
+      "seerq_boundary": "適合活動或專題開放；不把整頁都做成一張不可編輯圖片。",
+      "code_file": "html/E27.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 68874,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "🤘Ready to Rock Your Inbox?",
+      "categories": [
+        {
+          "name": "B2B",
+          "slug": "b2b"
+        },
+        {
+          "name": "Giveaway",
+          "slug": "giveaway"
+        },
+        {
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "name": "Event / Conference / Trade Show",
+          "slug": "event-conference-trade-show"
+        },
+        {
+          "name": "Webinar",
+          "slug": "webinar"
+        }
+      ],
+      "tags": [
+        {
+          "name": "dark mode",
+          "slug": "dark-mode"
+        },
+        {
+          "name": "email-marketing",
+          "slug": "email-marketing"
+        },
+        {
+          "name": "virtual conference",
+          "slug": "virtual-conference"
+        },
+        {
+          "name": "customer io",
+          "slug": "customer-io"
+        },
+        {
+          "name": "speaker lineup",
+          "slug": "speaker-lineup"
+        },
+        {
+          "name": "free registration",
+          "slug": "free-registration"
+        },
+        {
+          "name": "bucket hat giveaway",
+          "slug": "bucket-hat-giveaway"
+        },
+        {
+          "name": "monospace font",
+          "slug": "monospace-font"
+        },
+        {
+          "name": "marquee animation",
+          "slug": "marquee-animation"
+        },
+        {
+          "name": "bucket hat",
+          "slug": "bucket-hat"
+        },
+        {
+          "name": "marquee",
+          "slug": "marquee"
+        },
+        {
+          "name": "rock theme",
+          "slug": "rock-theme"
+        }
+      ],
+      "company": {
+        "slug": "customerio",
+        "name": "Customer.io"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/customerio-rock-inbox-webinar.png",
+        "width": 680,
+        "height": 2646
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/customerio-rock-inbox-webinar.png",
+        "width": 375,
+        "height": 3372
+      },
+      "publishedAt": "2026-08-19T01:50:47.590Z",
+      "htmlSource": "published",
+      "id": "E28",
+      "brand": "Customer.io",
+      "slug": "customerio-rock-inbox-webinar",
+      "source_url": "https://reallygoodemails.com/emails/customerio-rock-inbox-webinar",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 34917,
+        "tables": 0,
+        "images": 21,
+        "anchors": 13,
+        "has_media_query": true,
+        "source_sha256": "4bc47845d6353d7ee695f653900cb8641fc5fc5d388b2992c72a2632c73295ac"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        2646
+      ],
+      "desktop_image": "images/E28.jpg",
+      "mobile_original_dimensions": [
+        375,
+        3372
+      ],
+      "mobile_image": "images/E28-mobile.jpg",
+      "category": "活動社群",
+      "visual_style": "音樂海報與人物陣容",
+      "section_flow": "強風格主視覺 → 短導言與 CTA → 講者陣容 → 亮色重點面板 → CTA 與頁尾",
+      "learn": "主題字體、燈光、人物卡與色帶持續同一視覺語言。",
+      "seerq_boundary": "可學風格如何延續到整封；不把搖滾媒材當成 SeerQ 固定風格。",
+      "code_file": "html/E28.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 21747,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Boots on the ground. Paris.",
+      "categories": [
+        {
+          "name": "Curated Content",
+          "slug": "curated"
+        },
+        {
+          "name": "Fashion",
+          "slug": "fashion"
+        },
+        {
+          "name": "GIF",
+          "slug": "gif"
+        },
+        {
+          "name": "Travel and Leisure",
+          "slug": "travel-and-leisure"
+        },
+        {
+          "name": "Newsletter",
+          "slug": "newsletter"
+        }
+      ],
+      "tags": [
+        {
+          "name": "editorial layout",
+          "slug": "editorial-layout"
+        },
+        {
+          "name": "product placement",
+          "slug": "product-placement"
+        },
+        {
+          "name": "pull quotes",
+          "slug": "pull-quotes"
+        },
+        {
+          "name": "lifestyle narrative",
+          "slug": "lifestyle-narrative"
+        },
+        {
+          "name": "paris fashion",
+          "slug": "paris-fashion"
+        },
+        {
+          "name": "swedish english",
+          "slug": "swedish-english"
+        },
+        {
+          "name": "location captions",
+          "slug": "location-captions"
+        }
+      ],
+      "company": {
+        "slug": "rains",
+        "name": "Rains"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/rains-paris-fashion-editorial.png",
+        "width": 680,
+        "height": 6067
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/rains-paris-fashion-editorial.png",
+        "width": 375,
+        "height": 4384
+      },
+      "publishedAt": "2026-11-17T17:22:52.406Z",
+      "htmlSource": "published",
+      "id": "E29",
+      "brand": "Rains",
+      "slug": "rains-paris-fashion-editorial",
+      "source_url": "https://reallygoodemails.com/emails/rains-paris-fashion-editorial",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 147507,
+        "tables": 127,
+        "images": 22,
+        "anchors": 27,
+        "has_media_query": true,
+        "source_sha256": "63929979abbff0161d60ddf2a2032a0d105230a28b02628f54c4f43b051fa7d3"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        6067
+      ],
+      "desktop_image": "images/E29.jpg",
+      "mobile_original_dimensions": [
+        375,
+        4384
+      ],
+      "mobile_image": "images/E29-mobile.jpg",
+      "category": "內容編輯",
+      "visual_style": "街拍編輯長卷",
+      "section_flow": "品牌導覽 → 大字題目 → 主街拍 → 編輯文字 → 連續照片組 → 單品／品牌收尾",
+      "learn": "同一人物與場景多種取景建立敘事，圖片序列不是無關素材堆疊。",
+      "seerq_boundary": "可學人物場景敘事；需要有內容關聯的素材，不因性別中性就刪除人物。",
+      "code_file": "html/E29.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 111769,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    },
+    {
+      "title": "Welcome to our House, come on in",
+      "categories": [
+        {
+          "name": "Home Decor & Gardening",
+          "slug": "home-decor-and-furniture"
+        },
+        {
+          "name": "Welcome",
+          "slug": "welcome"
+        },
+        {
+          "name": "E-commerce",
+          "slug": "ecommerce"
+        },
+        {
+          "name": "Coupon",
+          "slug": "coupon"
+        }
+      ],
+      "tags": [
+        {
+          "name": "Interior Design",
+          "slug": "interior-design"
+        },
+        {
+          "name": "Discount code",
+          "slug": "discount-code"
+        },
+        {
+          "name": "luxury",
+          "slug": "luxury"
+        },
+        {
+          "name": "brand identity",
+          "slug": "brand-identity"
+        },
+        {
+          "name": "editorial layout",
+          "slug": "editorial-layout"
+        },
+        {
+          "name": "wallpaper",
+          "slug": "wallpaper"
+        },
+        {
+          "name": "first purchase",
+          "slug": "first-purchase"
+        },
+        {
+          "name": "free samples",
+          "slug": "free-samples"
+        },
+        {
+          "name": "interior photography",
+          "slug": "interior-photography"
+        },
+        {
+          "name": "british design",
+          "slug": "british-design"
+        }
+      ],
+      "company": {
+        "slug": "house-of-hackney",
+        "name": "House of Hackney"
+      },
+      "desktopScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/house-of-hackney-welcome-coupon.png",
+        "width": 680,
+        "height": 4045
+      },
+      "mobileScreenshot": {
+        "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/house-of-hackney-welcome-coupon.png",
+        "width": 375,
+        "height": 2808
+      },
+      "publishedAt": "2026-09-14T17:23:42.509Z",
+      "htmlSource": "published",
+      "id": "E30",
+      "brand": "House of Hackney",
+      "slug": "house-of-hackney-welcome-coupon",
+      "source_url": "https://reallygoodemails.com/emails/house-of-hackney-welcome-coupon",
+      "html_obtained": true,
+      "stats": {
+        "html_bytes": 77363,
+        "tables": 71,
+        "images": 21,
+        "anchors": 42,
+        "has_media_query": true,
+        "source_sha256": "c7e0cccd846120b542558ab0ea60c52380c8e69452e25ad90ba61e72181e25c7"
+      },
+      "source_platform": "Really Good Emails",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "desktop_original_dimensions": [
+        680,
+        4045
+      ],
+      "desktop_image": "images/E30.jpg",
+      "mobile_original_dimensions": [
+        375,
+        2808
+      ],
+      "mobile_image": "images/E30-mobile.jpg",
+      "category": "優惠促銷",
+      "visual_style": "室內氛圍與品牌世界",
+      "section_flow": "服務提示／品牌導覽 → 室內大圖 → 歡迎與優惠入口 → 探索／選購／到訪卡 → 品牌收尾",
+      "learn": "主圖的深綠與紋樣延伸到後續探索路徑，建立整體世界觀。",
+      "seerq_boundary": "可學品牌與入口整合；不能把原文化圖案直接當作命理符號。",
+      "code_file": "html/E30.html",
+      "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+      "desktop_review": "manual overview inspected",
+      "mobile_review": "platform capture saved; not independently inbox-tested",
+      "html_study_bytes": 60159,
+      "reference_role": "complete_email_layout_reference",
+      "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+    }
+  ]
+}

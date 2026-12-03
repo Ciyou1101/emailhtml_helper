@@ -1,0 +1,97 @@
+{
+  "title": "Meet the new Calendly",
+  "categories": [
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    },
+    {
+      "name": "Product Update / New Feature",
+      "slug": "product-update-new-feature"
+    }
+  ],
+  "tags": [
+    {
+      "name": "feature update",
+      "slug": "feature-update"
+    },
+    {
+      "name": "Calendly",
+      "slug": "calendly"
+    },
+    {
+      "name": "meeting notes",
+      "slug": "meeting-notes"
+    },
+    {
+      "name": "event replay",
+      "slug": "event-replay"
+    },
+    {
+      "name": "ai meeting assistant",
+      "slug": "ai-meeting-assistant"
+    }
+  ],
+  "company": {
+    "slug": "calendly",
+    "name": "Calendly"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/calendly-new-ai-products-launch.png",
+    "width": 680,
+    "height": 2516
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/calendly-new-ai-products-launch.png",
+    "width": 981,
+    "height": 2516
+  },
+  "publishedAt": "2026-11-17T17:09:18.909Z",
+  "htmlSource": "published",
+  "id": "E15",
+  "brand": "Calendly",
+  "slug": "calendly-new-ai-products-launch",
+  "source_url": "https://reallygoodemails.com/emails/calendly-new-ai-products-launch",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 76804,
+    "tables": 47,
+    "images": 18,
+    "anchors": 27,
+    "has_media_query": false,
+    "source_sha256": "c489895c8732bcb5fe3f380556425d4fbb35c997b3326657cff6142c63ceaaa8"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2516
+  ],
+  "desktop_image": "images/E15.jpg",
+  "mobile_original_dimensions": [
+    981,
+    2516
+  ],
+  "mobile_image": "images/E15-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "影片與交錯功能卡",
+  "section_flow": "品牌 → 發布主標與導言 → 影片縮圖與 CTA → 左右交錯功能 → 收尾入口",
+  "learn": "第一屏介紹整體變化，後續卡片用不同圖文方向避免單調。",
+  "seerq_boundary": "可轉用真實功能展示；影片圖示若無影片連結，不應當成能播放的功能。",
+  "code_file": "html/E15.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 57001,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

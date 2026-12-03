@@ -1,18 +1,22 @@
 {
-  "status": "partial_core_recovery_after_environment_disconnect",
-  "planned_bulk_files": 192,
-  "bulk_import_confirmed": false,
-  "environment": "unavailable",
-  "completed_before_disconnect": [
-    "reference/asset object uploads",
-    "local index/path/CTA checks",
-    "5 link configuration tests",
-    "WeasyPrint 320/375/600 static checks"
-  ],
-  "confirmed_in_main_after_this_commit": "Only the explicitly listed core files in this commit; offline source images and research HTML not confirmed in main",
-  "recovery_workspace": "/workspace/scratch/cd997486c0a8/emailhtml_helper",
-  "upload_plan": "/workspace/scratch/cd997486c0a8/github-upload-plan.json",
-  "blob_checkpoint": "/workspace/scratch/cd997486c0a8/github-confirmed-binary-receipts.json",
-  "text_batches": "/workspace/scratch/cd997486c0a8/github-text-batches",
-  "source_archive_library_file_id": "libfile_2a245ca3d8208191a6ecd5d828b6411f"
+  "status": "completed",
+  "updated": "2026-12-03",
+  "bulk_import_confirmed": true,
+  "previous_interruption": "2026-12-01; recovered core files were committed separately",
+  "content": {
+    "reference_cases": 32,
+    "research_html": 30,
+    "desktop_reference_images": 32,
+    "mobile_reference_images": 29,
+    "production_templates": 1,
+    "html_components": 10
+  },
+  "source_archive_library_file_id": "libfile_2a245ca3d8208191a6ecd5d828b6411f",
+  "scope": "existing material migration; not new collection or model training",
+  "pending": [
+    "final birthday URLs",
+    "actual inbox tests",
+    "additional scenario templates",
+    "more visual/reference coverage"
+  ]
 }

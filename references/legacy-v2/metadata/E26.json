@@ -1,0 +1,129 @@
+{
+  "title": "The Creator Day replay is ready",
+  "categories": [
+    {
+      "name": "Video",
+      "slug": "video"
+    },
+    {
+      "name": "Event / Conference / Trade Show",
+      "slug": "event-conference-trade-show"
+    },
+    {
+      "name": "Webinar",
+      "slug": "webinar"
+    }
+  ],
+  "tags": [
+    {
+      "name": "dark mode",
+      "slug": "dark-mode"
+    },
+    {
+      "name": "Community Building",
+      "slug": "community-building"
+    },
+    {
+      "name": "creator community",
+      "slug": "creator-community"
+    },
+    {
+      "name": "Creator Economy",
+      "slug": "creator-economy"
+    },
+    {
+      "name": "On-demand Content",
+      "slug": "on-demand-content"
+    },
+    {
+      "name": "pinterest",
+      "slug": "pinterest"
+    },
+    {
+      "name": "on demand video",
+      "slug": "on-demand-video"
+    },
+    {
+      "name": "community onboarding",
+      "slug": "community-onboarding"
+    },
+    {
+      "name": "cinematic hero",
+      "slug": "cinematic-hero"
+    },
+    {
+      "name": "video thumbnail",
+      "slug": "video-thumbnail"
+    },
+    {
+      "name": "post event follow up",
+      "slug": "post-event-follow-up"
+    },
+    {
+      "name": "post event recap",
+      "slug": "post-event-recap"
+    },
+    {
+      "name": "event replay",
+      "slug": "event-replay"
+    },
+    {
+      "name": "no-show recovery",
+      "slug": "no-show-recovery"
+    }
+  ],
+  "company": {
+    "slug": "pinterest",
+    "name": "Pinterest"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/pinterest-creator-day-replay.png",
+    "width": 680,
+    "height": 1388
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/pinterest-creator-day-replay.png",
+    "width": 375,
+    "height": 1429
+  },
+  "publishedAt": "2026-10-22T14:50:33.159Z",
+  "htmlSource": "published",
+  "id": "E26",
+  "brand": "Pinterest",
+  "slug": "pinterest-creator-day-replay",
+  "source_url": "https://reallygoodemails.com/emails/pinterest-creator-day-replay",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 26435,
+    "tables": 16,
+    "images": 3,
+    "anchors": 12,
+    "has_media_query": true,
+    "source_sha256": "a9cf7db6b0c9fe827754fb176cc7120aca59e704c0923db4f8f482494fb00049"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    1388
+  ],
+  "desktop_image": "images/E26.jpg",
+  "mobile_original_dimensions": [
+    375,
+    1429
+  ],
+  "mobile_image": "images/E26-mobile.jpg",
+  "category": "活動社群",
+  "visual_style": "舞台與影片回放",
+  "section_flow": "品牌 → 紅幕活動主標 → 回放說明與 CTA → 影片縮圖 → 社群 CTA → 頁尾",
+  "learn": "舞台幕布建立活動感，主要回放入口與次要社群入口有層級。",
+  "seerq_boundary": "適合真實活動回放；次要 CTA 可依 SeerQ 目的刪除。",
+  "code_file": "html/E26.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 23045,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

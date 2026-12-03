@@ -1,0 +1,125 @@
+{
+  "title": "JUST LANDED: Disney & Pixar’s Toy Story 5 | Away",
+  "categories": [
+    {
+      "name": "Product Launch",
+      "slug": "product-launch"
+    },
+    {
+      "name": "Promotional",
+      "slug": "promotional"
+    },
+    {
+      "name": "Announcement",
+      "slug": "announcement"
+    },
+    {
+      "name": "Featured Product",
+      "slug": "featured-product"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "E-commerce",
+      "slug": "ecommerce"
+    },
+    {
+      "name": "Travel and Leisure",
+      "slug": "travel-and-leisure"
+    },
+    {
+      "name": "Product Sale",
+      "slug": "product-sale"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Newsletter",
+      "slug": "newsletter"
+    },
+    {
+      "name": "Limited Time",
+      "slug": "limited-time"
+    },
+    {
+      "name": "Limited Edition",
+      "slug": "limited-edition"
+    },
+    {
+      "name": "Luggage",
+      "slug": "luggage"
+    },
+    {
+      "name": "Personalization",
+      "slug": "personalization"
+    },
+    {
+      "name": "colorful design",
+      "slug": "colorful-design"
+    },
+    {
+      "name": "family travel",
+      "slug": "family-travel"
+    },
+    {
+      "name": "toy story 5",
+      "slug": "toy-story-5"
+    }
+  ],
+  "company": {
+    "slug": "away",
+    "name": "AWAY"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/just-landed-disney-pixars-toy-story-5.png",
+    "width": 680,
+    "height": 5582
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/just-landed-disney-pixars-toy-story-5.png",
+    "width": 375,
+    "height": 3789
+  },
+  "publishedAt": "2026-06-30T20:06:42.214Z",
+  "htmlSource": "published",
+  "id": "E18",
+  "brand": "Away",
+  "slug": "just-landed-disney-pixars-toy-story-5",
+  "source_url": "https://reallygoodemails.com/emails/just-landed-disney-pixars-toy-story-5",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 100404,
+    "tables": 75,
+    "images": 20,
+    "anchors": 32,
+    "has_media_query": true,
+    "source_sha256": "a46429edb05c9678c256a88e22d2865c4d0a2ef5293b4389c2aed67f8ed148d4"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    5582
+  ],
+  "desktop_image": "images/E18.jpg",
+  "mobile_original_dimensions": [
+    375,
+    3789
+  ],
+  "mobile_image": "images/E18-mobile.jpg",
+  "category": "產品功能",
+  "visual_style": "角色與產品共構",
+  "section_flow": "雙品牌 → 角色化產品主圖 → 說明與 CTA → 故事場景 → 系列卡 → 收尾",
+  "learn": "角色直接由產品與佈景承擔，後續色塊與場景維持同一敘事。",
+  "seerq_boundary": "適合 Masters 與活動物件互動；不使用原授權角色或假合作。",
+  "code_file": "html/E18.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 88686,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

@@ -1,0 +1,129 @@
+{
+  "title": "✌️ Welcome to Womp!",
+  "categories": [
+    {
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
+      "name": "GIF",
+      "slug": "gif"
+    },
+    {
+      "name": "Onboarding",
+      "slug": "onboarding"
+    },
+    {
+      "name": "Welcome",
+      "slug": "welcome"
+    },
+    {
+      "name": "SaaS",
+      "slug": "saas"
+    }
+  ],
+  "tags": [
+    {
+      "name": "gifs",
+      "slug": "gifs"
+    },
+    {
+      "name": "product tour",
+      "slug": "product-tour"
+    },
+    {
+      "name": "3d printing",
+      "slug": "3d-printing"
+    },
+    {
+      "name": "art and design",
+      "slug": "art-and-design"
+    },
+    {
+      "name": "3d modeling",
+      "slug": "3d-modeling"
+    },
+    {
+      "name": "purple cta",
+      "slug": "purple-cta"
+    },
+    {
+      "name": "3d illustration",
+      "slug": "3d-illustration"
+    },
+    {
+      "name": "quick start guides",
+      "slug": "quick-start-guides"
+    },
+    {
+      "name": "enterprise plan",
+      "slug": "enterprise-plan"
+    },
+    {
+      "name": "ai workflows",
+      "slug": "ai-workflows"
+    },
+    {
+      "name": "ai workflow",
+      "slug": "ai-workflow"
+    },
+    {
+      "name": "3d creation",
+      "slug": "3d-creation"
+    }
+  ],
+  "company": {
+    "slug": "womp",
+    "name": "Womp"
+  },
+  "desktopScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/womp-welcome-onboarding.png",
+    "width": 680,
+    "height": 2130
+  },
+  "mobileScreenshot": {
+    "url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/womp-welcome-onboarding.png",
+    "width": 375,
+    "height": 2287
+  },
+  "publishedAt": "2026-08-18T19:07:47.778Z",
+  "htmlSource": "published",
+  "id": "E11",
+  "brand": "Womp",
+  "slug": "womp-welcome-onboarding",
+  "source_url": "https://reallygoodemails.com/emails/womp-welcome-onboarding",
+  "html_obtained": true,
+  "stats": {
+    "html_bytes": 108840,
+    "tables": 45,
+    "images": 14,
+    "anchors": 12,
+    "has_media_query": true,
+    "source_sha256": "cc30634ee0e5814caa9d581ed529b20a761c8caad7e8d6556340f8c02d89af6c"
+  },
+  "source_platform": "Really Good Emails",
+  "reference_status": "available_reference",
+  "preference_status": "unrated",
+  "desktop_original_dimensions": [
+    680,
+    2130
+  ],
+  "desktop_image": "images/E11.jpg",
+  "mobile_original_dimensions": [
+    375,
+    2287
+  ],
+  "mobile_image": "images/E11-mobile.jpg",
+  "category": "歡迎啟用",
+  "visual_style": "三段功能圖文",
+  "section_flow": "歡迎短文 → 功能一圖文卡 → 功能二卡 → 功能三卡 → 頁尾",
+  "learn": "每張圖都對應一個功能，配合不同操作入口，而非純裝飾輪播。",
+  "seerq_boundary": "適合多功能介紹；只使用真實存在的功能與畫面。",
+  "code_file": "html/E11.html",
+  "code_status": "研究版：保留結構與樣式，匿名化文字，移除外連、主動內容、註解及可辨識追蹤圖；不是逐字原碼或發送稿",
+  "desktop_review": "manual overview inspected",
+  "mobile_review": "platform capture saved; not independently inbox-tested",
+  "html_study_bytes": 93257,
+  "reference_role": "complete_email_layout_reference",
+  "rights": "作品圖與原信歸原品牌／作者；用於參考分析，不代表可直接投放。"
+}

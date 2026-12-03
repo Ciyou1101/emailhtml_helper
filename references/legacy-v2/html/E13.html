@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-Hant" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+  <head>
+    <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="x-apple-disable-message-reformatting">
+ <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
+ <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>E13 Spotify｜HTML 結構研究版</title>
+ <style>
+      /* What it does: Tells the email client that both light and dark styles are provided. A duplicate of meta color-scheme meta tag above. */
+      :root {
+        color-scheme: light dark;
+        supported-color-schemes: light dark;
+      }
+      /* What it does: Remove spaces around the email design added by some email clients. */
+      /* Beware: It can remove the padding / margin and add a background color to the compose a reply window. */
+      html,
+      body {
+        margin: 0 auto !important;
+        padding: 0 !important;
+        height: 100% !important;
+        width: 100% !important;
+      }
+      /* What it does: Stops email clients resizing small text. */
+      * {
+        -ms-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
+      /* What it does: Centers email on Android 4.4 */
+      div[style*="margin: 16px 0"] {
+        margin: 0 !important;
+      }
+      /* What it does: forces Samsung Android mail clients to use the entire viewport */
+      #MessageViewBody,
+      #MessageWebViewDiv {
+        width: 100% !important;
+      }
+      /* What it does: Stops Outlook from adding extra spacing to tables. */
+      table,
+      td {
+        mso-table-lspace: 0pt !important;
+        mso-table-rspace: 0pt !important;
+      }
+      /* What it does: Fixes webkit padding issue. */
+      table {
+        border-spacing: 0 !important;
+        border-collapse: collapse !important;
+        table-layout: fixed !important;
+        margin: 0 auto !important;
+      }
+      /* What it does: Uses a better rendering method when resizing images in IE. */
+      img {
+        -ms-interpolation-mode: bicubic;
+      }
+      /* What it does: Prevents Windows 10 Mail from underlining links despite inline CSS. Styles for underlined links should be inline. */
+      a {
+        text-decoration: none;
+      }
+      /* What it does: A work-around for email clients meddling in triggered links. */
+      a[x-apple-data-detectors],
+      /* iOS */
+      .unstyle-auto-detected-links a,
+      .aBn {
+        border-bottom: 0 !important;
+        cursor: default !important;
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+      /* What it does: Prevents Gmail from changing the text color in conversation threads. */
+      .im {
+        color: inherit !important;
+      }
+      /* What it does: Prevents Gmail from displaying a download button on large, non-linked images. */
+      .a6S {
+        display: none !important;
+        opacity: 0.01 !important;
+      }
+      /* If the above doesn't work, add a .g-img class to any image in question. */
+      img.g-img+div {
+        display: none !important;
+      }
+      /* What it does: Removes right gutter in Gmail iOS app: https://github.com/TedGoas/Cerberus/issues/89  */
+      /* Create one of these media queries for each additional viewport size you'd like to fix */
+      /* iPhone 4, 4S, 5, 5S, 5C, and 5SE */
+      @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+        u~div .email-container {
+          min-width: 320px !important;
+        }
+      }
+      /* iPhone 6, 6S, 7, 8, and X */
+      @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+        u~div .email-container {
+          min-width: 375px !important;
+        }
+      }
+      /* iPhone 6+, 7+, and 8+ */
+      @media only screen and (min-device-width: 414px) {
+        u~div .email-container {
+          min-width: 414px !important;
+        }
+      }
+      @media only screen and (max-width: 600px) {
+        .button-a-primary2 {
+          font-size: 16px !important;
+          letter-spacing: 0.8px !important;
+          text-align: left !important;
+        }
+      }
+      /* CTA 2.1 */
+      @media only screen and (max-width: 600px) {
+        .button-a-primary2.1 {
+          font-size: 14px !important;
+          letter-spacing: 0.6px !important;
+          text-align: left !important;
+        }
+      }
+      /* footer */
+      @media only screen and (max-width: 480px) {
+        .Logo_main {
+          width: 118px !important;
+        }
+        .Main {
+          width: 180px !important;
+        }
+        .Follow_us {
+          font-size: 12px !important;
+          line-height: 16px !important;
+          font-weight: 600 !important;
+        }
+        .Insta {
+          height: 16px !important;
+          width: 16px !important;
+          padding: 0 0 2px 2px !important;
+        }
+        .LinkedIN {
+          height: 16px !important;
+          width: 16px !important;
+          padding: 0 0px 2px 2px !important;
+        }
+      }
+    </style>
+
+    <style>
+      @font-face {
+        font-family: 'Spotify Mix';
+        font-display: swap;
+        unicode-range: U+0020-007E, U+00A0-00AC, U+00AE-0137, U+0139-0148, U+014A-017E,
+          U+018F, U+01A0-01A1, U+01AF-01B0, U+01CD-01D4, U+01E6-01E7, U+01F4-01F5,
+          U+01FA-01FF, U+0218-021B, U+0226-0227, U+0232-0233, U+0237, U+0259, U+02BC,
+          U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-030C, U+0312, U+031B, U+0323,
+          U+0326-0328, U+0335-0338, U+0E3F, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25,
+          U+1E36-1E37, U+1E44-1E45, U+1E56-1E57, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85,
+          U+1E8A-1E8D, U+1E92-1E93, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2009-200A,
+          U+2010-2011, U+2013-2015, U+2018-201A, U+201C-201E, U+2020-2022, U+2026,
+          U+2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089,
+          U+20A6, U+20A9-20AA, U+20AC, U+20B4, U+20B8-20BA, U+20BD, U+20BF, U+2113,
+          U+2116-2117, U+2122, U+2126, U+2160-2169, U+216C-216F, U+2190-2193,
+          U+2196-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E,
+          U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02, U+FFFF;
+        src:
+          url('https://encore.scdn.co/fonts/SpotifyMixUI-Regular-cc3b1de388efa4cbca6c75cebc24585e.woff2') format('woff2'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUI-Regular-b342a41ec78025c361c018e5d355ab21.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Spotify Mix 700';
+        font-weight: 700;
+        font-display: swap;
+        unicode-range: U+0020-007E, U+00A0-00AC, U+00AE-0137, U+0139-0148, U+014A-017E,
+          U+018F, U+01A0-01A1, U+01AF-01B0, U+01CD-01D4, U+01E6-01E7, U+01F4-01F5,
+          U+01FA-01FF, U+0218-021B, U+0226-0227, U+0232-0233, U+0237, U+0259, U+02BC,
+          U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-030C, U+0312, U+031B, U+0323,
+          U+0326-0328, U+0335-0338, U+0E3F, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25,
+          U+1E36-1E37, U+1E44-1E45, U+1E56-1E57, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85,
+          U+1E8A-1E8D, U+1E92-1E93, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2009-200A,
+          U+2010-2011, U+2013-2015, U+2018-201A, U+201C-201E, U+2020-2022, U+2026,
+          U+2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089,
+          U+20A6, U+20A9-20AA, U+20AC, U+20B4, U+20B8-20BA, U+20BD, U+20BF, U+2113,
+          U+2116-2117, U+2122, U+2126, U+2160-2169, U+216C-216F, U+2190-2193,
+          U+2196-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E,
+          U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02, U+FFFF;
+        src:
+          url('https://encore.scdn.co/fonts/SpotifyMixUI-Bold-4264b799009b1db5c491778b1bc8e5b7.woff2') format('woff2'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUI-Bold-05392dabcaa9fab302f9ddc047b15752.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Spotify Mix 900';
+        font-weight: 900;
+        font-display: swap;
+        unicode-range: U+0020-007E, U+00A0-00AC, U+00AE-0137, U+0139-0148, U+014A-017E,
+          U+018F, U+01A0-01A1, U+01AF-01B0, U+01CD-01D4, U+01E6-01E7, U+01F4-01F5,
+          U+01FA-01FF, U+0218-021B, U+0226-0227, U+0232-0233, U+0237, U+0259, U+02BC,
+          U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-030C, U+0312, U+031B, U+0323,
+          U+0326-0328, U+0335-0338, U+0E3F, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25,
+          U+1E36-1E37, U+1E44-1E45, U+1E56-1E57, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85,
+          U+1E8A-1E8D, U+1E92-1E93, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2009-200A,
+          U+2010-2011, U+2013-2015, U+2018-201A, U+201C-201E, U+2020-2022, U+2026,
+          U+2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089,
+          U+20A6, U+20A9-20AA, U+20AC, U+20B4, U+20B8-20BA, U+20BD, U+20BF, U+2113,
+          U+2116-2117, U+2122, U+2126, U+2160-2169, U+216C-216F, U+2190-2193,
+          U+2196-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E,
+          U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02, U+FFFF;
+        src:
+          url('https://encore.scdn.co/fonts/SpotifyMixUI-Bold-4264b799009b1db5c491778b1bc8e5b7.woff2') format('woff2'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUI-Bold-05392dabcaa9fab302f9ddc047b15752.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Spotify Mix Wide';
+        font-stretch: ultra-expanded;
+        font-weight: 900;
+        font-display: swap;
+        unicode-range: U+0020-007E, U+00A0-00AC, U+00AE-0137, U+0139-0148, U+014A-017E,
+          U+018F, U+01A0-01A1, U+01AF-01B0, U+01CD-01D4, U+01E6-01E7, U+01F4-01F5,
+          U+01FA-01FF, U+0218-021B, U+0226-0227, U+0232-0233, U+0237, U+0259, U+02BC,
+          U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-030C, U+0312, U+031B, U+0323,
+          U+0326-0328, U+0335-0338, U+0E3F, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25,
+          U+1E36-1E37, U+1E44-1E45, U+1E56-1E57, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85,
+          U+1E8A-1E8D, U+1E92-1E93, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2009-200A,
+          U+2010-2011, U+2013-2015, U+2018-201A, U+201C-201E, U+2020-2022, U+2026,
+          U+2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089,
+          U+20A6, U+20A9-20AA, U+20AC, U+20B4, U+20B8-20BA, U+20BD, U+20BF, U+2113,
+          U+2116-2117, U+2122, U+2126, U+2160-2169, U+216C-216F, U+2190-2193,
+          U+2196-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E,
+          U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02, U+FFFF;
+        src:
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitleVariable-8769ccfde3379b7ebcadd9529b49d0cc.woff2') format('woff2 supports variations'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitleVariable-8769ccfde3379b7ebcadd9529b49d0cc.woff2') format('woff2-variations'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-ba6c73cd7f82c81e49cf2204017803ed.woff2') format('woff2'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-dd06104c9de7463b60455a65171cab06.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Spotify Mix Narrow 500';
+        font-stretch: ultra-condensed;
+        font-weight: 500;
+        font-display: swap;
+        unicode-range: U+0020-007E, U+00A0-00AC, U+00AE-0137, U+0139-0148, U+014A-017E,
+          U+018F, U+01A0-01A1, U+01AF-01B0, U+01CD-01D4, U+01E6-01E7, U+01F4-01F5,
+          U+01FA-01FF, U+0218-021B, U+0226-0227, U+0232-0233, U+0237, U+0259, U+02BC,
+          U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-030C, U+0312, U+031B, U+0323,
+          U+0326-0328, U+0335-0338, U+0E3F, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25,
+          U+1E36-1E37, U+1E44-1E45, U+1E56-1E57, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85,
+          U+1E8A-1E8D, U+1E92-1E93, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2009-200A,
+          U+2010-2011, U+2013-2015, U+2018-201A, U+201C-201E, U+2020-2022, U+2026,
+          U+2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089,
+          U+20A6, U+20A9-20AA, U+20AC, U+20B4, U+20B8-20BA, U+20BD, U+20BF, U+2113,
+          U+2116-2117, U+2122, U+2126, U+2160-2169, U+216C-216F, U+2190-2193,
+          U+2196-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E,
+          U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02, U+FFFF;
+        src:
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitleVariable-8769ccfde3379b7ebcadd9529b49d0cc.woff2') format('woff2 supports variations'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitleVariable-8769ccfde3379b7ebcadd9529b49d0cc.woff2') format('woff2-variations'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-ba6c73cd7f82c81e49cf2204017803ed.woff2') format('woff2'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-dd06104c9de7463b60455a65171cab06.woff') format('woff');
+      }
+      @font-face {
+        font-family: 'Spotify Mix Narrow';
+        font-stretch: ultra-condensed;
+        font-weight: 900;
+        font-display: swap;
+        unicode-range: U+0020-007E, U+00A0-00AC, U+00AE-0137, U+0139-0148, U+014A-017E,
+          U+018F, U+01A0-01A1, U+01AF-01B0, U+01CD-01D4, U+01E6-01E7, U+01F4-01F5,
+          U+01FA-01FF, U+0218-021B, U+0226-0227, U+0232-0233, U+0237, U+0259, U+02BC,
+          U+02C6-02C7, U+02D8-02DD, U+0300-0304, U+0306-030C, U+0312, U+031B, U+0323,
+          U+0326-0328, U+0335-0338, U+0E3F, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25,
+          U+1E36-1E37, U+1E44-1E45, U+1E56-1E57, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85,
+          U+1E8A-1E8D, U+1E92-1E93, U+1E9E, U+1EA0-1EF9, U+2002-2003, U+2009-200A,
+          U+2010-2011, U+2013-2015, U+2018-201A, U+201C-201E, U+2020-2022, U+2026,
+          U+2030, U+2032-2033, U+2039-203A, U+2044, U+2070, U+2074-2079, U+2080-2089,
+          U+20A6, U+20A9-20AA, U+20AC, U+20B4, U+20B8-20BA, U+20BD, U+20BF, U+2113,
+          U+2116-2117, U+2122, U+2126, U+2160-2169, U+216C-216F, U+2190-2193,
+          U+2196-2199, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E,
+          U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02, U+FFFF;
+        src:
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitleVariable-8769ccfde3379b7ebcadd9529b49d0cc.woff2') format('woff2 supports variations'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitleVariable-8769ccfde3379b7ebcadd9529b49d0cc.woff2') format('woff2-variations'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-ba6c73cd7f82c81e49cf2204017803ed.woff2') format('woff2'),
+          url('https://encore.scdn.co/fonts/SpotifyMixUITitle-Extrabold-dd06104c9de7463b60455a65171cab06.woff') format('woff');
+      }
+      b {
+        font-family: 'Spotify Mix 700', Helvetica, arial, sans-serif;
+        font-weight: 700;
+      }
+    </style>
+
+    <style>
+      /* Media Queries */
+      @media screen and (max-width: 480px) {
+        /* What it does: Forces table cells into full-width rows. */
+        .stack-column,
+        .stack-column-center {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          direction: ltr !important;
+        }
+        /* And center justify these ones. */
+        .stack-column-center {
+          text-align: center !important;
+        }
+        .two-column-stack-padding {
+          padding: 10px 23px !important;
+        }
+        .full-width {
+          width: 100% !important;
+          max-width: 100% !important;
+        }
+        /* What it does: Generic utility class for centering. Useful for images, buttons, and nested tables. */
+        .center-on-narrow {
+          text-align: center !important;
+          display: block !important;
+          margin-left: auto !important;
+          margin-right: auto !important;
+          float: none !important;
+        }
+        table.center-on-narrow {
+          display: inline-block !important;
+        }
+      }
+      /* Dark Mode Styles : BEGIN */
+      @media (prefers-color-scheme: dark) {
+        .email-bg {
+          background: #4C1141 !important;
+        }
+        .darkmode-bg {
+          background: #4C1141 !important;
+        }
+        h1,
+        h2,
+        h3,
+        .darkmode-p p,
+        li,
+        .darkmode-text,
+        .email-container a:not([class]) {
+          color: #F46EBE !important;
+        }
+        /*
+            td.button-td-primary,
+            td.button-td-primary a {
+                background: #F46EBE !important;
+                border-color: #F46EBE !important;
+                color: #4C1141!important;
+            }
+            td.button-td-primary:hover,
+            td.button-td-primary a:hover {
+                background: #cccccc !important;
+                border-color: #cccccc !important;
+            }*/
+        .footer td {
+          color: #aaaaaa !important;
+        }
+        .darkmode-fullbleed-bg {
+          background-color: #0F3016 !important;
+        }
+      }
+      /* Dark Mode Styles : END */
+    </style>
+
+    <style>
+      /* CTA left text */
+      @media only screen and (max-width: 600px) {
+        .text-a-primary {
+          text-align: center !important;
+        }
+      }
+    </style>
+
+    </head>
+
+  <body width="100%" style="margin: 0; padding: 0 !important; mso-line-height-rule: exactly;" class="email-bg">
+
+    <div style="font-size:0px;line-height:1px;mso-line-height-rule:exactly;display:none;max-width:0px;max-height:0px;opacity:0;overflow:hidden;mso-hide:all;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+
+    <div style="display: none; font-size: 1px; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-family: sans-serif;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</div>
+
+    <center role="article" aria-roledescription="email" lang="en" style="width: 100%;" class="email-bg">
+
+      <div style="max-width: 600px; margin: 0 auto;" class="email-container">
+
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: auto;">
+
+          <tr>
+            <td align="center">
+              <table cellpadding="0" cellspacing="0" align="center" bgcolor="#4C1141" width="100%" style="width:100%">
+                <tr>
+                  <td style="padding: 23px 23px; text-align: center">
+                    <a href="#reference-only" title=""><img src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/25a3efa6-60cc-45bd-a951-1766cbe3cc54.png" width="255" height="55" alt="參考圖片" border="0" style="height: auto; background: #4C1141; font-family: sans-serif; font-size: 15px; color: #F46EBE;"></a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+            <tr>
+              <td width="100%" align="center" style="max-width: 600px; background-color:#4C1141; color: #F46EBE; padding: 23px; font-family:'Spotify Mix Narrow', Helvetica, Arial, sans-serif; font-size:70px; font-weight: 1000; font-style:normal; line-height:100%; text-transform:  uppercase; letter-spacing: normal;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</td>
+            </tr>
+          </table>
+
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #4C1141">
+            <tr>
+              <td width="100%" align="Center" style="max-width: 270px; background-color:#4C1141; color: #FFF; padding: 23px 5px 0px 23px; font-family:'Spotify Mix Narrow', Helvetica, Arial, sans-serif; font-size:200px; font-weight:700; background-color: Center;">
+                <p style="margin: 0;">示例文字</p>
+              </td>
+            </tr><tr>
+              <td align="Center" style="background-color:#4C1141; color: #FFF; padding: 0px 23px 23px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 30px; font-weight:400; line-height:105%; text-align: Center;letter-spacing: -.22px;">
+                <p style="margin: 0;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<sup>示例文字</sup></p>
+              </td>
+            </tr>
+          </table>
+
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #4C1141" bgcolor="#4C1141">
+            <tr>
+              <td style="background-color:#4C1141; color: #FFF; padding: 23px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:22px; font-weight:400; line-height:31px; text-align: Center;letter-spacing: -.22px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br><br>示例文字<a href="#reference-only" style="color: #FFF; text-decoration:underline;">示例行動入口</a>示例文字</td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0;background-color:#4C1141;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                  <tr>
+                    <td style="padding: 20px 20px 20px;">
+
+                      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: auto;">
+                        <tr>
+                          <td class="button-td button-td-primary" style="border-radius: 60px; background: #F46EBE;">
+                            <a class="button-a button-a-primary" href="#reference-only" style="background: #F46EBE; border: 1px solid #F46EBE; font-family: 'Spotify Mix 700', Helvetica, Arial, sans-serif; font-size: 24px; text-decoration: none; padding: 12px 28px; color: #4C1141; font-weight: 700; display: block; border-radius: 60px; text-transform: uppercase; letter-spacing: 2px">示例行動入口</a>
+                          </td>
+                        </tr>
+                      </table>
+
+                      </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+            <tr>
+              <td valign="center">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+                  <tr>
+                    <td align="center" valign="middle" style="background-color: #4C1141; padding: 23px;">
+
+                      <a href="#reference-only" title="Hero_Img">
+                        <img src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/84aba97f-7d6b-42d9-a264-e6cc7954780d.gif" width="554" border="0" alt="參考圖片" style="display: block; max-width: 100%; height: auto;">
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+            <tr>
+              <td width="100%" align="center" style="max-width: 600px; background-color:#4C1141; color: #F46EBE; padding: 23px; font-family:'Spotify Mix Narrow', Helvetica, Arial, sans-serif; font-size:70px; font-weight: 1000; font-style:normal; line-height:100%; text-transform:  uppercase; letter-spacing: normal;">示例文字<br>示例文字</td>
+            </tr>
+          </table>
+
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #4C1141" bgcolor="#4C1141">
+            <tr>
+              <td style="background-color:#4C1141; color: #FFF; padding: 23px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:22px; font-weight:400; line-height:31px; text-align: Center;letter-spacing: -.22px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<a href="#reference-only" style="color: #FFF; text-decoration:underline;">示例行動入口</a>示例文字</td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0;background-color:#4C1141;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                  <tr>
+                    <td style="padding: 20px 20px 20px;">
+
+                      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: auto;">
+                        <tr>
+                          <td class="button-td button-td-primary" style="border-radius: 60px; background: #F46EBE;">
+                            <a class="button-a button-a-primary" href="#reference-only" style="background: #F46EBE; border: 1px solid #F46EBE; font-family: 'Spotify Mix 700', Helvetica, Arial, sans-serif; font-size: 24px; text-decoration: none; padding: 12px 28px; color: #4C1141; font-weight: 700; display: block; border-radius: 60px; text-transform: uppercase; letter-spacing: 2px">示例行動入口</a>
+                          </td>
+                        </tr>
+                      </table>
+
+                      </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+            <tr>
+              <td width="100%" align="center" style="max-width: 600px; background-color:#4C1141; color: #F46EBE; padding: 23px; font-family:'Spotify Mix Narrow', Helvetica, Arial, sans-serif; font-size:70px; font-weight: 1000; font-style:normal; line-height:100%; text-transform:  uppercase; letter-spacing: normal;">示例文字</td>
+            </tr>
+          </table>
+
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #4C1141" bgcolor="#4C1141">
+            <tr>
+              <td style="background-color:#4C1141; color: #FFF; padding: 23px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size:22px; font-weight:400; line-height:31px; text-align: Center;letter-spacing: -.22px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px; background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0; padding: 23px 0px; background-color:#4C1141;">
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:50px; max-width:86px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 7px 10px 0px 14px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px; text-align: left;">
+                          <tr>
+                            <td style="font-family: 'Spotify Mix Narrow 500', Helvetica, Arial, sans-serif; font-size: 64px; font-style: italic; font-weight: 500; color: #F46EBE">示例文字</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:200px; max-width:490px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 0px 23px 0px 23px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px;text-align: left;">
+                          <td width="100%" align="left" style="max-width: 484px; background-color:#4C1141; padding: 0px 5px 0px 0px;  font-family:'Spotify Mix 700', Helvetica, Arial, sans-serif; font-size:24px; font-weight:700; line-height:110%; color: #F46EBE">
+                            <p margin="0">示例文字</p>
+                          </td>
+                          <tr>
+                            <td width="100%" align="left" style="max-width: 270px; background-color:#4C1141; color: #FFFFFF; padding: 0px 5px 0px 0px; font-family:'Spotify Mix', Helvetica, Arial, sans-serif; font-size:20px; font-weight:400; line-height:140%;"><a href="#reference-only" style="color: #FFFFFF; text-decoration:underline;">示例行動入口</a>示例文字</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px; background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0; padding: 23px 0px; background-color:#4C1141;">
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:50px; max-width:86px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 7px 10px 0px 14px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px; text-align: left;">
+                          <tr>
+                            <td style="font-family: 'Spotify Mix Narrow 500', Helvetica, Arial, sans-serif; font-size: 64px; font-style: italic; font-weight: 500; color: #F46EBE">示例文字</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:200px; max-width:490px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 0px 23px 0px 23px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px;text-align: left;">
+                          <td width="100%" align="left" style="max-width: 484px; background-color:#4C1141; padding: 0px 5px 0px 0px;  font-family:'Spotify Mix 700', Helvetica, Arial, sans-serif; font-size:24px; font-weight:700; line-height:110%; color: #F46EBE">
+                            <p margin="0">示例文字</p>
+                          </td>
+                          <tr>
+                            <td width="100%" align="left" style="max-width: 270px; background-color:#4C1141; color: #FFFFFF; padding: 0px 5px 0px 0px; font-family:'Spotify Mix', Helvetica, Arial, sans-serif; font-size:20px; font-weight:400; line-height:140%;"><a href="#reference-only" style="color: #FFFFFF; text-decoration:underline;">示例行動入口</a>示例文字</td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+            <tr>
+              <td width="100%" align="center" style="max-width: 600px; background-color:#4C1141; color: #F46EBE; padding: 23px; font-family:'Spotify Mix Narrow', Helvetica, Arial, sans-serif; font-size:70px; font-weight: 1000; font-style:normal; line-height:100%; text-transform:  uppercase; letter-spacing: normal;">示例文字</td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px; background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0; padding: 23px 0px; background-color:#4C1141;">
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:50px; max-width:86px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 0px 10px 0px 23px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px; text-align: left;">
+                          <tr>
+                            <td>
+                              <img src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/aa6b2d43-7a2a-45e0-852d-02de68ef6ca7.png" width="86" height="43" border="0" alt="參考圖片" style="width: 100%; max-width: 86px; height: auto; background: #4C1141; font-family: sans-serif; font-size: 15px; color:#FFFFFF;" class="center-on-narrow">
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:200px; max-width:490px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 0px 23px 0px 23px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px;text-align: left;">
+                          <tr>
+                            <td width="100%" align="left" style="max-width: 270px; background-color:#4C1141; color: #FFFFFF; padding: 0px 5px 0px 0px; font-family:'Spotify Mix', Helvetica, Arial, sans-serif; font-size:22px; font-weight:400; line-height:140%;"><a href="#reference-only" style="color:#FFFFFF; text-decoration:underline;color: inherit;">示例行動入口</a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px; background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0; padding: 23px 0px; background-color:#4C1141;">
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:50px; max-width:86px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 0px 10px 0px 25px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px; text-align: left;">
+                          <tr>
+                            <td>
+                              <img src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/49ee1cda-7400-453d-9e9a-207282813fcd.png" width="86" height="43" border="0" alt="參考圖片" style="width: 110%; max-width: 86px; height: auto; background: #4C1141; font-family: sans-serif; font-size: 15px; color:#FFFFFF;" class="center-on-narrow">
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                <div style="display:inline-block; margin: 0 -1px; width:100%; min-width:200px; max-width:490px; vertical-align:top;" class="stack-column">
+                  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                    <tr>
+                      <td class="two-column-stack-padding" style="padding: 0px 23px 0px 23px;">
+                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="font-size: 14px;text-align: left;">
+                          <tr>
+                            <td width="100%" align="left" style="max-width: 270px; background-color:#4C1141; color: #FFFFFF; padding: 0px 5px 0px 0px; font-family:'Spotify Mix', Helvetica, Arial, sans-serif; font-size:22px; font-weight:400; line-height:140%;"><a href="#reference-only" style="color:#FFFFFF; text-decoration:underline;color: inherit;">示例行動入口</a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+
+                </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+            <tr>
+              <td width="100%" align="Center" style="max-width: 600px; background-color:#4C1141; color: #F46EBE; padding: 23px; font-family:'Spotify Mix Narrow', Helvetica, Arial, sans-serif; font-size:58px; font-weight: 1000; font-style:normal; line-height:115%; text-transform:  uppercase; letter-spacing: normal;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#4C1141" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;background-color:#4C1141">
+            <tr>
+              <td align="center" valign="top" style="font-size:0;background-color:#4C1141;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                  <tr>
+                    <td style="padding: 20px 20px 20px;">
+
+                      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: auto;">
+                        <tr>
+                          <td class="button-td button-td-primary" style="border-radius: 60px; background: #F46EBE;">
+                            <a class="button-a button-a-primary" href="#reference-only" style="background: #F46EBE; border: 1px solid #F46EBE; font-family: 'Spotify Mix 700', Helvetica, Arial, sans-serif; font-size: 24px; text-decoration: none; padding: 12px 28px; color: #4C1141; font-weight: 700; display: block; border-radius: 60px; text-transform: uppercase; letter-spacing: 2px">示例行動入口</a>
+                          </td>
+                        </tr>
+                      </table>
+
+                      </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+
+          <table role="presentation" bgcolor="#F46EBE" cellspacing="0" cellpadding="0" border="0" width="100%">
+            <tr>
+              <td style="padding: 23px;">
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+                  <tr>
+                    <td align="left" style="font-family: Arial, sans-serif; font-size: 14px;  text-align: left; color: #000000;">
+                      <a href="#reference-only"> <img class="Logo_main" src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/dfcc56bc-436b-429d-a427-0ebdb1b67fac.png" alt="參考圖片" width="158">
+                      </a>
+                    </td>
+                    <td align="right">
+                      <table class="Main" align="right" role="presentation" cellspacing="0" cellpadding="0" border="0" width="200">
+                        <tr>
+                          <td align="right" style="font-family: 'Spotify Mix 700', Arial, sans-serif; font-size: 14px; line-height: 15px;text-align: right;  font-weight: 700">
+                            <p class="Follow_us" style="text-decoration: none; color: #4C1141;">示例文字</p>
+                          </td>
+                          <td align="center" style="padding: 0 0 2px 10px;"><a href="#reference-only"> <img class="Insta" src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/787d1ae9-5ef1-4a41-9a47-912f858f4520.png" alt="參考圖片" width="20" height="20">
+                            </a> </td>
+                          <td align="center" style="padding: 0 0 2px 10px;"><a href="#reference-only"> <img class="LinkedIN" src="https://image.adstudio.byspotify.com/lib/fe3c157075640679731072/m/1/ad88930a-7e56-4a31-acf3-e811fd5bbae2.png" alt="參考圖片" width="20" height="20">
+                            </a> </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px;">
+                  <tr>
+                    <td style="font-family: Arial, sans-serif; font-size: 11px; line-height: 16px; text-align: left; color: #000000; padding: 30px 0px 0px">示例文字<strong><a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>示例文字<strong><a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>示例文字<strong>
+<a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>示例文字<strong><a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: Arial, sans-serif; font-size: 11px; line-height: 16px; text-align: left; color: #000000; padding: 30px 0px 0px">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br><br>示例文字<a href="#reference-only" style="color: #000000; text-decoration: none;">示例行動入口</a>示例文字<a href="#reference-only" style="text-decoration: none; font-weight: bold; color:#000000;" class="unstyle-auto-detected-links">示例行動入口</a>示例文字<a href="#reference-only" style="text-decoration: none; font-weight: bold; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: Arial, sans-serif; font-size: 11px; line-height: 16px; text-align: left; color: #000000; padding: 30px 0px 0px">
+                      <strong><a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>示例文字<strong><a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>示例文字<strong>
+<a href="#reference-only" style="text-decoration: none; color: #000000;" class="unstyle-auto-detected-links">示例行動入口</a></strong>  
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: Arial, sans-serif; font-size: 11px; line-height: 16px; text-align: left; color: #000000; padding: 30px 0px 0px;">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。<br> <span class="unstyle-auto-detected-links">這是用於版型研究的示例說明文字，保留原本的字體、色彩與間距。</span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+
+          </table>
+
+        </div>
+
+      </center>
+  </body>
+</html>
