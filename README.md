@@ -1,11 +1,12 @@
 # Email Studio
 
-为不同产品、品牌与行业制作邮件的 Agent 工作仓库。用户可以直接在对话中提供 Logo、品牌 IP、产品图和需求，按「需求 → 参考 → 文案与方案 → 整封小样 → 调整 → HTML → 链接 → 初交付 → 资源替换 → 验收」协作。
+为不同产品、品牌与行业制作邮件的 Agent 工作仓库。用户用一句需求即可开始，Logo、产品图或官网等资料按需要补充，按「需求 → 参考 → 文案与方案 → 整封小样 → 调整 → HTML → 链接 → 初交付 → 资源替换 → 验收」协作。
 
 ## 开始使用
 
 - [Agent 工作规则](AGENTS.md) / [可复制的项目说明](agent/project-instructions.md)
 - [对话中的品牌资料接收](docs/brand-intake.md)：上传素材即可开始，无须先建档或填写配置
+- [主题配图与 AIGC](docs/visual-assets.md)：明确主题主视觉、素材处理与整封小样的区别
 - [十步流程](docs/workflow.md)：每步输入、交付和确认范围
 - [品牌档案结构](brands/README.md)：需要长期复用时独立保存，各品牌不混用
 - [参考索引](references/index.json) / [离线图库](references/gallery.html)
@@ -52,3 +53,5 @@ python scripts/configure_email.py --help
 正式邮件图片需要公开 HTTPS 地址；上传到对话或保存在私有仓库不会自动变成图片托管。缺地址时先交付占位稿，后续按用户映射替换。
 
 本轮代码参考更新：22 份源码来自 5 个开源项目，已锁定版本并保存许可。源码静态核验通过，浏览器与真实邮箱测试未完成。案例图和布局样本的证据范围各自注明。
+
+开工信息采用渐进式了解，通常每轮只补问 1–2 个关键问题；内部记录不转成用户问卷。待执行的体验验收场景见 docs/agent-usability-scenarios.md。

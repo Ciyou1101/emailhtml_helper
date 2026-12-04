@@ -10,5 +10,10 @@
   "primary_action": null,
   "requirements": [],
   "unresolved_questions": [],
-  "brand_context_source": "current_conversation_or_explicit_profile"
+  "brand_context_source": "current_conversation_or_explicit_profile",
+  "intake_stage": "progressive_conversation",
+  "working_assumptions": [],
+  "blocking_questions": [],
+  "deferred_details": [],
+  "internal_record_not_user_questionnaire": true
 }

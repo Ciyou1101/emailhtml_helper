@@ -10,26 +10,26 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5742,
-      "sha256": "0cdab806352cff8b7c84a653813f2de94730b26a6a6af96761120d20925f52b0",
+      "bytes": 6493,
+      "sha256": "38870f068be91f75fca46fc2c093c1aa10bae44dbf08fae3d9fa05474afca4be",
       "encoding": "utf-8"
     },
     {
       "path": "README.md",
-      "bytes": 3634,
-      "sha256": "9a2c6ec808d9b425aaa7ca9cfee2937231c53c86cff72f2c38d66cdda1078913",
+      "bytes": 3946,
+      "sha256": "e7705d6044b7101628c31efcd87a3170ed048e88a79bc9691c63aca0a01770b3",
       "encoding": "utf-8"
     },
     {
       "path": "agent/project-instructions.md",
-      "bytes": 1476,
-      "sha256": "4096e0f0607d1e0e16ea734686d4a2267b5f2d16b9e78579a5a1d1f50297a56a",
+      "bytes": 2022,
+      "sha256": "29998448e473adeb0dfd9370a6227d061dcbb53e5bb7a510f270bf28b9602568",
       "encoding": "utf-8"
     },
     {
       "path": "brands/README.md",
-      "bytes": 818,
-      "sha256": "c96076506c601fae6780b5edc4c956d2acc5f50529c1cdff899b85674e2c6176",
+      "bytes": 1169,
+      "sha256": "4629e4a90d40d943ef2f5cdb2c2ada5eee4ac6490854e1a35707f5c3d4a948a7",
       "encoding": "utf-8"
     },
     {
@@ -40,8 +40,8 @@
     },
     {
       "path": "campaigns/_template/brief.json",
-      "bytes": 315,
-      "sha256": "496b58ae8ad2423d96eb5e67d52d1f90d3e5534d6c9385893de94066691cc1ce",
+      "bytes": 494,
+      "sha256": "8a153acb18a13fc8d298b9fe0e151dfc83acb0e726ca916c7dab14448389cccf",
       "encoding": "utf-8"
     },
     {
@@ -60,6 +60,12 @@
       "path": "campaigns/_template/status.json",
       "bytes": 139,
       "sha256": "61ebe7dd6ac8ec3cbe6ea17218e8f0c96e189782d7c21ad7a896d5a7bb4e7518",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "campaigns/_template/visual-plan.json",
+      "bytes": 352,
+      "sha256": "cdb5f6350719c7967ea6276d57eef65e3f061ae179495ed2082620b4fbe9e6a4",
       "encoding": "utf-8"
     },
     {
@@ -495,9 +501,15 @@
       "encoding": "utf-8"
     },
     {
+      "path": "docs/agent-usability-scenarios.md",
+      "bytes": 2010,
+      "sha256": "47cfe253dedc40323e451224d2e08befad2d841140b0a7a5fe227035264b2994",
+      "encoding": "utf-8"
+    },
+    {
       "path": "docs/brand-intake.md",
-      "bytes": 2160,
-      "sha256": "92c48c07fbc08dd06f7e8f5529f777c12fce07bc1c8d60c8289857f4740d0a7c",
+      "bytes": 4065,
+      "sha256": "081aad9100d6ba387f3ed91b77219d32733548db7817bac87458c874b245cebf",
       "encoding": "utf-8"
     },
     {
@@ -561,9 +573,15 @@
       "encoding": "utf-8"
     },
     {
+      "path": "docs/visual-assets.md",
+      "bytes": 3468,
+      "sha256": "547c78e96ca74b99d430d17b3efb533e5d6b668cac0251a0340619bb42d21769",
+      "encoding": "utf-8"
+    },
+    {
       "path": "docs/workflow.md",
-      "bytes": 2867,
-      "sha256": "da630590f756f6d39752128576d6afcb2de020cc0b7122604ab54ffdc64f2aba",
+      "bytes": 3303,
+      "sha256": "e8fad4abd014aff08f52b3b311c41385577568bab91a49f75fdc4f2d8725fc6e",
       "encoding": "utf-8"
     },
     {
