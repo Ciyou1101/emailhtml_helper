@@ -1,5 +1,7 @@
 {
   "status": "passed",
+  "licensed_code_sources": 22,
+  "annotated_brand_code_studies": 6,
   "reference_cases": 43,
   "research_html": 30,
   "desktop_references": 43,
@@ -15,6 +17,7 @@
     "historical facts checked only for declared historical example"
   ],
   "not_tested": [
+    "native browser viewport checks (runtime unavailable)",
     "actual email clients",
     "live production URL availability",
     "conversion performance"

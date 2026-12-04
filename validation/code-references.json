@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "licensed_html_sources": 22,
+  "source_projects": 5,
+  "annotated_brand_studies": 6,
+  "actual_email_clients_tested": false,
+  "checks": [
+    "exact pinned upstream blob and SHA256",
+    "source license notices present",
+    "unique IDs and exact HTML blobs",
+    "code evidence anchors and line numbers",
+    "paired study paths and reuse boundaries"
+  ]
+}

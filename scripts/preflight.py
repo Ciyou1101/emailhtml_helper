@@ -40,6 +40,8 @@ def check_email(content,spec,path):
     for fact in rules.get('required_text',[]):assert fact in no_images,path+' / '+fact
 
 def main():
+    from check_code_references import check
+    code_report=check()
     refs=json.loads((ROOT/'references/index.json').read_text());cases=refs['cases']
     assert len(cases)==refs['case_count']
     assert len({c['id'] for c in cases})==len(cases)
@@ -52,6 +54,6 @@ def main():
     examples=json.loads((ROOT/'examples/index.json').read_text())['examples']
     for spec in templates['templates']+examples:
         existing(spec['path']);check_email((ROOT/spec['path']).read_text(),spec,spec['path'])
-    report={'status':'passed','reference_cases':len(cases),'research_html':sum(bool(c['study_html']) for c in cases),'desktop_references':sum(bool(c['desktop_image']) for c in cases),'mobile_references':sum(bool(c['mobile_image']) for c in cases),'engineering_template_count':len(templates['templates']),'isolated_historical_examples':len(examples),'component_count':len(list((ROOT/'components').glob('*.html'))),'checks':['reference paths and canonical duplicates','separate reference/preference/technical status','per-template required visible links and images','HTML size and static structure','historical facts checked only for declared historical example'],'not_tested':['actual email clients','live production URL availability','conversion performance']}
+    report={'status':'passed','licensed_code_sources':code_report['licensed_html_sources'],'annotated_brand_code_studies':code_report['annotated_brand_studies'],'reference_cases':len(cases),'research_html':sum(bool(c['study_html']) for c in cases),'desktop_references':sum(bool(c['desktop_image']) for c in cases),'mobile_references':sum(bool(c['mobile_image']) for c in cases),'engineering_template_count':len(templates['templates']),'isolated_historical_examples':len(examples),'component_count':len(list((ROOT/'components').glob('*.html'))),'checks':['reference paths and canonical duplicates','separate reference/preference/technical status','per-template required visible links and images','HTML size and static structure','historical facts checked only for declared historical example'],'not_tested':['native browser viewport checks (runtime unavailable)','actual email clients','live production URL availability','conversion performance']}
     (ROOT/'validation/repository.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print(json.dumps(report,ensure_ascii=False))
 if __name__=='__main__':main()

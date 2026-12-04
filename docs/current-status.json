@@ -9,5 +9,10 @@
   "historical_campaigns": 1,
   "brand_intake": "conversation_assets_first; persistence_optional",
   "shared_brand_default": null,
-  "inbox_tested": false
+  "inbox_tested": false,
+  "licensed_code_sources": 22,
+  "code_source_projects": 5,
+  "brand_code_annotations": 6,
+  "total_reference_html_files": 52,
+  "browser_code_fixture_checks": "not_completed_missing_browser_download_403"
 }

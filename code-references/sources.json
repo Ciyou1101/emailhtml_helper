@@ -1,0 +1,138 @@
+{
+  "retrieved_on": "2026-12-04",
+  "sources": [
+    {
+      "id": "cerberus",
+      "repo": "emailmonday/Cerberus",
+      "commit": "af3cec9dd12fbbea0c6e9a1b0bf82a0479726957",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "files": [
+        {
+          "path": "cerberus-fluid.html",
+          "upstream_git_blob_sha": "42dae51c2989d34c92f60f409b68356acbd44996"
+        },
+        {
+          "path": "cerberus-responsive.html",
+          "upstream_git_blob_sha": "2810f0f5ed20638c0afedde44f796f05c53eea3b"
+        },
+        {
+          "path": "cerberus-hybrid.html",
+          "upstream_git_blob_sha": "a9e51c42a2a533429b7df5788813eda27fe40b74"
+        }
+      ]
+    },
+    {
+      "id": "postmark",
+      "repo": "ActiveCampaign/postmark-templates",
+      "commit": "fa73527acb4eb59cf673a54572d213e908f1515c",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "files": [
+        {
+          "path": "templates-inlined/basic/welcome/content.html",
+          "upstream_git_blob_sha": "a60016bf73af5476a9bdd3b160e357b9c1a31d09"
+        },
+        {
+          "path": "templates-inlined/basic/receipt/content.html",
+          "upstream_git_blob_sha": "42ea15b4c3cd975903f0467532f30aac7b54c1f0"
+        },
+        {
+          "path": "templates-inlined/basic/password-reset/content.html",
+          "upstream_git_blob_sha": "3da100246c258bacf2a33ac634e2f48dbe1d35d4"
+        },
+        {
+          "path": "templates-inlined/basic/dunning/content.html",
+          "upstream_git_blob_sha": "09abdb2a0c09e308fc488d152df179e299943cb9"
+        },
+        {
+          "path": "templates-inlined/basic/user-invitation/content.html",
+          "upstream_git_blob_sha": "e91f9f1a51649a86b1d3ae0c4d10e7e3804c59f2"
+        },
+        {
+          "path": "templates-inlined/basic/trial-expiring/content.html",
+          "upstream_git_blob_sha": "d07306161c8a38806e84b8b7973e9daf7cdafc5b"
+        }
+      ]
+    },
+    {
+      "id": "sendgrid",
+      "repo": "sendgrid/email-templates",
+      "commit": "12f459a7848761c7dba024a5431c0ce468aca82d",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "files": [
+        {
+          "path": "dynamic-templates/newsletter/news_feed.html",
+          "upstream_git_blob_sha": "cf707691a6081a5d185ca604cb5e215d54431f18"
+        },
+        {
+          "path": "dynamic-templates/special-sale/special_sale.html",
+          "upstream_git_blob_sha": "7b6ee9169958319b1cb78eef0cf6754f62d1f935"
+        },
+        {
+          "path": "merriweather-templates/digest.html",
+          "upstream_git_blob_sha": "fd768de6ba9a9162efc3180726ddb02ac58da02c"
+        },
+        {
+          "path": "paste-templates/welcome.html",
+          "upstream_git_blob_sha": "eb4a3384f47edbb8d9b5a375402ee765ed161faa"
+        }
+      ]
+    },
+    {
+      "id": "colorlib",
+      "repo": "ColorlibHQ/email-templates",
+      "commit": "3018557fe943fb1c3e3367aa52d39b2fca44f725",
+      "license": "MIT",
+      "license_path": "LICENSE-MIT",
+      "files": [
+        {
+          "path": "1/index.html",
+          "upstream_git_blob_sha": "b1876ba2d6fc4d2c1ba9271f8e9fe2d650bf51d3"
+        },
+        {
+          "path": "2/index.html",
+          "upstream_git_blob_sha": "bad0031744511050281c8d7145f5a4edb7582e35"
+        },
+        {
+          "path": "4/index.html",
+          "upstream_git_blob_sha": "519177458eb9c22377aafba3e6cdca2b9b7c2285"
+        },
+        {
+          "path": "5/index.html",
+          "upstream_git_blob_sha": "3a2cfe84cd66d086bee01e9391486a6cec7855be"
+        },
+        {
+          "path": "6/index.html",
+          "upstream_git_blob_sha": "8c19b124dcb8feec7b5e161f87f56c8ab5a62979"
+        },
+        {
+          "path": "12/index.html",
+          "upstream_git_blob_sha": "077fb24558a636c6e3364304cc2ce36d67181e65"
+        },
+        {
+          "path": "24/index.html",
+          "upstream_git_blob_sha": "30b07edf371234cef5ba9ae279d4b7e4e449a9fb"
+        },
+        {
+          "path": "27/index.html",
+          "upstream_git_blob_sha": "cf94fcdb6f4f0d58a4106ac2c3e99b6bd0563493"
+        }
+      ]
+    },
+    {
+      "id": "leemunroe",
+      "repo": "leemunroe/responsive-html-email-template",
+      "commit": "60b5b6ddf9600e4b7d7e1ef60e5a3a8f1e56e186",
+      "license": "MIT",
+      "license_path": "license.txt",
+      "files": [
+        {
+          "path": "email-inlined.html",
+          "upstream_git_blob_sha": "0dfecc521e7c1d2999a8676fc0f8a74746a9c97d"
+        }
+      ]
+    }
+  ]
+}

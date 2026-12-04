@@ -1,0 +1,12 @@
+{
+  "approved_visual": null,
+  "brand_context": null,
+  "visual_references": [],
+  "code_references": [],
+  "design_tokens": {},
+  "sections": [],
+  "intentional_differences": [],
+  "license_notices": [],
+  "rendered_comparison": {"desktop": null, "mobile": null, "unresolved_differences": []},
+  "actual_email_clients_tested": false
+}
