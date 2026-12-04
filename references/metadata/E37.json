@@ -1,0 +1,40 @@
+{
+  "id": "E37",
+  "source_url": "https://reallygoodemails.com/emails/delta-air-lines-flight-check-reminder",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/delta-air-lines-flight-check-reminder.png",
+      "original_bytes": 784261,
+      "original_sha256": "d633d3ba93fb6393b4714f4fe1b6b04303478699eeeff21fd1213847b0f2536e",
+      "dimensions": [
+        680,
+        4474
+      ],
+      "repository_path": "references/previews/E37.webp",
+      "stored_sha256": "53a08052a32f938abc64bf9c1f280275f2454c6a4f72ee40cb40f5b1a9f4fdc7",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/delta-air-lines-flight-check-reminder.png",
+      "original_bytes": 824556,
+      "original_sha256": "472e214b4cffd6c21bba77b801d7e2cfb89764c5b64474be24e924d396d995cc",
+      "dimensions": [
+        672,
+        4395
+      ],
+      "repository_path": "references/previews/E37-mobile.webp",
+      "stored_sha256": "663bec6144abea9f7248228c3b827468d0f1a6bb3e347c8439ea5dae68408b93",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

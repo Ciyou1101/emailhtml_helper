@@ -1,0 +1,40 @@
+{
+  "id": "E34",
+  "source_url": "https://reallygoodemails.com/emails/dont-give-up-on-learning-italian",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/dont-give-up-on-learning-italian.png",
+      "original_bytes": 22580,
+      "original_sha256": "8a1f220b2e1a81661ef6e2b8856b8212a70a5c3a382c51f2195a8533131f0393",
+      "dimensions": [
+        680,
+        1114
+      ],
+      "repository_path": "references/previews/E34.webp",
+      "stored_sha256": "8dabb64fcf1f916dfce8911c8c2db3f61d2d0e3640522d1366d41083cd3c3ae3",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/dont-give-up-on-learning-italian.png",
+      "original_bytes": 18377,
+      "original_sha256": "acc1663de74d4802daad7e1d005cd4e73e26c37107acfeb5cc46a90a8668d2c4",
+      "dimensions": [
+        375,
+        1165
+      ],
+      "repository_path": "references/previews/E34-mobile.webp",
+      "stored_sha256": "48c06b055418734f93c961ceb55359f5e65e440bb96bb53dbac468c1a0604fdd",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "date": "2026-12-03",
+  "version": 2,
+  "date": "2026-12-04",
   "files": [
     {
       "path": ".gitignore",
@@ -10,200 +10,56 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 6155,
-      "sha256": "c6ecd9495277b86c54f2440fdd654fbc35b4af55c91350cbf9a64e346cfc51a1",
+      "bytes": 5235,
+      "sha256": "2ac5dcc4bb8965c4a6781da870e672606899204503eccd0449cfe44b151449fe",
       "encoding": "utf-8"
     },
     {
       "path": "README.md",
-      "bytes": 3323,
-      "sha256": "2b6658e6062717ae5e6f4f3331c550315e6c0a0b5d8de6acfac06de3be9b404d",
+      "bytes": 3174,
+      "sha256": "fca67a2f08d1d077f93a11d7c5409448093eadc3f50c25c40b0cf978c146c96b",
       "encoding": "utf-8"
     },
     {
       "path": "agent/project-instructions.md",
-      "bytes": 1578,
-      "sha256": "dc6ddeb88c1784885df7af238508d271088be19375edbdcf6d621eaa4e270d94",
+      "bytes": 1157,
+      "sha256": "91094627e9e9c0ff41df45b94c68d7c7ef940d75d9b7817e9d7043cc4af9c387",
       "encoding": "utf-8"
     },
     {
-      "path": "brand/README.md",
-      "bytes": 1275,
-      "sha256": "bbd6d5944dd3f9997d16d975e8c72a4155a9760d7e86ff6bafe282dd830113c7",
+      "path": "brands/README.md",
+      "bytes": 818,
+      "sha256": "c96076506c601fae6780b5edc4c956d2acc5f50529c1cdff899b85674e2c6176",
       "encoding": "utf-8"
     },
     {
-      "path": "brand/assets.json",
-      "bytes": 609,
-      "sha256": "bb7ac158b82482184611821eb2b532a123c6e7fe37ce943fbf52754156cad204",
+      "path": "brands/_template/profile.json",
+      "bytes": 492,
+      "sha256": "440096b3508d73d0f406283452c81ff43c48168ce59f224a4702a2056f900997",
       "encoding": "utf-8"
     },
     {
-      "path": "brand/email/consult-coupon.png",
-      "bytes": 12646,
-      "sha256": "78b50c0a9ad0f03d6bb6742444ac75c2cf02b25fca461ad835d5792533125d1b",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/email/lucky-beans.png",
-      "bytes": 11730,
-      "sha256": "fab7381a3a49f04b283f53ff09e411d9f3a05dec900f9a8a78746fe3fffa377a",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/email/masters.jpg",
-      "bytes": 30682,
-      "sha256": "f41158fd1b71c03c7880ecac990205bbf047beac5026d823efa46a719ba2c4cd",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/email/offering-gift.png",
-      "bytes": 13702,
-      "sha256": "4c4605db196196722f216c9b4683dec07e1235263e60bd010b052e89eee5e36e",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/email/reading-coupon.png",
-      "bytes": 12080,
-      "sha256": "2bfe6491824df1be8caee58549b552f00d2029fdfcb19c5cd0e44c49d0c56423",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/email/seerq-logo.png",
-      "bytes": 35201,
-      "sha256": "7d73acefc776a02e6d55ecf7999af709a282c8d19189bc509aaf8111b1cf885a",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/originals/masters-reference.jpg",
-      "bytes": 53534,
-      "sha256": "729ab03f356eb9fae2b0813ef1e28d2a4fd9ae9de4f5398b8b6d9582a3848f5c",
-      "encoding": "base64"
-    },
-    {
-      "path": "brand/originals/seerq-logo.png",
-      "bytes": 64858,
-      "sha256": "b05615346ea0496d94df0288c3605a1dad2e0a3f7e145990ce642c78cc5d801f",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/README.md",
-      "bytes": 1425,
-      "sha256": "825bd3f0c95fdeab959f78668b7607e63829a54617d96df55057a901c9ccc3db",
+      "path": "campaigns/_template/brief.json",
+      "bytes": 315,
+      "sha256": "496b58ae8ad2423d96eb5e67d52d1f90d3e5534d6c9385893de94066691cc1ce",
       "encoding": "utf-8"
     },
     {
-      "path": "campaigns/birthday-2026-12/SeerQ-Birthday-Email.html",
-      "bytes": 17186,
-      "sha256": "d61710721f638497771f8e0967aae8eec98e04fd99737498dde1b6d8e4cd19cd",
+      "path": "campaigns/_template/links.json",
+      "bytes": 163,
+      "sha256": "9da00c5e212bcf2b3d9a2a1d4608e22033aeae4f8fdfe9469e8f885fa956b654",
       "encoding": "utf-8"
     },
     {
-      "path": "campaigns/birthday-2026-12/SeerQ-Birthday-Email.txt",
-      "bytes": 926,
-      "sha256": "25cd7d66e84b5e1f8cbabefa642f76e1b7f6e275248768fed2aef9ee09cfd353",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/SeerQ-Birthday-Preview.html",
-      "bytes": 218762,
-      "sha256": "0d058ddcbfc9de6f1eadbac73bd499c79dcd413460194343c0ba0815f7f16ad4",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/approved-design-desktop.png",
-      "bytes": 251473,
-      "sha256": "795f1f173bcb5716c3914f18030cc021a945b688969fb14bc34e53bb79fc96f3",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/approved-design-mobile.png",
-      "bytes": 198052,
-      "sha256": "c7284c4bb58528308e351e41c08a4983baa932b170f3fd7cd6e6a28726905fc5",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/assets/consult-coupon.png",
-      "bytes": 12646,
-      "sha256": "78b50c0a9ad0f03d6bb6742444ac75c2cf02b25fca461ad835d5792533125d1b",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/assets/lucky-beans.png",
-      "bytes": 11730,
-      "sha256": "fab7381a3a49f04b283f53ff09e411d9f3a05dec900f9a8a78746fe3fffa377a",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/assets/masters.jpg",
-      "bytes": 30682,
-      "sha256": "f41158fd1b71c03c7880ecac990205bbf047beac5026d823efa46a719ba2c4cd",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/assets/offering-gift.png",
-      "bytes": 13702,
-      "sha256": "4c4605db196196722f216c9b4683dec07e1235263e60bd010b052e89eee5e36e",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/assets/reading-coupon.png",
-      "bytes": 12080,
-      "sha256": "2bfe6491824df1be8caee58549b552f00d2029fdfcb19c5cd0e44c49d0c56423",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/assets/seerq-logo.png",
-      "bytes": 35201,
-      "sha256": "7d73acefc776a02e6d55ecf7999af709a282c8d19189bc509aaf8111b1cf885a",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/brief.json",
-      "bytes": 628,
-      "sha256": "1c9b96e78f55878da1e40b24cb31e69eff3adae12733bef7afdd1add2e344b4e",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/links.json",
-      "bytes": 282,
-      "sha256": "3c6a7232cd28225c5a4d2510936d8968052fcd00c78f1825aac7bb5192c2049a",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/preview-320.png",
-      "bytes": 175162,
-      "sha256": "e440b8454d4dd4416038750c5a0d5ded919b54773f8834e9aa1b90c0e37e45a0",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/preview-desktop.png",
-      "bytes": 255079,
-      "sha256": "ceae09744f28f9115ee4db07b1fa2e06757d538562c766f20ce05c15e3a7f219",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/preview-mobile.png",
-      "bytes": 193059,
-      "sha256": "4b22e5cc09d18d77cc9e26c45fdee4bdf232672e789d8e5ffb9d751fd5022d5b",
-      "encoding": "base64"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/status.json",
-      "bytes": 469,
-      "sha256": "52cb12ccf84ea01b08ac0ff634ed4929f9cd37c114c5137306b7ec55c4680bda",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "campaigns/birthday-2026-12/validation.json",
-      "bytes": 471,
-      "sha256": "e33dcc1c256ca8f2839fe90f88381799b8f16665f092b748a89ea709f103e29e",
+      "path": "campaigns/_template/status.json",
+      "bytes": 139,
+      "sha256": "61ebe7dd6ac8ec3cbe6ea17218e8f0c96e189782d7c21ad7a896d5a7bb4e7518",
       "encoding": "utf-8"
     },
     {
       "path": "components/README.md",
-      "bytes": 811,
-      "sha256": "8f73d47d02726bc52ffa9f464289f5891781bb03fba8d357a96d6b37d8d087cd",
+      "bytes": 954,
+      "sha256": "d6265719fe5272f8ab65553649deaea761c827267de6ebc0981fba6247eec618",
       "encoding": "utf-8"
     },
     {
@@ -214,8 +70,8 @@
     },
     {
       "path": "components/brand-header.html",
-      "bytes": 386,
-      "sha256": "ea300659fc6489ae6347fdaf1975a3aada2942a1f952aaa9e6ebdbdf86fa8e4f",
+      "bytes": 382,
+      "sha256": "ff0f7b8130fe72bfd3d3698c226c54affd4513596bab3d7596b0bb48ba6a1b7e",
       "encoding": "utf-8"
     },
     {
@@ -238,14 +94,14 @@
     },
     {
       "path": "components/primary-cta.html",
-      "bytes": 542,
-      "sha256": "d1cec8deba113e0321597058d579f4b2e7d60207d9aa40cc0c389d4a2ca6c7bc",
+      "bytes": 560,
+      "sha256": "8ea3aaaf9cbc90112ae9ebf26fbc88f8dcaeebf1bbc601112450599386aefbe6",
       "encoding": "utf-8"
     },
     {
       "path": "components/section-heading.html",
-      "bytes": 386,
-      "sha256": "4752af290b65d62207b9b0a9e12229b652ed6edde1cf3bcdb5294ef690ea3425",
+      "bytes": 395,
+      "sha256": "b730e293795e79f7106142043e24698fd979a283c178775d1dd67b156ec77e18",
       "encoding": "utf-8"
     },
     {
@@ -263,23 +119,35 @@
     {
       "path": "components/unsubscribe-footer.html",
       "bytes": 438,
-      "sha256": "93a9fa7ddfccd6a75526b8f0bfd9fbe9426537fe4f7419da5e7a83427b1fa01c",
+      "sha256": "73ff7fad5a36489cdb8ea840663f6f67a4cdd533455a4805f0d0f7ccef462987",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/brand-intake.md",
+      "bytes": 2160,
+      "sha256": "92c48c07fbc08dd06f7e8f5529f777c12fce07bc1c8d60c8289857f4740d0a7c",
       "encoding": "utf-8"
     },
     {
       "path": "docs/coverage-and-backlog.md",
-      "bytes": 1433,
-      "sha256": "a452beecdabb39b685a1b06ebbaec51d57a8b399422b1f70d86ede4de82fb048",
+      "bytes": 1449,
+      "sha256": "70b915a1a7f096e79461c5d81491b24a88208400ca7567a2c33260d6406e4c1d",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/current-status.json",
+      "bytes": 340,
+      "sha256": "3a9ba375c7883c4636f5437c6c046dc067c8352e6d4e6cf1d339a5de9d539500",
       "encoding": "utf-8"
     },
     {
       "path": "docs/history/README.md",
-      "bytes": 108,
-      "sha256": "3a71165d91464478861629e3d8cd6aa9130dbe548a63324092ecfdeede8945ac",
+      "bytes": 213,
+      "sha256": "bd6cd5860a6bcc9a447ac2613983b365557a094f0aff3370febff6b1f20ffd98",
       "encoding": "utf-8"
     },
     {
-      "path": "docs/history/SeerQ_Agent_Operating_Rules_v2.md",
+      "path": "docs/history/original-operating-rules.txt",
       "bytes": 10863,
       "sha256": "f79ccd4e3b3b6eac7c0f4c245b441213d2f966e61bec8d8b9e5b952fa5b4c247",
       "encoding": "utf-8"
@@ -291,15 +159,225 @@
       "encoding": "utf-8"
     },
     {
-      "path": "docs/validation-levels.md",
+      "path": "docs/link-configuration.md",
       "bytes": 1007,
-      "sha256": "94cfe6dd2c9fa12b9266cfa4e32133b90772cfb381bfaefe83b443a7100f81d2",
+      "sha256": "5ca64e346f9378104b077c5b96c996ae209474093886b0cc7ba433c68d698fca",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/reference-collection.md",
+      "bytes": 1056,
+      "sha256": "1e051af22eddb16140cfb4ff5c4203d68911e06e7d784fd0565d501b824cf963",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/references-added-2026-12-04.md",
+      "bytes": 2931,
+      "sha256": "eb8c9f8e18346d6e4123f959915e635e061c4948d0f7f6eff82650e05f13733e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "docs/validation-levels.md",
+      "bytes": 1195,
+      "sha256": "d529ec8905d6e76ce9c765a5dd2438844bb698653d6ebb74994325e911d3771d",
       "encoding": "utf-8"
     },
     {
       "path": "docs/workflow.md",
-      "bytes": 2322,
-      "sha256": "f66c3f781f8e212f645e80175bc7f2b0a4e73a7f4cd921ed22a6a1c3d2e0fa02",
+      "bytes": 2585,
+      "sha256": "846d34bdb7898e675f05216a30823d7871f87370f9d33fe0ba86722b8fe58436",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 503,
+      "sha256": "b8a07dc3fda993b7694fca7c7538eeb91b6cd7cc4c40c2098b997d46f0018a42",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/brands/legacy-brand/README.md",
+      "bytes": 358,
+      "sha256": "97ff09745ea3479a05365ba274c613a8c1915b35fc9c90031ab3276af85ee8eb",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/brands/legacy-brand/assets.json",
+      "bytes": 655,
+      "sha256": "e3075baf2d834062588844440ff6e7b9f2792745392bf7cbd7debd8a0c128867",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/brands/legacy-brand/email/consult-coupon.png",
+      "bytes": 12646,
+      "sha256": "78b50c0a9ad0f03d6bb6742444ac75c2cf02b25fca461ad835d5792533125d1b",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/email/lucky-beans.png",
+      "bytes": 11730,
+      "sha256": "fab7381a3a49f04b283f53ff09e411d9f3a05dec900f9a8a78746fe3fffa377a",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/email/masters.jpg",
+      "bytes": 30682,
+      "sha256": "f41158fd1b71c03c7880ecac990205bbf047beac5026d823efa46a719ba2c4cd",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/email/offering-gift.png",
+      "bytes": 13702,
+      "sha256": "4c4605db196196722f216c9b4683dec07e1235263e60bd010b052e89eee5e36e",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/email/reading-coupon.png",
+      "bytes": 12080,
+      "sha256": "2bfe6491824df1be8caee58549b552f00d2029fdfcb19c5cd0e44c49d0c56423",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/email/seerq-logo.png",
+      "bytes": 35201,
+      "sha256": "7d73acefc776a02e6d55ecf7999af709a282c8d19189bc509aaf8111b1cf885a",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/originals/masters-reference.jpg",
+      "bytes": 53534,
+      "sha256": "729ab03f356eb9fae2b0813ef1e28d2a4fd9ae9de4f5398b8b6d9582a3848f5c",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/brands/legacy-brand/originals/seerq-logo.png",
+      "bytes": 64858,
+      "sha256": "b05615346ea0496d94df0288c3605a1dad2e0a3f7e145990ce642c78cc5d801f",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/README.md",
+      "bytes": 425,
+      "sha256": "b0bb6e96cf0016464027cd1a5f04184389feca7a658a13da2a9558ef209a5eb3",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/SeerQ-Birthday-Email.html",
+      "bytes": 17186,
+      "sha256": "d61710721f638497771f8e0967aae8eec98e04fd99737498dde1b6d8e4cd19cd",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/SeerQ-Birthday-Email.txt",
+      "bytes": 926,
+      "sha256": "25cd7d66e84b5e1f8cbabefa642f76e1b7f6e275248768fed2aef9ee09cfd353",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/SeerQ-Birthday-Preview.html",
+      "bytes": 218762,
+      "sha256": "0d058ddcbfc9de6f1eadbac73bd499c79dcd413460194343c0ba0815f7f16ad4",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/approved-design-desktop.png",
+      "bytes": 251473,
+      "sha256": "795f1f173bcb5716c3914f18030cc021a945b688969fb14bc34e53bb79fc96f3",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/approved-design-mobile.png",
+      "bytes": 198052,
+      "sha256": "c7284c4bb58528308e351e41c08a4983baa932b170f3fd7cd6e6a28726905fc5",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/assets/consult-coupon.png",
+      "bytes": 12646,
+      "sha256": "78b50c0a9ad0f03d6bb6742444ac75c2cf02b25fca461ad835d5792533125d1b",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/assets/lucky-beans.png",
+      "bytes": 11730,
+      "sha256": "fab7381a3a49f04b283f53ff09e411d9f3a05dec900f9a8a78746fe3fffa377a",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/assets/masters.jpg",
+      "bytes": 30682,
+      "sha256": "f41158fd1b71c03c7880ecac990205bbf047beac5026d823efa46a719ba2c4cd",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/assets/offering-gift.png",
+      "bytes": 13702,
+      "sha256": "4c4605db196196722f216c9b4683dec07e1235263e60bd010b052e89eee5e36e",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/assets/reading-coupon.png",
+      "bytes": 12080,
+      "sha256": "2bfe6491824df1be8caee58549b552f00d2029fdfcb19c5cd0e44c49d0c56423",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/assets/seerq-logo.png",
+      "bytes": 35201,
+      "sha256": "7d73acefc776a02e6d55ecf7999af709a282c8d19189bc509aaf8111b1cf885a",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/brief.json",
+      "bytes": 628,
+      "sha256": "1c9b96e78f55878da1e40b24cb31e69eff3adae12733bef7afdd1add2e344b4e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/links.json",
+      "bytes": 365,
+      "sha256": "0312b1ced715a594221989cf69edb79f008649cd56cbd13ca3e6aaaf7b845f43",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/preview-320.png",
+      "bytes": 175162,
+      "sha256": "e440b8454d4dd4416038750c5a0d5ded919b54773f8834e9aa1b90c0e37e45a0",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/preview-desktop.png",
+      "bytes": 255079,
+      "sha256": "ceae09744f28f9115ee4db07b1fa2e06757d538562c766f20ce05c15e3a7f219",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/preview-mobile.png",
+      "bytes": 193059,
+      "sha256": "4b22e5cc09d18d77cc9e26c45fdee4bdf232672e789d8e5ffb9d751fd5022d5b",
+      "encoding": "base64"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/status.json",
+      "bytes": 469,
+      "sha256": "52cb12ccf84ea01b08ac0ff634ed4929f9cd37c114c5137306b7ec55c4680bda",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/campaigns/birthday-2026-12/validation.json",
+      "bytes": 471,
+      "sha256": "e33dcc1c256ca8f2839fe90f88381799b8f16665f092b748a89ea709f103e29e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/index.json",
+      "bytes": 804,
+      "sha256": "8bed39950821e20600f6c0d69a331ca975bf95a3553c92e5c77ae21ae92d0f12",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "examples/reviews/birthday-2026-12.txt",
+      "bytes": 1119,
+      "sha256": "b706dd5297fe8913b122bf84f2853b9ef2c8b8d7262d2c44f8eaec580089a428",
       "encoding": "utf-8"
     },
     {
@@ -310,32 +388,26 @@
     },
     {
       "path": "references/README.md",
-      "bytes": 1481,
-      "sha256": "5b9200ab6141b211bb21daba5f322d948e709a744bea299b10b92d4910c69ff8",
+      "bytes": 1457,
+      "sha256": "add342f42e942aba58fa27fae5a926e25d04b4eda00fd805506616a1ab5609ba",
       "encoding": "utf-8"
     },
     {
       "path": "references/gallery.html",
-      "bytes": 24050,
-      "sha256": "ee614786f7d028e208d6fb46952a2343d9fe3cc69f29cf2f0ec58ba1a8dadf54",
+      "bytes": 49392,
+      "sha256": "d1680bb75548b497b7c9522734aaca9f254b47ead41fd4fa3e5849f3e0949967",
       "encoding": "utf-8"
     },
     {
       "path": "references/index.json",
-      "bytes": 37821,
-      "sha256": "2d9d38baafe7c11eaecc321010e512e37022dd335645dfde8c028192b1d89576",
+      "bytes": 54827,
+      "sha256": "fb7d9b61974566a48a3962f1de8877f414ae47dbe5105dcbc768efb27737e259",
       "encoding": "utf-8"
     },
     {
       "path": "references/legacy-v2/SeerQ_Design_Feedback_20261123.json",
       "bytes": 819,
       "sha256": "4e0bc6d671bb8dc01fb9a5df98b676f17b9bfdf21fbdc48ea43b78e881c220b2",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "references/legacy-v2/SeerQ_HTML_Email_Case_Notes.md",
-      "bytes": 18754,
-      "sha256": "e00401643028ecfc3769f5aba8c9d47f8a3874fa6c2540d461fe9e90a3ddfaed",
       "encoding": "utf-8"
     },
     {
@@ -348,12 +420,6 @@
       "path": "references/legacy-v2/SeerQ_HTML_Email_Index.json",
       "bytes": 108077,
       "sha256": "4be80bf32eae711374b13c9c06d612afee23546aa14bd1b2da75629fa80e8456",
-      "encoding": "utf-8"
-    },
-    {
-      "path": "references/legacy-v2/SeerQ_HTML_Email_Library_Guide.md",
-      "bytes": 6805,
-      "sha256": "6ce82d40f3f33c6e1939ad5531c4b04189ed3522ac7554a792a36c729cbfe06c",
       "encoding": "utf-8"
     },
     {
@@ -723,6 +789,84 @@
       "encoding": "utf-8"
     },
     {
+      "path": "references/legacy-v2/original-case-notes.txt",
+      "bytes": 18754,
+      "sha256": "e00401643028ecfc3769f5aba8c9d47f8a3874fa6c2540d461fe9e90a3ddfaed",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/legacy-v2/original-library-guide.txt",
+      "bytes": 6805,
+      "sha256": "6ce82d40f3f33c6e1939ad5531c4b04189ed3522ac7554a792a36c729cbfe06c",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E33.json",
+      "bytes": 1534,
+      "sha256": "d7f84d6a3981ebb97ccb2afb22977d48d11830c927d7bb4754ce7382f93d90a5",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E34.json",
+      "bytes": 1561,
+      "sha256": "4cb55d3a8f92aabc566ee03f1f899163c3ed29ed920d7791bf7fa64c1f5d3c3c",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E35.json",
+      "bytes": 1570,
+      "sha256": "0be091dae8ab1cc34b330009c9e94086c3ecd6eb5c36ce0a1d0dac17880e2b8f",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E36.json",
+      "bytes": 1546,
+      "sha256": "eabdb2264fa10207001689e899b6c834ca751e17664a71ce83bb95fec966c8ec",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E37.json",
+      "bytes": 1578,
+      "sha256": "6f132617164abdec1ab6f728ed18b0fd98e8def4518560c1bafaa7bb60e7852c",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E38.json",
+      "bytes": 1516,
+      "sha256": "258f48650955408782ca78fe627040f8cb545c6b7bd8115031671a64ec651b5e",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E39.json",
+      "bytes": 1569,
+      "sha256": "4f7b492afac3131762fc4126f038bcd27cac2e4b7da50ea5abf988066fbc6441",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E40.json",
+      "bytes": 1508,
+      "sha256": "c770bf916a146b444ea367752b4a4c06df573d459a02279afa075f34adc3b862",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E41.json",
+      "bytes": 1029,
+      "sha256": "fd95a7af6063ddcbece1f1c23eb3624bef843c6e01ea9ede46a6e998ee7e03a8",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E42.json",
+      "bytes": 975,
+      "sha256": "8433e587e9902309395aae62282a55451d19d54acad3c1b24adae2a6515ca5fb",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "references/metadata/E43.json",
+      "bytes": 1575,
+      "sha256": "0362cd3737120ef421f4b082619b1c10675cd6c69035f837a642c8effd9fa63e",
+      "encoding": "utf-8"
+    },
+    {
       "path": "references/previews/E01-mobile.webp",
       "bytes": 37530,
       "sha256": "ffa60da60de5f7841920827fd619e139a9f43cea0ba1491c4510b7ee2f4992e1",
@@ -1089,71 +1233,209 @@
       "encoding": "base64"
     },
     {
+      "path": "references/previews/E33-mobile.webp",
+      "bytes": 34952,
+      "sha256": "2ce43ba27928809c7bc021f77891d8912107d185f35e6b2159d66a6576a23b4f",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E33.webp",
+      "bytes": 44978,
+      "sha256": "a6a8dd87456acf1e0f51c6937581bdbfaae11204b93e969ebd678371c7e0aef6",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E34-mobile.webp",
+      "bytes": 20552,
+      "sha256": "48c06b055418734f93c961ceb55359f5e65e440bb96bb53dbac468c1a0604fdd",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E34.webp",
+      "bytes": 20932,
+      "sha256": "8dabb64fcf1f916dfce8911c8c2db3f61d2d0e3640522d1366d41083cd3c3ae3",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E35-mobile.webp",
+      "bytes": 33890,
+      "sha256": "5ddc3e4af0db9916cc1b4a1d605b3197a7a0d1d18584c2f85948f73c96f8e05a",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E35.webp",
+      "bytes": 40730,
+      "sha256": "c18c5ee823f8ff946a6ff18270477e77f8f0ba1a751d91332573cc2990897afa",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E36-mobile.webp",
+      "bytes": 46586,
+      "sha256": "0e5420c88595894346f84fd85037d5c88e2ea09a6238fe41452ada2aeea45172",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E36.webp",
+      "bytes": 75520,
+      "sha256": "f75e45c0263bb65ace3de86f21417a78ac7190fdeb38761e338604ed2fa804a2",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E37-mobile.webp",
+      "bytes": 271052,
+      "sha256": "663bec6144abea9f7248228c3b827468d0f1a6bb3e347c8439ea5dae68408b93",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E37.webp",
+      "bytes": 265834,
+      "sha256": "53a08052a32f938abc64bf9c1f280275f2454c6a4f72ee40cb40f5b1a9f4fdc7",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E38-mobile.webp",
+      "bytes": 33126,
+      "sha256": "72ce9787800bf9c91b90ddc978139edf98a6783390d5c89ba8ef660b021b505b",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E38.webp",
+      "bytes": 33340,
+      "sha256": "4418ff10139686db0aabd99ba6ca5f1ae56f643771182242bf25ccebb57a6f92",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E39-mobile.webp",
+      "bytes": 26116,
+      "sha256": "ed882651d53f0795494ce8640375c04c9dd7ebbf60aac0696675ae576e7858a9",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E39.webp",
+      "bytes": 26558,
+      "sha256": "5c0f2feefc3ce26afebf543feafdd1c0623b7201da5a5b6621d10fb40de19074",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E40-mobile.webp",
+      "bytes": 47992,
+      "sha256": "24ebcf297aa177ee38deb32e75ff51ac74685ca453a306a52bb76ceb13ab60da",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E40.webp",
+      "bytes": 59026,
+      "sha256": "ad569b471b01752bca2986b3a7ee384895ffb2291f446578f64217a021ef73a4",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E41.webp",
+      "bytes": 49522,
+      "sha256": "2227a6ef74b03ae0808e344094316955ccf70d7adfb7a38b90ccc216bcb15cbd",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E42.webp",
+      "bytes": 15694,
+      "sha256": "09132becbee84d9719c86096edfd8a8ca09e70962cd5615bf3f938eeba9b8efe",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E43-mobile.webp",
+      "bytes": 123166,
+      "sha256": "a5badc7c16df3e91098751c5f4676ff07c93223b96de6cc012fc5a9640e7d946",
+      "encoding": "base64"
+    },
+    {
+      "path": "references/previews/E43.webp",
+      "bytes": 190684,
+      "sha256": "c4599fd9ab53bf0dffcab177e8f7f40dc826ab39699d34024d0353975259e3f0",
+      "encoding": "base64"
+    },
+    {
       "path": "requirements-preview.txt",
       "bytes": 124,
       "sha256": "0df781c15d4269ded60d7eee1e1bec712a8b9ef37d17bd26658e09db2477e682",
       "encoding": "utf-8"
     },
     {
-      "path": "reviews/birthday-2026-12.md",
-      "bytes": 1119,
-      "sha256": "b706dd5297fe8913b122bf84f2853b9ef2c8b8d7262d2c44f8eaec580089a428",
-      "encoding": "utf-8"
-    },
-    {
       "path": "scripts/configure_email.py",
-      "bytes": 4017,
-      "sha256": "8f16a3d4ad91163907394e9b2c80f0385df48de08946cef29fcd5b20d85c6750",
+      "bytes": 5680,
+      "sha256": "7b7a9d9b8c67e03789ee133982db82cce88effede78b8d6d9d7451ebe1da9d03",
       "encoding": "utf-8"
     },
     {
       "path": "scripts/preflight.py",
-      "bytes": 3862,
-      "sha256": "c481150b8a98d8b4ad9795f8c19895bd8c9537972fbef1db90e9fbbb103c0042",
+      "bytes": 4026,
+      "sha256": "ac55d161c47e4583b740e09e94927e666d10b07de78e17be71faf2e513ea9a6d",
       "encoding": "utf-8"
     },
     {
       "path": "scripts/render_preview.py",
-      "bytes": 2764,
-      "sha256": "4e062eaef9a261862865c3fe9266bc2d3ac7ebf989fb922d17b8c18808c171ab",
+      "bytes": 1257,
+      "sha256": "71a6600743be9499deb83be726ed7783d9fe43c5760f496f075ac762e1642d6a",
       "encoding": "utf-8"
     },
     {
       "path": "scripts/search_references.py",
-      "bytes": 1567,
-      "sha256": "44aae98f349cabf978ff7362a6082d7427aaf59ddd3f5c339afb2dcf29734446",
+      "bytes": 1993,
+      "sha256": "b651396734d7ea9776dadb99ad46c2b82ac8c798c249006779ccc2c2f873511e",
       "encoding": "utf-8"
     },
     {
       "path": "templates/birthday-editorial/README.md",
-      "bytes": 253,
-      "sha256": "c4840b76d41d805931c674145d1a50fd9999a4554750e734e2973cd7e4c3c67d",
+      "bytes": 401,
+      "sha256": "1bfd1484a1fb4f0c3ab0c826c176c360fdec1dd6040ca33839703661e7394051",
       "encoding": "utf-8"
     },
     {
       "path": "templates/birthday-editorial/email.html",
-      "bytes": 17186,
-      "sha256": "d61710721f638497771f8e0967aae8eec98e04fd99737498dde1b6d8e4cd19cd",
+      "bytes": 2497,
+      "sha256": "e833900c2f9b33132934e21c8d3fe6ed5477d288b28d533bea417ab71f0f7aec",
       "encoding": "utf-8"
     },
     {
       "path": "templates/index.json",
-      "bytes": 506,
-      "sha256": "29d540f0ca62f1215122333a69d3ac8be35c30e66152f436f5cad1bc3428137d",
+      "bytes": 1799,
+      "sha256": "1ba942b223f672a0d07bd868eb6501a2dc7a37ea5d942c61d8ca3988ea72b6f8",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "templates/onboarding-steps/README.md",
+      "bytes": 401,
+      "sha256": "566b42c63f542167d3bdfda087f193c3898d9f2156125a5466994d48f311665a",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "templates/onboarding-steps/email.html",
+      "bytes": 2389,
+      "sha256": "2dc85e68d11e3beccb639e42959f3bd1845be7b8b904c947a50c7ea6d014089b",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "templates/transactional-summary/README.md",
+      "bytes": 409,
+      "sha256": "50025af8ceb7e95e57f8b2f23f65392d467171fa7ca823ae3a9ce2b3b8828240",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "templates/transactional-summary/email.html",
+      "bytes": 1946,
+      "sha256": "405ee23e5e2025bd942c710b61b0cbb10809547904e2cf6c5bdbc9ded32e59c1",
       "encoding": "utf-8"
     },
     {
       "path": "tests/test_link_configuration.py",
-      "bytes": 2669,
-      "sha256": "757e6d941033b51ff54d46e827d1a2e37056aa41bb7ec47f5c4ea96889fe3d68",
+      "bytes": 3729,
+      "sha256": "b0c89b4c44a45abf10c65f709ff4f7d3f9b0b7f9a0cf3a93950e6e012f5eaef5",
       "encoding": "utf-8"
     },
     {
       "path": "validation/repository.json",
-      "bytes": 524,
-      "sha256": "225e50417e99fce429d8eea657d2edb02b9488d319e9bf455b7cf670aca7426d",
+      "bytes": 626,
+      "sha256": "c823eeebed4a26ef0e2936f972a1ac4ae66254ce44d7da24bf59ad5d820fb0b8",
       "encoding": "utf-8"
     }
   ],
-  "scope": "repository delivery; original reference images retained in source archive, lightweight full-size previews included"
+  "scope": "current repository delivery; generic agent, isolated historical examples, complete reference previews; original source archive remains separate"
 }

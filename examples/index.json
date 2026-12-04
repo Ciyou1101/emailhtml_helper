@@ -1,0 +1,29 @@
+{
+  "examples": [
+    {
+      "id": "historical-birthday",
+      "path": "examples/campaigns/birthday-2026-12/SeerQ-Birthday-Email.html",
+      "image_directory": "examples/brands/legacy-brand/email",
+      "validation": {
+        "required_link_fields": [
+          "birthday_gift_url",
+          "unsubscribe_url"
+        ],
+        "required_text": [
+          "測算優惠券",
+          "諮詢優惠券",
+          "8.8",
+          "福豆",
+          "12",
+          "高級貢品",
+          "領取好禮"
+        ],
+        "minimum_primary_cta_count": 2,
+        "primary_cta_field": "birthday_gift_url",
+        "require_unsubscribe": true
+      },
+      "preference_status": "approved_for_original_campaign_only",
+      "technical_status": "static_checks_only_not_inbox_tested"
+    }
+  ]
+}

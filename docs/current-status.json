@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-04",
+  "reference_cases": 43,
+  "new_cases_this_round": 11,
+  "desktop_images": 43,
+  "mobile_images": 38,
+  "research_html": 30,
+  "engineering_templates": 3,
+  "historical_campaigns": 1,
+  "brand_intake": "conversation_assets_first; persistence_optional",
+  "shared_brand_default": null,
+  "inbox_tested": false
+}

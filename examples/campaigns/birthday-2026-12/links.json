@@ -1,0 +1,19 @@
+{
+  "urls": {
+    "birthday_gift_url": "",
+    "unsubscribe_url": ""
+  },
+  "asset_base_url": "",
+  "image_urls": {
+    "seerq-logo.png": "",
+    "masters.jpg": "",
+    "reading-coupon.png": "",
+    "consult-coupon.png": "",
+    "lucky-beans.png": "",
+    "offering-gift.png": ""
+  },
+  "personalization_fields": [
+    "user_name"
+  ],
+  "status": "placeholders"
+}

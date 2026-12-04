@@ -1,0 +1,40 @@
+{
+  "id": "E36",
+  "source_url": "https://reallygoodemails.com/emails/gantri-abandoned-cart-lamp",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/gantri-abandoned-cart-lamp.png",
+      "original_bytes": 1226881,
+      "original_sha256": "cc8de83486974754d808aafabb2e8e7ca86ddd55da45a53b7d36d856a15b34cb",
+      "dimensions": [
+        680,
+        3168
+      ],
+      "repository_path": "references/previews/E36.webp",
+      "stored_sha256": "f75e45c0263bb65ace3de86f21417a78ac7190fdeb38761e338604ed2fa804a2",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/gantri-abandoned-cart-lamp.png",
+      "original_bytes": 455863,
+      "original_sha256": "07aa9b10ca271db68753860bf915d1d24d397cef294cf7005d2d3214197dd336",
+      "dimensions": [
+        375,
+        2266
+      ],
+      "repository_path": "references/previews/E36-mobile.webp",
+      "stored_sha256": "0e5420c88595894346f84fd85037d5c88e2ea09a6238fe41452ada2aeea45172",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

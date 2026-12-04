@@ -1,0 +1,14 @@
+{
+  "campaign_id": null,
+  "brand_id": null,
+  "email_type": null,
+  "audience": null,
+  "market": null,
+  "language": null,
+  "goal": null,
+  "confirmed_facts": [],
+  "primary_action": null,
+  "requirements": [],
+  "unresolved_questions": [],
+  "brand_context_source": "current_conversation_or_explicit_profile"
+}

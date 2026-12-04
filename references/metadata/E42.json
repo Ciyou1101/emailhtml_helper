@@ -1,0 +1,28 @@
+{
+  "id": "E42",
+  "source_url": "https://reallygoodemails.com/emails/your-trial-ending-soon",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/your-trial-ending-soon.png",
+      "original_bytes": 51560,
+      "original_sha256": "f7b53462cd5e2886649cdd195804a2cd60aa874c8e5e1a6628bd672d03cb8135",
+      "dimensions": [
+        680,
+        500
+      ],
+      "repository_path": "references/previews/E42.webp",
+      "stored_sha256": "09132becbee84d9719c86096edfd8a8ca09e70962cd5615bf3f938eeba9b8efe",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "E35",
+  "source_url": "https://reallygoodemails.com/emails/your-tea-is-right-where-you-left-it",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/your-tea-is-right-where-you-left-it.png",
+      "original_bytes": 44888,
+      "original_sha256": "9a8415eda6a6eb2a3efe81acbe4e4a6f5a6498fcc78dd65ec5066f4e7ad40a01",
+      "dimensions": [
+        680,
+        1392
+      ],
+      "repository_path": "references/previews/E35.webp",
+      "stored_sha256": "c18c5ee823f8ff946a6ff18270477e77f8f0ba1a751d91332573cc2990897afa",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/your-tea-is-right-where-you-left-it.png",
+      "original_bytes": 35907,
+      "original_sha256": "309089e8700f7bb5911a87a57adc85e7c0524d633e040b860590f568bd8ded29",
+      "dimensions": [
+        375,
+        1316
+      ],
+      "repository_path": "references/previews/E35-mobile.webp",
+      "stored_sha256": "5ddc3e4af0db9916cc1b4a1d605b3197a7a0d1d18584c2f85948f73c96f8e05a",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

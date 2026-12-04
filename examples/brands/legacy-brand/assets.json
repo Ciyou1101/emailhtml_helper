@@ -2,13 +2,13 @@
   "version": 1,
   "assets": [
     {
-      "path": "brand/originals/seerq-logo.png",
+      "path": "examples/brands/legacy-brand/originals/seerq-logo.png",
       "role": "official_logo",
       "origin": "user_supplied_url",
       "source_url": "https://img-fe.seersecret.com/image/e31db8c8d33445b50e68f5913372891f-1918x641.png"
     },
     {
-      "path": "brand/originals/masters-reference.jpg",
+      "path": "examples/brands/legacy-brand/originals/masters-reference.jpg",
       "role": "brand_ip_reference",
       "origin": "user_supplied_url",
       "source_url": "https://img-fe.seersecret.com/image/4bed9340dc84b8dfc23ccce27522347c-1200x500.jpg"

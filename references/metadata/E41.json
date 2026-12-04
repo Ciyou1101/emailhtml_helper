@@ -1,0 +1,28 @@
+{
+  "id": "E41",
+  "source_url": "https://reallygoodemails.com/emails/appointment-confirmation-haircut-at-blind-barber",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/appointment-confirmation-haircut-at-blind-barber.png",
+      "original_bytes": 143791,
+      "original_sha256": "02ea76c0946d06510dc91b7904c92a216209826f527639f564bce831ad929565",
+      "dimensions": [
+        680,
+        1620
+      ],
+      "repository_path": "references/previews/E41.webp",
+      "stored_sha256": "2227a6ef74b03ae0808e344094316955ccf70d7adfb7a38b90ccc216bcb15cbd",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

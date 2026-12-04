@@ -1,0 +1,40 @@
+{
+  "id": "E38",
+  "source_url": "https://reallygoodemails.com/emails/uber-your-receipt",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/uber-your-receipt.png",
+      "original_bytes": 27494,
+      "original_sha256": "bb4de8549d9b09446c41ff24d80eb7f605ef90a5bdfce2978b443f427cf2b524",
+      "dimensions": [
+        680,
+        1494
+      ],
+      "repository_path": "references/previews/E38.webp",
+      "stored_sha256": "4418ff10139686db0aabd99ba6ca5f1ae56f643771182242bf25ccebb57a6f92",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/uber-your-receipt.png",
+      "original_bytes": 25892,
+      "original_sha256": "3f678833f22b04128e56fca8b13e2be1bf411fbb64ea34b50e3b307005cb223d",
+      "dimensions": [
+        375,
+        1646
+      ],
+      "repository_path": "references/previews/E38-mobile.webp",
+      "stored_sha256": "72ce9787800bf9c91b90ddc978139edf98a6783390d5c89ba8ef660b021b505b",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

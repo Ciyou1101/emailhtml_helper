@@ -1,0 +1,40 @@
+{
+  "id": "E43",
+  "source_url": "https://reallygoodemails.com/emails/what-you-missed-at-new-york-magazine",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/what-you-missed-at-new-york-magazine.png",
+      "original_bytes": 260528,
+      "original_sha256": "7e150e458c092ef748bbe983e705c10144eeedb86fb6a63c919d37f68d8aa10b",
+      "dimensions": [
+        680,
+        2876
+      ],
+      "repository_path": "references/previews/E43.webp",
+      "stored_sha256": "c4599fd9ab53bf0dffcab177e8f7f40dc826ab39699d34024d0353975259e3f0",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/what-you-missed-at-new-york-magazine.png",
+      "original_bytes": 125562,
+      "original_sha256": "3b9560e57a69629b16cde83f56b360c03ab742d893da9328b99523d646ee54c6",
+      "dimensions": [
+        375,
+        2768
+      ],
+      "repository_path": "references/previews/E43-mobile.webp",
+      "stored_sha256": "a5badc7c16df3e91098751c5f4676ff07c93223b96de6cc012fc5a9640e7d946",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

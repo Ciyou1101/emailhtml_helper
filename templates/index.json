@@ -1,15 +1,61 @@
 {
-  "version": 1,
-  "production_template_count": 1,
+  "version": 2,
+  "engineering_template_count": 3,
+  "send_ready_template_count": 0,
   "templates": [
     {
       "id": "birthday-editorial",
       "path": "templates/birthday-editorial/email.html",
-      "category": "birthday",
-      "design_evidence": "campaigns/birthday-2026-12/approved-design-mobile.png",
-      "preference_status": "approved_for_this_campaign",
-      "technical_status": "static_checks_only; inbox_not_tested",
-      "configuration_status": "placeholders"
+      "email_type": "birthday",
+      "preference_status": "unrated_engineering_baseline",
+      "technical_status": "static_checks_only_not_inbox_tested",
+      "configuration_status": "placeholders",
+      "validation": {
+        "required_link_fields": [
+          "primary_cta_url",
+          "unsubscribe_url"
+        ],
+        "required_image_fields": [
+          "logo_url",
+          "hero_url",
+          "benefit_image_url"
+        ],
+        "require_unsubscribe": true
+      }
+    },
+    {
+      "id": "onboarding-steps",
+      "path": "templates/onboarding-steps/email.html",
+      "email_type": "onboarding",
+      "preference_status": "unrated_engineering_baseline",
+      "technical_status": "static_checks_only_not_inbox_tested",
+      "configuration_status": "placeholders",
+      "validation": {
+        "required_link_fields": [
+          "primary_cta_url",
+          "help_url",
+          "unsubscribe_url"
+        ],
+        "required_image_fields": [
+          "logo_url"
+        ],
+        "require_unsubscribe": true
+      }
+    },
+    {
+      "id": "transactional-summary",
+      "path": "templates/transactional-summary/email.html",
+      "email_type": "transactional",
+      "preference_status": "unrated_engineering_baseline",
+      "technical_status": "static_checks_only_not_inbox_tested",
+      "configuration_status": "placeholders",
+      "validation": {
+        "required_link_fields": [],
+        "required_image_fields": [
+          "logo_url"
+        ],
+        "require_unsubscribe": false
+      }
     }
   ],
   "research_html_not_production_templates": 30

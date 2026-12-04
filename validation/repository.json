@@ -1,17 +1,18 @@
 {
   "status": "passed",
-  "reference_cases": 32,
+  "reference_cases": 43,
   "research_html": 30,
-  "desktop_references": 32,
-  "mobile_references": 29,
-  "production_template_count": 1,
+  "desktop_references": 43,
+  "mobile_references": 38,
+  "engineering_template_count": 3,
+  "isolated_historical_examples": 1,
   "component_count": 10,
   "checks": [
-    "index paths and canonical duplicates",
-    "status separation",
-    "visible HTML CTA outside conditional blocks",
-    "HTML size and image references",
-    "offer text remains without images"
+    "reference paths and canonical duplicates",
+    "separate reference/preference/technical status",
+    "per-template required visible links and images",
+    "HTML size and static structure",
+    "historical facts checked only for declared historical example"
   ],
   "not_tested": [
     "actual email clients",

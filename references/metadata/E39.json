@@ -1,0 +1,40 @@
+{
+  "id": "E39",
+  "source_url": "https://reallygoodemails.com/emails/verify-your-email-address-on-kahoot",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/verify-your-email-address-on-kahoot.png",
+      "original_bytes": 25077,
+      "original_sha256": "dfe40358ea5e2e5f955a11057bd5a9121124cf98c6a25353718d6401b5bc1f56",
+      "dimensions": [
+        680,
+        972
+      ],
+      "repository_path": "references/previews/E39.webp",
+      "stored_sha256": "5c0f2feefc3ce26afebf543feafdd1c0623b7201da5a5b6621d10fb40de19074",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/verify-your-email-address-on-kahoot.png",
+      "original_bytes": 20609,
+      "original_sha256": "a7a845aee1a7bfe1182414d2b86e4c872f79ac37656e1b11142c73336eb27f37",
+      "dimensions": [
+        375,
+        1024
+      ],
+      "repository_path": "references/previews/E39-mobile.webp",
+      "stored_sha256": "ed882651d53f0795494ce8640375c04c9dd7ebbf60aac0696675ae576e7858a9",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

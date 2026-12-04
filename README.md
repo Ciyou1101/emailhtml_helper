@@ -1,53 +1,50 @@
-# SeerQ Email Studio
+# Email Studio
 
-面向 SeerQ 的邮件制作 Agent 工作仓库。按「需求 → 参考 → 文案与方案 → 整封小样 → 调整 → HTML → 链接 → 初版交付 → 资源替换 → 验收」推进。
+为不同产品、品牌与行业制作邮件的 Agent 工作仓库。用户可以直接在对话中提供 Logo、品牌 IP、产品图和需求，按「需求 → 参考 → 文案与方案 → 整封小样 → 调整 → HTML → 链接 → 初交付 → 资源替换 → 验收」协作。
 
-## 从这里开始
+## 开始使用
 
-- [Agent 执行规则](AGENTS.md)：每次开始邮件任务先读。
-- [十步工作流](docs/workflow.md)：每步输入、输出、确认与状态。
-- [品牌事实与素材](brand/README.md)：Logo、Masters、使用范围。
-- [参考索引](references/index.json) / [本地图片目录](references/gallery.html)：32 个完整邮件参考案例。
-- [代码模板索引](templates/index.json)：当前 1 套 SeerQ 生日邮件；研究代码与正式模板分别归档。
-- [组件目录](components/README.md)：10 个可复用邮件 HTML 组件。
-- [生日邮件案例](campaigns/birthday-2026-12/README.md)：已确认视觉、HTML、配图、预览与链接配置。
-- [扩充清单](docs/coverage-and-backlog.md)：按实际缺口扩展，避免重复统计。
-- [反馈记录](reviews/birthday-2026-12.md)：用户认可、否定与助手分析分别保存。
+- [Agent 工作规则](AGENTS.md) / [可复制的项目说明](agent/project-instructions.md)
+- [对话中的品牌资料接收](docs/brand-intake.md)：上传素材即可开始，无须先建档或填写配置
+- [十步流程](docs/workflow.md)：每步输入、交付和确认范围
+- [品牌档案结构](brands/README.md)：需要长期复用时独立保存，各品牌不混用
+- [参考索引](references/index.json) / [离线图库](references/gallery.html)
+- [本轮新增参考](docs/references-added-2026-12-04.md)：11 封完整邮件与具体借鉴点
+- [代码骨架索引](templates/index.json) / [组件](components/README.md)
+- [链接替换](docs/link-configuration.md) / [验收范围](docs/validation-levels.md)
+- [历史示例](examples/README.md)：独立保留原活动，不能成为新品牌默认值
 
-## 本次导入范围（2026-12-01）
+## 当前实际资料（2026-12-04）
 
-| 资料 | 数量与证据 |
+| 资料 | 数量与边界 |
 | --- | --- |
-| 历史完整邮件参考 | 恢复 30 案：30 份研究 HTML、30 张桌面图、29 张平台手机图及个案说明 |
-| 本次对话中的生日参考 | 2 案：Nike、3rd Ritual；保存完整参考图预览和来源，未取得其研究 HTML |
-| SeerQ 代码模板 | 1 套生日邮件；用户确认视觉，代码静态检查通过，链接保留占位 |
-| HTML 组件 | 10 个工程组件；不是 10 套已被用户认可的视觉模板 |
-| 品牌与福利素材 | 2 份品牌来源图、6 份邮件使用素材；含复用的原始 IP 与 Logo |
+| 完整邮件参考 | 43 案；原有 32 案，本轮新采集 11 案 |
+| 平台截图 | 43 张桌面图、38 张手机图；完整尺寸保留为 WebP |
+| 研究 HTML | 30 份；供分析，不能当作可直接发送的成品 |
+| 通用工程骨架 | 3 套：生日权益、分步启用、交易摘要；品牌/语言/色彩/内容为占位 |
+| 工程组件 | 10 个；不重复计为完整模板 |
+| 历史活动 | 1 套完整活动与素材，隔离保存；原确认仅适用于该活动 |
 
-这次是资料迁移与 Agent 基础搭建。恢复的历史案例不计为新采集，不能宣称新增 30 种全新设计。入库也不代表用户逐张认可、代码已通过真实邮箱测试，或模型已经训练完成。
+模板尚需按当前确认设计和品牌配置，未做真实邮箱测试。参考入库不代表用户认可、已取得转化数据或可复制其素材。
 
-## 在网页 Codex 中使用
+## 使用例子
 
-将本仓库接入 Codex 的工作环境后，在任务中要求遵循根目录 `AGENTS.md`。仓库保存规则和资料，是否能生图、联网、预览或写入其他服务，仍取决于当前会话实际可用能力。
+> 我上传了我们品牌的 Logo 和 IP。请帮我制作一封给新用户的欢迎邮件，面向台湾和香港，先确认缺失的信息，再从参考库找 2–3 个合适案例。
 
-示例：
+> 这次换成一家英语市场的家居品牌，我会提供新的 Logo 和产品照片。请制作购物车挽回邮件，不继承前一个品牌的资料。
 
-> 按 AGENTS.md 帮我做一封 SeerQ 召回邮件，台港繁中，先确认需求，再从 references/index.json 找适合的完整案例。不要沿用生日礼包的优惠。
+仓库接入具备读写能力的工作环境后，要求遵循根目录 AGENTS.md。联网、生图及预览仍取决于当前会话能力；保存这些文件不代表已经发布独立 Agent 或修改项目设置。
 
 ## 本地检查
 
 ```bash
 python scripts/preflight.py
-python scripts/search_references.py --query 生日 --limit 3
+python -m unittest discover -s tests
+python scripts/search_references.py --email-type winback --limit 3
+python scripts/search_references.py --industry 家居 --limit 3
 python scripts/configure_email.py --help
 ```
 
-上述脚本只依赖 Python 标准库。静态图片预览脚本另见 `requirements-preview.txt`；静态渲染不能替代真实邮箱验收。
+以上检查和检索仅用 Python 标准库。静态预览另需 requirements-preview.txt，不能替代实际收件验收。下载整个仓库后打开 references/gallery.html 可离线浏览；GitHub 文件页不会运行交互图库。
 
-正式邮件图片应使用公开可访问的 HTTPS 地址；私有仓库页面不是邮件图片托管地址。链接未填时可以继续制作和交付草稿。
-
-参考图导入时保留原尺寸，转为 WebP 轻量预览；见 provenance.json 的转换记录。正式邮件配图仍为 PNG/JPEG。
-
-## 2026-12-03 导入续作
-
-工作环境恢复后，完成离线参考图、30 份研究 HTML、品牌素材、组件和工具脚本迁移；见 docs/import-status.json。仓库提供规则与资料基础，尚未自动修改 ChatGPT 项目设置或发布独立 Agent。
+正式邮件图片需要公开 HTTPS 地址；上传到对话或保存在私有仓库不会自动变成图片托管。缺地址时先交付占位稿，后续按用户映射替换。

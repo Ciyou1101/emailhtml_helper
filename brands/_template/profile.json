@@ -1,0 +1,24 @@
+{
+  "brand_id": null,
+  "name": null,
+  "products": [],
+  "markets": [],
+  "languages": [],
+  "tone": {
+    "preferred": [],
+    "avoid": []
+  },
+  "visual": {
+    "logo": null,
+    "palette": {},
+    "fonts": [],
+    "ip_assets": []
+  },
+  "confirmed_claims": [],
+  "prohibited_claims": [],
+  "asset_rights": [],
+  "evidence": [],
+  "status": "needs_brand_details",
+  "input_method": "conversation_upload_or_existing_profile",
+  "persistence": "only_when_user_requests_reuse_or_archiving"
+}

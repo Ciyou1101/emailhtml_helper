@@ -1,10 +1,10 @@
 {
-  "version": 3,
-  "updated": "2026-12-01",
-  "case_count": 32,
+  "version": 4,
+  "updated": "2026-12-04",
+  "case_count": 43,
   "recovered_legacy_cases": 30,
   "additional_conversation_cases": 2,
-  "new_web_collection_this_import": 0,
+  "new_web_collection_this_import": 11,
   "cases": [
     {
       "id": "E01",
@@ -27,7 +27,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "健康 / 冥想",
+      "email_type": "promotion"
     },
     {
       "id": "E02",
@@ -37,7 +39,7 @@
       "visual_style": "深色價值展示",
       "section_flow": "導覽與提示帶 → 大比例折扣 → 工具介面 → 使用價值 → 升級 CTA → 頁尾",
       "learn": "折扣數字與產品操作一起出現，深色主區塊維持上下連貫。",
-      "boundary": "適合付費服務；需用真實 SeerQ 畫面，不能抄寫折扣或生成假介面。",
+      "boundary": "適合付費服務；需用真實 当前品牌 畫面，不能抄寫折扣或生成假介面。",
       "source_url": "https://reallygoodemails.com/emails/last-chance-for-50-off-premium",
       "desktop_image": "references/previews/E02.webp",
       "mobile_image": null,
@@ -50,7 +52,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "SaaS / 写作",
+      "email_type": "promotion"
     },
     {
       "id": "E03",
@@ -73,7 +77,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "家居 / 清洁服务",
+      "email_type": "promotion"
     },
     {
       "id": "E04",
@@ -83,7 +89,7 @@
       "visual_style": "人物剪貼與雙入口",
       "section_flow": "品牌導覽 → 高對比剪貼人物 → 優惠條件 → 雙 CTA → 選品 → 會員資訊",
       "learn": "主圖的拼貼色塊延伸到優惠區，兩個行動入口有清楚角色。",
-      "boundary": "可學優惠與角色同場；一般 SeerQ 活動仍優先選一個主要轉換目標。",
+      "boundary": "可學優惠與角色同場；一般 当前品牌 活動仍優先選一個主要轉換目標。",
       "source_url": "https://reallygoodemails.com/emails/sunglass-hut-sunglasshut-discount-sale",
       "desktop_image": "references/previews/E04.webp",
       "mobile_image": "references/previews/E04-mobile.webp",
@@ -96,7 +102,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "时尚 / 眼镜",
+      "email_type": "promotion"
     },
     {
       "id": "E05",
@@ -106,7 +114,7 @@
       "visual_style": "場景照片與優惠標籤",
       "section_flow": "品牌標頭 → 場景大圖與促銷字 → 短條件與 CTA → 多段產品卡 → 頁尾",
       "learn": "促銷標籤直接落在場景內，下方用不同尺度的卡片延續選購節奏。",
-      "boundary": "適合多檔服務活動；不把原作多品項數量當成 SeerQ 必須照做的結構。",
+      "boundary": "適合多檔服務活動；不把原作多品項數量當成 当前品牌 必須照做的結構。",
       "source_url": "https://reallygoodemails.com/emails/made-in-cookware-sale",
       "desktop_image": "references/previews/E05.webp",
       "mobile_image": "references/previews/E05-mobile.webp",
@@ -119,7 +127,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "家居 / 厨具",
+      "email_type": "promotion"
     },
     {
       "id": "E06",
@@ -142,7 +152,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "旅行 / 酒店",
+      "email_type": "welcome"
     },
     {
       "id": "E07",
@@ -165,7 +177,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "教育 / 线上课程",
+      "email_type": "welcome"
     },
     {
       "id": "E08",
@@ -188,7 +202,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "设计 / 印刷",
+      "email_type": "welcome"
     },
     {
       "id": "E09",
@@ -211,7 +227,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "消费电子 / 笔记设备",
+      "email_type": "welcome"
     },
     {
       "id": "E10",
@@ -234,7 +252,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "SaaS / 效率工具",
+      "email_type": "welcome"
     },
     {
       "id": "E11",
@@ -257,7 +277,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "创意工具 / 3D",
+      "email_type": "welcome"
     },
     {
       "id": "E12",
@@ -280,7 +302,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "开发者工具",
+      "email_type": "welcome"
     },
     {
       "id": "E13",
@@ -290,7 +314,7 @@
       "visual_style": "數字與色帶節奏",
       "section_flow": "品牌 → 大字主張 → 放大數字 → 支持說明與 CTA → 案例／功能 → 色帶收尾",
       "learn": "大數字是內容證據而非裝飾，前後區塊以字重和色帶建立節奏。",
-      "boundary": "SeerQ 無真實數據時不能仿造數字背書；可轉用已確認的利益主張。",
+      "boundary": "当前品牌 無真實數據時不能仿造數字背書；可轉用已確認的利益主張。",
       "source_url": "https://reallygoodemails.com/emails/spotify-advertising-carousel-ads",
       "desktop_image": "references/previews/E13.webp",
       "mobile_image": "references/previews/E13-mobile.webp",
@@ -303,7 +327,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "媒体 / 音乐广告",
+      "email_type": "product-launch"
     },
     {
       "id": "E14",
@@ -326,7 +352,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "金融 / 企业服务",
+      "email_type": "product-launch"
     },
     {
       "id": "E15",
@@ -349,7 +377,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "SaaS / 日程",
+      "email_type": "product-launch"
     },
     {
       "id": "E16",
@@ -372,7 +402,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "健康 / 穿戴设备",
+      "email_type": "product-launch"
     },
     {
       "id": "E17",
@@ -395,7 +427,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "奢侈品 / 配饰",
+      "email_type": "product-launch"
     },
     {
       "id": "E18",
@@ -405,7 +439,7 @@
       "visual_style": "角色與產品共構",
       "section_flow": "雙品牌 → 角色化產品主圖 → 說明與 CTA → 故事場景 → 系列卡 → 收尾",
       "learn": "角色直接由產品與佈景承擔，後續色塊與場景維持同一敘事。",
-      "boundary": "適合 Masters 與活動物件互動；不使用原授權角色或假合作。",
+      "boundary": "適合 品牌 IP 與活動物件互動；不使用原授權角色或假合作。",
       "source_url": "https://reallygoodemails.com/emails/just-landed-disney-pixars-toy-story-5",
       "desktop_image": "references/previews/E18.webp",
       "mobile_image": "references/previews/E18-mobile.webp",
@@ -418,7 +452,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "旅行 / 箱包",
+      "email_type": "product-launch"
     },
     {
       "id": "E19",
@@ -441,7 +477,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "个护 / 防晒",
+      "email_type": "product-launch"
     },
     {
       "id": "E20",
@@ -464,7 +502,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "食品饮料 / 汽水",
+      "email_type": "product-launch"
     },
     {
       "id": "E21",
@@ -487,7 +527,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "设计 / 邮件服务",
+      "email_type": "product-launch"
     },
     {
       "id": "E22",
@@ -510,7 +552,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "创意工具 / 网站",
+      "email_type": "product-update"
     },
     {
       "id": "E23",
@@ -533,7 +577,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "设计 / 灵感社区",
+      "email_type": "newsletter"
     },
     {
       "id": "E24",
@@ -556,7 +602,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "媒体 / 新闻通讯",
+      "email_type": "newsletter"
     },
     {
       "id": "E25",
@@ -579,7 +627,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "设计 / 邮件社区",
+      "email_type": "event"
     },
     {
       "id": "E26",
@@ -589,7 +639,7 @@
       "visual_style": "舞台與影片回放",
       "section_flow": "品牌 → 紅幕活動主標 → 回放說明與 CTA → 影片縮圖 → 社群 CTA → 頁尾",
       "learn": "舞台幕布建立活動感，主要回放入口與次要社群入口有層級。",
-      "boundary": "適合真實活動回放；次要 CTA 可依 SeerQ 目的刪除。",
+      "boundary": "適合真實活動回放；次要 CTA 可依 当前品牌 目的刪除。",
       "source_url": "https://reallygoodemails.com/emails/pinterest-creator-day-replay",
       "desktop_image": "references/previews/E26.webp",
       "mobile_image": "references/previews/E26-mobile.webp",
@@ -602,7 +652,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "创意工具 / 社交平台",
+      "email_type": "event-replay"
     },
     {
       "id": "E27",
@@ -625,7 +677,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "SaaS / 自动化",
+      "email_type": "event"
     },
     {
       "id": "E28",
@@ -635,7 +689,7 @@
       "visual_style": "音樂海報與人物陣容",
       "section_flow": "強風格主視覺 → 短導言與 CTA → 講者陣容 → 亮色重點面板 → CTA 與頁尾",
       "learn": "主題字體、燈光、人物卡與色帶持續同一視覺語言。",
-      "boundary": "可學風格如何延續到整封；不把搖滾媒材當成 SeerQ 固定風格。",
+      "boundary": "可學風格如何延續到整封；不把搖滾媒材當成 当前品牌 固定風格。",
       "source_url": "https://reallygoodemails.com/emails/customerio-rock-inbox-webinar",
       "desktop_image": "references/previews/E28.webp",
       "mobile_image": "references/previews/E28-mobile.webp",
@@ -648,7 +702,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "SaaS / 营销工具",
+      "email_type": "event"
     },
     {
       "id": "E29",
@@ -671,7 +727,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "时尚 / 服装",
+      "email_type": "editorial"
     },
     {
       "id": "E30",
@@ -694,7 +752,9 @@
         "desktop": "manual overview inspected",
         "mobile": "platform capture saved; not independently inbox-tested"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "家居 / 装饰",
+      "email_type": "welcome"
     },
     {
       "id": "E31",
@@ -717,7 +777,9 @@
         "desktop": "image opened in this conversation",
         "mobile": "not obtained"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "运动 / 服饰",
+      "email_type": "birthday"
     },
     {
       "id": "E32",
@@ -740,7 +802,284 @@
         "desktop": "image opened in this conversation",
         "mobile": "not obtained"
       },
-      "imported_existing_case": true
+      "imported_existing_case": true,
+      "industry": "生活方式 / 仪式用品",
+      "email_type": "brand-anniversary"
+    },
+    {
+      "id": "E33",
+      "brand": "Airtable",
+      "title": "Your workflows miss you",
+      "category": "召回",
+      "industry": "SaaS / 工作协作",
+      "email_type": "winback",
+      "visual_style": "浅蓝功能主区与产品场景图",
+      "section_flow": "品牌标头 → 产品回归主区 → 登录 CTA → 更新说明与次级 CTA → 页尾",
+      "learn": "用产品画面和新功能给出重返理由；主行动与了解更新分层。",
+      "boundary": "产品画面与功能说明须来自当前产品，不能复制示例中的功能承诺。",
+      "source_url": "https://reallygoodemails.com/emails/your-workflows-miss-you",
+      "desktop_image": "references/previews/E33.webp",
+      "mobile_image": "references/previews/E33-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E33.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E34",
+      "brand": "Duolingo",
+      "title": "Don’t give up on learning Italian!",
+      "category": "召回",
+      "industry": "教育 / 语言学习",
+      "email_type": "winback",
+      "visual_style": "小 IP、留白与学习数据卡",
+      "section_flow": "Logo/IP → 鼓励主张 → 学习 CTA → 数据卡 → 简短收尾与重复 CTA",
+      "learn": "IP 保持小尺寸，围绕一次低门槛行动组织整封邮件。",
+      "boundary": "数据和比较结论需要真实依据，角色与亲密语气不自动适用于其他品牌。",
+      "source_url": "https://reallygoodemails.com/emails/dont-give-up-on-learning-italian",
+      "desktop_image": "references/previews/E34.webp",
+      "mobile_image": "references/previews/E34-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E34.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E35",
+      "brand": "Brew Tea Co",
+      "title": "Your tea is right where you left it",
+      "category": "购物车挽回",
+      "industry": "食品饮料 / 茶",
+      "email_type": "abandoned-cart",
+      "visual_style": "品牌色外框与白色商品单卡",
+      "section_flow": "品牌标头 → 留存商品主张 → 单个商品图与名称 → 购买 CTA → 服务提示与图标页尾",
+      "learn": "单商品承接未完成动作，强色外框与白卡形成稳定视觉层级。",
+      "boundary": "购物车商品与价格需实际数据；原免运费、发货和奖励条件不可沿用。",
+      "source_url": "https://reallygoodemails.com/emails/your-tea-is-right-where-you-left-it",
+      "desktop_image": "references/previews/E35.webp",
+      "mobile_image": "references/previews/E35-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E35.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E36",
+      "brand": "Gantri",
+      "title": "Your light’s still here. Take another look.",
+      "category": "购物车挽回",
+      "industry": "家居 / 灯具",
+      "email_type": "abandoned-cart",
+      "visual_style": "深色产品摄影与绿色小按钮",
+      "section_flow": "产品场景大图 → 返回 CTA → 简短提醒 → 单品图与 CTA → 生活场景 → 品牌理由 → 页尾",
+      "learn": "通过场景图和独立商品图分别呈现欲望与具体选择，不依赖新增折扣。",
+      "boundary": "原图和担保承诺不能复制；长篇品牌说明在短提醒场景中应裁减。",
+      "source_url": "https://reallygoodemails.com/emails/gantri-abandoned-cart-lamp",
+      "desktop_image": "references/previews/E36.webp",
+      "mobile_image": "references/previews/E36-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E36.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E37",
+      "brand": "Delta",
+      "title": "It’s Time To Check In For Your Flight",
+      "category": "出行提醒",
+      "industry": "旅行 / 航空",
+      "email_type": "check-in",
+      "visual_style": "航空品牌色、明确行动与密集行程表",
+      "section_flow": "品牌与确认号 → 值机主图及 CTA → 注意事项 → 行程表 → 准备提示 → 服务入口 → 条款",
+      "learn": "把最重要操作放在前面，再用结构化信息承接行程与准备工作。",
+      "boundary": "只借鉴操作与信息层级；原行程、安全规则和条款不可复用，长页不应照搬。",
+      "source_url": "https://reallygoodemails.com/emails/delta-air-lines-flight-check-reminder",
+      "desktop_image": "references/previews/E37.webp",
+      "mobile_image": "references/previews/E37-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E37.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E38",
+      "brand": "Uber",
+      "title": "Uber: Your receipt",
+      "category": "交易收据",
+      "industry": "出行 / 按需服务",
+      "email_type": "receipt",
+      "visual_style": "黑白收据与金额层级",
+      "section_flow": "品牌标头 → 交易摘要 → 总额 → 支付明细 → 赠礼信息 → 客服卡 → 页尾",
+      "learn": "用金额、明细和帮助入口完成服务目标，无需营销主图。",
+      "boundary": "金额、付款信息与身份字段须来自当前交易，不将样例收据数据用于真实发送。",
+      "source_url": "https://reallygoodemails.com/emails/uber-your-receipt",
+      "desktop_image": "references/previews/E38.webp",
+      "mobile_image": "references/previews/E38-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E38.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E39",
+      "brand": "Kahoot!",
+      "title": "Verify your email address on Kahoot!",
+      "category": "账号验证",
+      "industry": "教育 / 互动工具",
+      "email_type": "verification",
+      "visual_style": "浅纹理背景与集中式白卡",
+      "section_flow": "Logo → 验证说明 → 单一验证 CTA → 非本人操作/有效期说明 → 页尾",
+      "learn": "把单一操作集中在短卡中，避免视觉元素抢占安全通知。",
+      "boundary": "验证 URL、有效期与非本人操作说明必须匹配实际系统，不能照抄时限。",
+      "source_url": "https://reallygoodemails.com/emails/verify-your-email-address-on-kahoot",
+      "desktop_image": "references/previews/E39.webp",
+      "mobile_image": "references/previews/E39-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E39.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E40",
+      "brand": "Postable",
+      "title": "Postable Order",
+      "category": "订单确认",
+      "industry": "礼品 / 贺卡",
+      "email_type": "order-confirmation",
+      "visual_style": "暖色确认主区与品牌插画",
+      "section_flow": "品牌 → 订单确认与时效说明 → 插画 → 订单号与明细 → 变更说明 → 帮助卡 → 页尾",
+      "learn": "交易通知也能保留品牌感，明确状态后再展示订单与售后入口。",
+      "boundary": "发货时效、退款条件、金额与插画版权不可沿用，GIF 截图只保留静态帧。",
+      "source_url": "https://reallygoodemails.com/emails/postable-order",
+      "desktop_image": "references/previews/E40.webp",
+      "mobile_image": "references/previews/E40-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E40.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E41",
+      "brand": "Blind Barber",
+      "title": "Appointment Confirmation: Haircut at Blind Barber",
+      "category": "预约确认",
+      "industry": "本地服务 / 理发",
+      "email_type": "appointment",
+      "visual_style": "预约纸卡隐喻与状态进度线",
+      "section_flow": "品牌与店铺 → 确认状态 → 预约概述 → 日期时间卡 → 地址/服务明细 → 管理入口 → 页尾",
+      "learn": "通过高对比时间卡和状态线降低预约确认的阅读成本。",
+      "boundary": "日期、时区、地点和服务信息必须来自实际预约；无手机参考，需自行做移动端验证。",
+      "source_url": "https://reallygoodemails.com/emails/appointment-confirmation-haircut-at-blind-barber",
+      "desktop_image": "references/previews/E41.webp",
+      "mobile_image": null,
+      "study_html": null,
+      "metadata": "references/metadata/E41.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "not available"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E42",
+      "brand": "Sqwiggle",
+      "title": "Your trial ending soon",
+      "category": "试用到期",
+      "industry": "SaaS / 团队协作",
+      "email_type": "trial-ending",
+      "visual_style": "纯白短通知与单一升级按钮",
+      "section_flow": "Logo → 到期标题 → 影响说明 → 帮助方式 → 升级 CTA → 简短页尾",
+      "learn": "用很短篇幅讲清到期后发生什么，再给出明确操作。",
+      "boundary": "产品限制、时间与计费规则须按当前事实，不能复用旧产品条款；缺手机图。",
+      "source_url": "https://reallygoodemails.com/emails/your-trial-ending-soon",
+      "desktop_image": "references/previews/E42.webp",
+      "mobile_image": null,
+      "study_html": null,
+      "metadata": "references/metadata/E42.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "not available"
+      },
+      "imported_existing_case": false
+    },
+    {
+      "id": "E43",
+      "brand": "New York Magazine",
+      "title": "What You Missed at New York Magazine",
+      "category": "内容召回",
+      "industry": "媒体 / 订阅",
+      "email_type": "winback",
+      "visual_style": "杂志刊头、封面拼贴与编辑式图文列表",
+      "section_flow": "刊头 → 回归主张 → 封面拼贴 → 内容 CTA → 订阅提案 → 推荐文章列表 → 续订 CTA → 页尾",
+      "learn": "用可消费的新内容建立返回理由，再将订阅行动与内容证明串联。",
+      "boundary": "原文章、封面、价格和折扣不属于当前品牌；字体和密度需结合手机可读性调整。",
+      "source_url": "https://reallygoodemails.com/emails/what-you-missed-at-new-york-magazine",
+      "desktop_image": "references/previews/E43.webp",
+      "mobile_image": "references/previews/E43-mobile.webp",
+      "study_html": null,
+      "metadata": "references/metadata/E43.json",
+      "reference_status": "available_reference",
+      "preference_status": "unrated",
+      "technical_status": "platform_screenshots_only_not_inbox_tested",
+      "review_evidence": {
+        "desktop": "full-height overview inspected 2026-12-04; fine print not verified; not inbox-tested",
+        "mobile": "platform capture saved; not independently inspected or inbox-tested"
+      },
+      "imported_existing_case": false
     }
   ]
 }

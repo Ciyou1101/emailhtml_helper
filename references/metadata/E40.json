@@ -1,0 +1,40 @@
+{
+  "id": "E40",
+  "source_url": "https://reallygoodemails.com/emails/postable-order",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/postable-order.png",
+      "original_bytes": 124322,
+      "original_sha256": "22b888bee2a99cde26c512ca534f9cfac52c5eea9b10f9e4404d500081854c54",
+      "dimensions": [
+        680,
+        1715
+      ],
+      "repository_path": "references/previews/E40.webp",
+      "stored_sha256": "ad569b471b01752bca2986b3a7ee384895ffb2291f446578f64217a021ef73a4",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/postable-order.png",
+      "original_bytes": 29209,
+      "original_sha256": "cfd5d1698505a0cb9c175943682ebc9a0def59d890fe41ad56ec50d2c630da99",
+      "dimensions": [
+        375,
+        1749
+      ],
+      "repository_path": "references/previews/E40-mobile.webp",
+      "stored_sha256": "24ebcf297aa177ee38deb32e75ff51ac74685ca453a306a52bb76ceb13ab60da",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}

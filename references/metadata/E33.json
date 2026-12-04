@@ -1,0 +1,40 @@
+{
+  "id": "E33",
+  "source_url": "https://reallygoodemails.com/emails/your-workflows-miss-you",
+  "retrieved_on": "2026-12-04",
+  "source_platform": "Really Good Emails",
+  "screenshots": {
+    "desktopScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/your-workflows-miss-you.png",
+      "original_bytes": 66284,
+      "original_sha256": "fdf26e1545aa1bdd17793f5079d7a365845f3fe34945123a3af69f0b6aa97baf",
+      "dimensions": [
+        680,
+        1304
+      ],
+      "repository_path": "references/previews/E33.webp",
+      "stored_sha256": "a6a8dd87456acf1e0f51c6937581bdbfaae11204b93e969ebd678371c7e0aef6",
+      "conversion": "full dimensions retained; WebP quality 78"
+    },
+    "mobileScreenshot": {
+      "source_url": "https://pro-really-good-emails.s3.eu-west-1.amazonaws.com/emails/mobile/your-workflows-miss-you.png",
+      "original_bytes": 39315,
+      "original_sha256": "864e1c43850c37cfebc1942ba17478ceafa9598887bb90ff718505c95f49a0d7",
+      "dimensions": [
+        375,
+        1391
+      ],
+      "repository_path": "references/previews/E33-mobile.webp",
+      "stored_sha256": "2ce43ba27928809c7bc021f77891d8912107d185f35e6b2159d66a6576a23b4f",
+      "conversion": "full dimensions retained; WebP quality 78"
+    }
+  },
+  "not_tested": [
+    "actual email clients",
+    "conversion performance"
+  ],
+  "visual_review": {
+    "date": "2026-12-04",
+    "scope": "full-height desktop contact-sheet overview; fine print and mobile not independently verified"
+  }
+}
